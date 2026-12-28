@@ -1,0 +1,46 @@
+1.Kod;  Top Rakipteyken Topa Yakin Olup Pres Yapan Oyuncu 
+2.Kod;  Topla Kosma
+3.Kod;  Top Takim Arkadasindayken
+4.Kod;  Top Rakipteyken 
+5.Kod;  Bos Alana Pas Atilma Aninda Kosma
+6.Kod;  Takim Arkadasinin Kaybettigi Topa Kosma ?
+
+Oyuncu:Yer Gösterim Kodu:Top rakipteyken topa yakin Pres yapan oyuncuTopla kosmaTop Takim ArkadasindaykenTop rakipteykenBos alana pas atma aninda kosmaToninho (P), Nei (P), Zagalo (S), Santamaria (F), Matsuyama (F), Sorimachi (T), Capeloman (H), Kaltz (H), Mezza (H), Sano ve Ishizaki (16.Japonya), Lee Hanne, Lee Bankun, Pascal, Babington (A), Galvan, Margus, Mezza (A), Schester,  Dotoru ve Amaral (Brezilya), Lima, Marini, Batista, Kishida, Nakayama, Takasugi, Jitou, Sorimachi,  Sawada (Bizim oyuncular) 
+[Asagida mavi ile belirttigim takimlardaki siradan oyuncular disinda kalan tüm takimlardaki siradan oyuncular] 003AFBE = 80 033AFC0 = 70 033AFC2 = 40 043AFC4 = A5 033AFC6 = 86 033AFC8 = D0 02Amaral,  Dotoru,  Hyuga,  Izawa013AFCA = 90 033AFCC = 80 033AFCE = 50 043AFD0 = B5 033AFD2 = 96 033AFD4 = E0 02Misugi ve Misaki (16.Japonya),  Sano ve Nitta (Bizim oyuncular)023AFD6 = A0 033AFD8 = 90 033AFDA = 60 043AFDC = C5 033AFDE = A6 033AFE0 = F0 02Tsubasa,  Misugi,  Misaki033AFE2 = B0 033AFE4 = A0 033AFE6 = 70 043AFE8 = D5 033AFEA = B6 033AFEC = 00 03Babinton,  Tahamata043AFEE = 80 033AFF0 = 90 033AFF2 = 40 043AFF4 = A5 033AFF6 = 86 033AFF8 = D0 02Taki053AFFA = 80 033AFFC = A0 033AFFE = 40 043B000 = A5 033B002 = 86 033B004 = D0 02Satrustegui (A), Satrustegui (C), Riberio (C),  Riberio (B) ,  Kisugi,  Gil063B006 = 80 033B008 =  70 033B00A = 50 043B00C = A5 033B00E = 86 033B010 = D0 02Dias, Platton, Masao ve Kazuo, (Bizim oyuncular)073B012 = 80 033B014 = 70 033B016 = 70 043B018 = A5 033B01A = 86 033B01C = D0 02Ishizaki,  Urabe083B01E = A0 033B020 = 70 033B022 = 40 043B024 = C5 033B026 = 86 033B028 = D0 02Souda,  Matsuyama093B02A = C0 033B02C = 70 033B02E = 40 043B030 = E5 033B032 = 86 033B034 = D0 02Dasilva (G), Carlos (F), Sano (K), Sawada (T), Rampion (R), Nitta (16. Japonya), Lorimar, Napoleon, Schneider,  Capeloman (A), Zagalo (B), Nei (B), Santamaria (B), Toninho (B)
+10.Musashi Siradan Oyuncularin 2.Yarida Misugi'nin oyuna girmesiyle ona destek olduklari degerleri0A3B036 = A0 033B038 = D8 033B03A = 40 043B03C = A5 033B03E = 86 033B040 = D0 02Dirceu (B),  Jethorio (B),  Libuta,  Robson,  Souda (T),  Dirceu (S),  Jethorio (F)  Jitou (K),0B3B042 = C0 043B044 = 70 033B046 = C0 043B048 = 45  043B04A = 86 033B04C = D0 02Masao ve Kazuo (Akita)0C3B04E = 80 053B050 = 80 033B052 = C0 043B054 = A5 033B056 = 86 033B058 = D0 020D3B05A = A0 033B05C = 70 033B05E = 40 043B060 = A5 033B062 = 86 033B064 = D0 02Hyuga (Toho),  Hyuga (16 Japonya)0E3B066 = 40 053B068 = 70 033B06A = 60 043B06C = A5 033B06E = 86 033B070 = D0 02Piere,  Beraev,  Victorino,  Dasilva (U), 
+13.Takim Roma, 14. Takim Uruguay ve 19.Takim Iran'daki 2, 3, 4 ve 5 nolu siradan oyuncular  [18.Takim Çin' deki tüm siradan oyuncular] 0F3B072 = C0 043B074 = D0 033B076 = 20 053B078 = 95 043B07A = 96 033B07C = E0 02Jitou, Souda ve Matsuyama (16. Japonya)103B07E = A0 043B080 = 80 033B082 = 50 043B084 = 40 043B086 = 86 033B088 = D0 02Masao ve Kazuo (16.Japonya)113B08A = 80 053B08C = 80 033B08E = 20 053B090 = A5 033B092 = 86 033B094 = D0 02123B096 = 80 033B098 = 00 043B09A = 60 053B09C = A5 033B09E = 86 033B0A0 = D0 02Sha, Kim. Espana,  Rampion (Italya)  
+20.Tayvan,  22.Kore, 24 Polonya ve 29 Italya'daki tüm siradan oyuncular 133B0A2 = 60 043B0A4 = 50 043B0A6 = D0 043B0A8 = 95 043B0AA = 96 033B0AC = E0 02Maher143B0AE = 60 043B0B0 = 00 0A3B0B2 = D0 043B0B4 = 95 043B0B6 = 96 033B0B8 = E0 02Isurasu153B0BA = A0 043B0BC = 00 063B0BE = F0 003B0C0 = B5 043B0C2 = 86 033B0C4 = D0 0230.Takim Hollanda'daki tüm siradan oyuncular193B0EA = 50 043B0EC = 00 043B0EE = D0 043B0F0 = 95 043B0F2 = 86 033B0F4 = D0 02Kaltz (A)1A3B0F6 = 80 043B0F8 = 00 043B0FA = 80 043B0FC = 25 043B0FE = 86 033B100 = D0 02Coimbra1B3B102 = 00 043B104 = 00 083B106 = 80 043B108 = A5 033B10A = 86 033B10C = D0 02Carlos (B)1C3B10E = 00 043B110 = 00 043B112 = 30 043B114 = A5 033B116 = 86 033B118 = D0 02Misugi (Musashi)1D3B11A = C0 033B11C = 00 043B11E = 80 043B120 = A5 033B122 = 86 033B124 = D0 021E3B126 = 50 043B128 = 00 043B12A = D0 043B12C = 95 043B12E = 86 033B130 = D0 021F3B132 = 50 043B134 = 00 043B136 = D0 043B138 = 95 043B13A = 86 033B13C = D0 02
+
+Matsuyama (Avalanche Strategy özelligiyle tüm takim arkadaslari)163B0C6 = 00 063B0C8 = 00 063B0CA = 00 083B0CC = 00 083B0CE = 86 033B0D0 = D0 02Diaz (Hizlanma)173B0D2 = 90 033B0D4 = 00 083B0D6 = 50 043B0D8 = A5 033B0DA = 96 033B0DC = E0 02Schneider (Yenik duruma düstükten sonra sinirlenme)183B0DE = 80 053B0E0 = 80 053B0E2 = D0 043B0E4 = 95 043B0E6 = 96 033B0E8 = E0 02
+
+Oyunculara Hiz Ekleme (Asil Içerik)
+
+Bunlarda istedigimiz oyuncuya hiz ekleme kodlarinin içerigi. Coimbra, Isurazu ve Maher'in bu özelliklerini artik istedigimiz oyuncuya uygulayabiliriz.
+
+Tsubasa, Misaki ve Misugi'nin kodu ortak. Birine ekledin mi üçü de hizli kosuyor. Aslinda birçok oyuncunun böyle. Mesela bu 4 oyuncunun ofseti ayni; Amaral - Dotoru - Izawa - Hyuga
+
+Bu 9 oyuncu ise ayni ofsette; Lima - Marini - Batista - Kishida - Nankayama Takasugi - Jitou - Sawada - Sorimachi
+
+Nadir bir kaç oyuncunun ayri yalniz kendisine ait ofseti var. Simdi bu özelligin degeri söyle ölçülüyor; normalde bunlar kodlar 03 tür, bazi oyuncularda ise 04 dür.
+
+Mesela oyuncunuzun Coimbra gibi hizli kosmasini saglamak için 08 yapin. Maher gibi hizli kosmasi için 0A. Yani kademe kademe...
+
+0F yaparsaniz çok daha hizli olur. 11 çok hizli. 50 ile 2 adimda sahayi yarilar. 99 yaparsaniz resmen uçar. 2 adimda kendi kalenizden rakip kaleye geçersiniz.
+
+Makul olan ise 05-06 kodlari ile normal deger. Yani Isurasu kadar hizli.
+
+Bizim oyuncular ve rakip oyunculari beraber verdim. Zira çogu oyuncumuzun ofsetleri rakip oyuncularla ayni. Bizimkiler için parantez içinde bizim oyuncular diye belirttim. Rakip oyunculardan 
+da örnegin Gremio 'daki Da Silva 'yi (G) isminin yaninda bu sekilde G takim bas harfini, Uruguay'daki içinde Da Silva (U) seklinde belirttim. 
+
+Topla kosma ve top rakipteyken en düsük degerler 03 dür. Topsuz kosma - takim arkadaslarindayken de en düsük deger 04 dür. En yüksek degerlerde Maher, Coimbra gibi 
+oyuncularda zaten. 
+
+Aslinda bunlar iki koddan olusuyor. Mesela Gremio daki Da Silva nin 3B038 ofsetinde 03 kodundan önce D0 kodu vardir. Bu 03 ün yanindaki 2. kod 00 ile F0 arasinda degisebilir. Yani D0' i 
+hemen hemen 4' e yakin olarak algilayalim. 0D 03 veya F0 03 gibi kodlar varsa o oyuncunun hizli kosma oranina 4 diyebiliriz. E0 lar veya F0 lar gibi yüksek kodlar varsa o zaman o oyuncu normal 20 03 gibi kodlara sahip olan oyunculardan biraz daha hizli kosuyordur. 
+
+
+Not: Yukarida ilk verdigim tek kodlar, alttaki içerik bölümünü gösteriyor. 2. bölümde ayni degerlere sahip oyuncularin kodlari bir olarak ayni ofsette bulunur ve bu durum birçok oyuncu da 
+böyledir. Iste 1.bölümde verdigim kodlari kullanarak yapacaginiz oyunlarinizda istediginiz oyuncunun hiz kodunu, diger ortak kullandiklari oyunculardan ayirabilirsiniz.
+
+
+Paylasim Sahibi: Hiena

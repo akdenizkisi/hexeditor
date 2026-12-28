@@ -1,0 +1,3675 @@
+4CC0 lı Bölümlerin Kodları:
+
+C600 lü Bölümlerin Kodları:
+
+F010 lu Bölümlerin Kodları:
+
+119C0 lı Bölümlerin Kodları
+
+
+
+
+
+
+
+
+
+
+
+4CC0 = 00  50
+
+
+C600 = 50  63
+
+
+F010 = 60  6D
+
+
+119C0 = 60  7D
+
+4CD0 = 10  50
+
+
+C610 = 60  63
+
+
+F020 = 70  6D
+
+
+119D0 = 70  7D
+
+4CE0 = 20  50
+
+
+C620 = 70  63
+
+
+F030 = 80  6D
+
+
+119E0 = 80  7D
+
+4CF0 = 30  50
+
+
+C630 = 80  63
+
+
+F040 = 90  6D
+
+
+119F0 = 90  7D
+
+4D00 = 40  50
+
+
+C640 = 90  63
+
+
+F050 = A0  6D
+
+
+11A00 = A0  7D
+
+4D10 = 50  50
+
+
+C650 = A0  63
+
+
+F060 = B0  6D
+
+
+11A10 = B0  7D
+
+4D20 = 60  50
+
+
+C660 = B0  63
+
+
+F070 = C0  6D
+
+
+11A20 = C0  7D
+
+4D30 = 70  50
+
+
+C670 = C0  63
+
+
+F080 = D0  6D
+
+
+11A30 = D0  7D
+
+4D40 = 80  50
+
+
+C680 = D0  63
+
+
+F090 = E0  6D
+
+
+11A40 = E0  7D
+
+4D50 = 90  50
+
+
+C690 = E0  63
+
+
+F0A0 = F0  6D
+
+
+11A50 = F0  7D
+
+4D60 = A0  50
+
+
+C6A0 = F0  63
+
+
+F0B0 = 00  6E
+
+
+11A60 = 00  7E
+
+4D70 = B0  50
+
+
+C6B0 = 00  64
+
+
+F0C0 = 10  6E
+
+
+11A70 = 10  7E
+
+4D80 = C0  50
+
+
+C6C0 = 10  64
+
+
+F0D0 = 20  6E
+
+
+11A80 = 20  7E
+
+4D90 = D0  50
+
+
+C6D0 = 20  64
+
+
+F0E0 = 30  6E
+
+
+11A90 = 30  7E
+
+4DA0 = E0  50
+
+
+C6E0 = 30  64
+
+
+F0F0 = 40  6E
+
+
+11AA0 = 40  7E
+
+4DB0 = F0  50
+
+
+C6F0 = 40  64
+
+
+F100 = 50  6E
+
+
+11AB0 = 50  7E
+
+4DC0 = 00  51
+
+
+C700 = 50  64
+
+
+F110 = 60  6E
+
+
+11AC0 = 60  7E
+
+4DD0 = 10  51
+
+
+C710 = 60  64
+
+
+F120 = 70  6E
+
+
+11AD0 = 70  7E
+
+4DE0 = 20  51
+
+
+C720 = 70  64
+
+
+F130 = 80  6E
+
+
+11AE0 = 80  7E
+
+4DF0 = 30  51
+
+
+C730 = 80  64
+
+
+F140 = 90  6E
+
+
+11AF0 = 90  7E
+
+4E00 = 40  51
+
+
+C740 = 90  64
+
+
+F150 = A0  6E
+
+
+11B00 = A0  7E
+
+4E10 = 50  51
+
+
+C750 = A0  64
+
+
+F160 = B0  6E
+
+
+11B10 = B0  7E
+
+4E20 = 60  51
+
+
+C760 = B0  64
+
+
+F170 = C0  6E
+
+
+11B20 = C0  7E
+
+4E30 = 70  51
+
+
+C770 = C0  64
+
+
+F180 = D0  6E
+
+
+11B30 = D0  7E
+
+4E40 = 80  51
+
+
+C780 = D0  64
+
+
+F190 = E0  6E
+
+
+11B40 = E0  7E
+
+4E50 = 90  51
+
+
+C790 = E0  64
+
+
+F1A0 = F0  6E
+
+
+11B50 = F0  7E
+
+4E60 = A0  51
+
+
+C7A0 = F0  64
+
+
+F1B0 = 00  6F
+
+
+11B60 = 00  7F
+
+4E70 = B0  51
+
+
+C7B0 = 00  65
+
+
+F1C0 = 10  6F
+
+
+11B70 = 10  7F
+
+4E80 = C0  51
+
+
+C7C0 = 10  65
+
+
+F1D0 = 20  6F
+
+
+11B80 = 20  7F
+
+4E90 = D0  51
+
+
+C7D0 = 20  65
+
+
+F1E0 = 30  6F
+
+
+11B90 = 30  7F
+
+4EA0 = E0  51
+
+
+C7E0 = 30  65
+
+
+F1F0 = 40  6F
+
+
+11BA0 = 40  7F
+
+4EB0 = F0  51
+
+
+C7F0 = 40  65
+
+
+F200 = 50  6F
+
+
+11BB0 = 50  7F
+
+4EC0 = 00  52
+
+
+C800 = 50  65
+
+
+F210 = 60  6F
+
+
+11BC0 = 60  7F
+
+4ED0 = 10  52
+
+
+C810 = 60  65
+
+
+F220 = 70  6F
+
+
+11BD0 = 70  7F
+
+4EE0 = 20  52
+
+
+C820 = 70  65
+
+
+F230 = 80  6F
+
+
+11BE0 = 80  7F
+
+4EF0 = 30  52
+
+
+C830 = 90  65
+
+
+F240 = 90  6F
+
+
+11BF0 = 90  7F
+
+4F00 = 40  52
+
+
+C840 = 90  65
+
+
+F250 = A0  6F
+
+
+11C00 = A0  7F
+
+4F10 = 50  52
+
+
+C850 = A0  65
+
+
+F260 = B0  6F
+
+
+11C10 = B0  7F
+
+4F20 = 60  52
+
+
+C860 = B0  65
+
+
+F270 = C0  6F
+
+
+11C20 = C0  7F
+
+4F30 = 70  52
+
+
+C870 = C0  65
+
+
+F280 = D0  6F
+
+
+11C30 = D0  7F
+
+4F40 = 80  52
+
+
+C880 = D0  65
+
+
+F290 = E0  6F
+
+
+11C40 = E0  7F
+
+4F50 = 90  52
+
+
+C890 = E0  65
+
+
+F2A0 = F0  6F
+
+
+11C50 = F0  7F
+
+4F60 = A0  52
+
+
+C8A0 = F0  65
+
+
+F2B0 = 00  70
+
+
+
+
+4F70 = B0  52
+
+
+C8B0 = 00  66
+
+
+F2C0 = 10  70
+
+
+
+
+4F80 = C0  52
+
+
+C8C0 = 10  66
+
+
+F2D0 = 20  70
+
+
+
+
+4F90 = D0  52
+
+
+C8D0 = 20  66
+
+
+F2E0 = 30  70
+
+
+
+
+4FA0 = E0  52
+
+
+C8E0 = 30  66
+
+
+F2F0 = 40  70
+
+
+
+
+4FB0 = F0  52
+
+
+C8F0 = 40  66
+
+
+F300 = 50  70
+
+
+
+
+4FC0 = 00  53
+
+
+C900 = 50  66
+
+
+F310 = 60  70
+
+
+
+
+4FD0 = 10  53
+
+
+C910 = 60  66
+
+
+F320 = 70  70
+
+
+
+
+4FE0 = 20  53
+
+
+C920 = 70  66
+
+
+F330 = 80 70
+
+
+
+
+4FF0 = 30  53
+
+
+C930 = 80  66
+
+
+F340 = 90  70
+
+
+
+
+5000 = 40  53
+
+
+C940 = 90  66
+
+
+F350 = A0  70
+
+
+
+
+5010 = 50  53
+
+
+C950 = A0  66
+
+
+F360 = B0  70
+
+
+
+
+5020 = 60  53
+
+
+C960 = B0  66
+
+
+F370 = C0  70
+
+
+
+
+5030 = 70  53
+
+
+C970 = C0  66
+
+
+F380 = D0  70
+
+
+
+
+5040 = 80  53
+
+
+C980 = D0  66
+
+
+F390 = E0  70
+
+
+
+
+5050 = 90  53
+
+
+C990 = E0  66
+
+
+F3A0 = F0  70
+
+
+
+
+5060 = A0  53
+
+
+C9A0 = F0  66
+
+
+F3B0 = 00  71
+
+
+
+
+5070 = B0  53
+
+
+C9B0 = 00  67
+
+
+F3C0 = 10  71
+
+
+
+
+5080 = C0  53
+
+
+C9C0 = 10  67
+
+
+F3D0 = 20  71
+
+
+
+
+5090 = D0  53
+
+
+C9D0 = 20  67
+
+
+F3E0 = 30  71
+
+
+
+
+50A0 = E0  53
+
+
+C9E0 = 30  67
+
+
+F3F0 = 40  71
+
+
+
+
+50B0 = F0  53
+
+
+C9F0 = 40  67
+
+
+F400 = 50  71
+
+
+
+
+50C0 = 00  54
+
+
+CA00 = 50  67
+
+
+F410 = 60  71
+
+
+
+
+50D0 = 10  54 
+
+
+CA10 = 60  67
+
+
+F420 = 70  71
+
+
+
+
+50E0 = 20  54
+
+
+CA20 = 70  67
+
+
+F430 = 80  71
+
+
+
+
+50F0 = 30  54
+
+
+CA30 = 80  67
+
+
+F440 = 90  71
+
+
+
+
+5100 = 40  54
+
+
+CA40 = 90  67
+
+
+F450 = A0  71
+
+
+
+
+5110 = 50  54
+
+
+CA50 = A0  67
+
+
+F460 = B0  71
+
+
+
+
+5120 = 60  54
+
+
+CA60 = B0  67
+
+
+F470 = C0  71
+
+
+
+
+5130 = 70  54
+
+
+CA70 = C0  67
+
+
+F480 = D0  71
+
+
+
+
+5140 = 80  54
+
+
+CA80 = D0  67
+
+
+F490 = E0  71
+
+
+
+
+5150 = 90  54
+
+
+CA90 = E0  67
+
+
+F4A0 = F0  71
+
+
+
+
+5160 = A0  54
+
+
+CAA0 = F0  67
+
+
+F4B0 = 00  72
+
+
+
+
+5170 = B0  54
+
+
+CAB0 = 00  68 
+
+
+F4C0 = 10  72
+
+
+
+
+5180 = C0  54
+
+
+CAC0 = 10  68
+
+
+F4D0 = 20  72
+
+
+
+
+5190 = D0  54
+
+
+CAD0 = 20  68
+
+
+F4E0 = 30  72
+
+
+
+
+51A0 = E0  54
+
+
+CAE0 = 30  68
+
+
+F4F0 = 40  72
+
+
+
+
+51B0 = F0  54
+
+
+CAF0 = 40  68
+
+
+F500 = 50  72
+
+
+
+
+51C0 = 00  55
+
+
+CB00 = 50  68
+
+
+F510 = 60  72
+
+
+
+
+51D0 = 10  55
+
+
+CB10 = 60  68
+
+
+F520 = 70  72
+
+
+
+
+51E0 = 20  55
+
+
+CB20 = 70  68
+
+
+F530 = 80  72
+
+
+
+
+51F0 = 30  55
+
+
+CB30 = 80  68
+
+
+F540 = 90  72
+
+
+
+
+5200 = 40  55
+
+
+CB40 = 90  68
+
+
+F550 = A0  72
+
+
+
+
+5210 = 50  55
+
+
+CB50 = A0  68
+
+
+F560 = B0  72
+
+
+
+
+5220 = 60  55
+
+
+CB60 = B0  68
+
+
+F570 = C0  72
+
+
+
+
+5230 = 70  55
+
+
+CB70 = C0  68
+
+
+F580 = D0  72
+
+
+
+
+5240 = 80  55
+
+
+CB80 = D0  68
+
+
+F590 = E0  72
+
+
+
+
+5250 = 90  55
+
+
+CB90 = E0  68
+
+
+F5A0 = F0  72
+
+
+
+
+5260 = A0  55
+
+
+CBA0 = F0  68
+
+
+F5B0 = 00  73
+
+
+
+
+5270 = B0  55
+
+
+CBB0 = 00  69
+
+
+F5C0 = 10  73
+
+
+
+
+5280 = C0  55
+
+
+CBC0 = 10  69
+
+
+F5D0 = 20  73
+
+
+
+
+5290 = D0  55
+
+
+CBD0 = 20  69
+
+
+F5E0 = 30  73
+
+
+
+
+52A0 = E0  55
+
+
+CBE0 = 30  69
+
+
+F5F0 = 40  73
+
+
+
+
+52B0 = F0  55
+
+
+CBF0 = 40  69
+
+
+F600 = 50  73
+
+
+
+
+52C0 = 00  56
+
+
+CC00 = 50  69
+
+
+F610 = 60  73
+
+
+
+
+52D0 = 10  56
+
+
+CC10 = 60  69
+
+
+F620 = 70  73
+
+
+
+
+52E0 = 20  56
+
+
+CC20 = 70  69
+
+
+F630 = 80  73
+
+
+
+
+52F0 = 30  56
+
+
+CC30 = 80  69
+
+
+F640 = 90  73
+
+
+
+
+5300 = 40  56
+
+
+CC40 = 90  69
+
+
+F650 = A0  73
+
+
+
+
+5310 = 50  56
+
+
+CC50 = A0  69
+
+
+F660 = B0  73
+
+
+
+
+5320 = 60  56
+
+
+CC60 = B0  69
+
+
+F670 = C0  73
+
+
+
+
+5330 = 70  56
+
+
+CC70 = C0  69
+
+
+F680 = D0  73
+
+
+
+
+5340 = 80  56
+
+
+CC80 = D0  69
+
+
+F690 = E0  73
+
+
+
+
+5350 = 90  56
+
+
+CC90 = E0  69
+
+
+F6A0 = F0  73
+
+
+
+
+5360 = A0  56
+
+
+CCA0 = F0  69
+
+
+F6B0 = 00  74
+
+
+
+
+5370 = B0  56
+
+
+CCB0 = 00  6A
+
+
+F6C0 = 10  74
+
+
+
+
+5380 = C0  56
+
+
+CCC0 = 10  6A
+
+
+F6D0 = 20  74
+
+
+
+
+5390 = D0  56
+
+
+CCD0 = 20  6A
+
+
+F6E0 = 30  74
+
+
+
+
+53A0 = E0  56
+
+
+CCE0 = 30  6A
+
+
+F6F0 = 40  74
+
+
+
+
+53B0 = F0  56
+
+
+CCF0 = 40  6A
+
+
+F700 = 50  74
+
+
+
+
+53C0 = 00  57
+
+
+CD00 = 50  6A
+
+
+F710 = 60  74
+
+
+
+
+53D0 = 10  57
+
+
+CD10 = 60  6A
+
+
+F720 = 70  74
+
+
+
+
+53E0 = 20  57
+
+
+CD20 = 70  6A
+
+
+F730 = 80  74
+
+
+
+
+53F0 = 30  57
+
+
+CD30 = 80  6A
+
+
+F740 = 90  74
+
+
+
+
+5400 = 40  57
+
+
+CD40 = 90  6A
+
+
+F750 = A0  74
+
+
+
+
+5410 = 50  57
+
+
+CD50 = A0  6A
+
+
+F760 = B0  74
+
+
+
+
+5420 = 60  57
+
+
+CD60 = B0  6A
+
+
+F770 = C0  74
+
+
+
+
+5430 = 70  57
+
+
+CD70 = C0  6A
+
+
+F780 = D0  74
+
+
+
+
+5440 = 80  57
+
+
+CD80 = D0  6A
+
+
+F790 = E0  74
+
+
+
+
+5450 = 90  57
+
+
+CD90 = E0  6A
+
+
+F7A0 = F0  74
+
+
+
+
+5460 = A0  57
+
+
+CDA0 = F0  6A
+
+
+F7B0 = 00  75
+
+
+
+
+5480 = C0  57
+
+
+CDB0 = 00  6B
+
+
+F7C0 = 10  75
+
+
+
+
+5490 = D0  57
+
+
+CDC0 = 10  6B
+
+
+F7D0 = 20  75
+
+
+
+
+54A0 = E0  57
+
+
+CDD0 = 20  6B
+
+
+F7E0 = 30  75
+
+
+
+
+54B0 = F0  57
+
+
+CDE0 = 30  6B
+
+
+F7F0 = 40  75
+
+
+
+
+54C0 = 00  58
+
+
+CDF0 = 40  6B
+
+
+F800 = 50  75
+
+
+
+
+54D0 = 10  58
+
+
+CE00 = 50  6B
+
+
+F810 = 60  75
+
+
+
+
+54E0 = 20  58
+
+
+CE10 = 60  6B
+
+
+F820 = 70  75
+
+
+
+
+54F0 = 30  58
+
+
+CE20 = 70  6B
+
+
+F830 = 80  75
+
+
+
+
+5500 = 40  58
+
+
+CE30 = 80  6B
+
+
+F840 = 90  75
+
+
+
+
+5510 = 50  58
+
+
+CE40 = 90  6B
+
+
+F850 = A0  75
+
+
+
+
+5520 = 60  58
+
+
+CE50 = A0  6B
+
+
+F860 = B0  75
+
+
+
+
+5530 = 70  58
+
+
+CE60 = B0  6B
+
+
+F870 = C0  75
+
+
+
+
+5540 = 80  58
+
+
+CE70 = C0  6B
+
+
+F880 = D0  75
+
+
+
+
+5550 = 90  58
+
+
+CE80 = D0  6B
+
+
+F890 = E0  75
+
+
+
+
+5560 = A0  58
+
+
+CE90 = E0  6B
+
+
+F8A0 = F0  75
+
+
+
+
+5570 = B0  58
+
+
+CEA0 = F0  6B
+
+
+F8B0 = 00  76
+
+
+
+
+5580 = C0  58
+
+
+CEB0 = 00  6C
+
+
+F8C0 = 10  76
+
+
+
+
+5590 = D0  58
+
+
+CEC0 = 10  6C
+
+
+F8D0 = 20  76
+
+
+
+
+55A0 = E0  58
+
+
+CED0 = 20  6C
+
+
+F8E0 = 30  76
+
+
+
+
+55B0 = F0  58
+
+
+CEE0 = 30  6C
+
+
+F8F0 = 40  76
+
+
+
+
+55C0 = 00  59
+
+
+CEF0 = 40  6C
+
+
+F900 = 50  76
+
+
+
+
+55D0 = 10  59
+
+
+CF00 = 50  6C
+
+
+F910 = 60  76
+
+
+
+
+55E0 = 20  59
+
+
+CF10 = 60  6C
+
+
+F920 = 70  76
+
+
+
+
+55F0 = 30  59
+
+
+CF20 = 70  6C
+
+
+F930 = 80  76
+
+
+
+
+5600 = 40  59
+
+
+CF30 = 80  6C
+
+
+F940 = 90  76
+
+
+
+
+5610 = 50  59
+
+
+CF40 = 90  6C
+
+
+F950 = A0  76
+
+
+
+
+5620 = 60  59
+
+
+CF50 = A0  6C
+
+
+F960 = B0  76
+
+
+
+
+5630 = 70  59
+
+
+CF60 = B0  6C
+
+
+F970 = C0  76
+
+
+
+
+5640 = 80  59 
+
+
+CF70 = C0  6C
+
+
+F980 = D0  76
+
+
+
+
+5650 = 90  59
+
+
+CF80 = D0  6C
+
+
+F990 = E0  76
+
+
+
+
+5660 = A0  59
+
+
+CF90 = E0  6C
+
+
+F9A0 = F0  76
+
+
+
+
+5670 = B0  59
+
+
+CFA0 = F0  6C
+
+
+F9B0 = 00  77
+
+
+
+
+5680 = C0  59
+
+
+CFB0 = 00  6D
+
+
+F9C0 = 10  77
+
+
+
+
+5690 = D0  59
+
+
+CFC0 = 10  6D
+
+
+F9D0 = 20  77
+
+
+
+
+56A0 = E0  59
+
+
+CFD0 = 20  6D
+
+
+F9E0 = 30  77 
+
+
+
+
+56B0 = F0  59
+
+
+CFE0 = 30  6D
+
+
+F9F0 = 40  77
+
+
+
+
+56C0 = 00  5A
+
+
+CFF0 = 40  6D
+
+
+FA00 = 50  77
+
+
+
+
+56D0 = 10  5A
+
+
+D000 = 50  6D
+
+
+FA10 = 60  77
+
+
+
+
+56E0 = 20  5A
+
+
+
+
+
+FA20 = 70  77
+
+
+
+
+56F0 = 30  5A
+
+
+
+
+
+FA30 = 80  77
+
+
+
+
+5700 = 40  5A
+
+
+
+
+
+FA40 = 90  77
+
+
+
+
+5710 = 50  5A
+
+
+
+
+
+FA50 = A0  77
+
+
+
+
+5720 = 60  5A
+
+
+
+
+
+FA60 = B0  77
+
+
+
+
+5730 = 70  5A
+
+
+
+
+
+FA70 = C0  77
+
+
+
+
+5740 = 80  5A
+
+
+
+
+
+FA80 = D0  77
+
+
+
+
+5750 = 90  5A
+
+
+
+
+
+FA90 = E0  77
+
+
+
+
+5760 = A0  5A
+
+
+
+
+
+FAA0 = F0  77
+
+
+
+
+5770 = B0  5A
+
+
+
+
+
+FAB0 = 00  78
+
+
+
+
+5780 = C0  5A
+
+
+
+
+
+FAC0 = 10  78
+
+
+
+
+5790 = D0  5A
+
+
+
+
+
+FAD0 = 20  78
+
+
+
+
+57A0 = E0  5A
+
+
+
+
+
+FAE0 = 30  78
+
+
+
+
+57B0 = F0  5A
+
+
+
+
+
+FAF0 = 40  78
+
+
+
+
+57C0 = 00  5B
+
+
+
+
+
+FB00 = 50  78
+
+
+
+
+57D0 = 10  5B
+
+
+
+
+
+FB10 = 60  78
+
+
+
+
+57E0 = 20  5B
+
+
+
+
+
+FB20 = 70  78
+
+
+
+
+57F0 = 30  5B
+
+
+
+
+
+FB30 = 80  78
+
+
+
+
+5800 = 40  5B
+
+
+
+
+
+FB40 = 90  78
+
+
+
+
+5810 = 50  5B
+
+
+
+
+
+FB50 = A0  78
+
+
+
+
+5820 = 60  5B
+
+
+
+
+
+FB60 = B0  78
+
+
+
+
+5830 = 70  5B
+
+
+
+
+
+FB70 = C0  78
+
+
+
+
+5840 = 80  5B
+
+
+
+
+
+FB80 = D0  78
+
+
+
+
+5850 = 90  5B
+
+
+
+
+
+FB90 = E0  78
+
+
+
+
+5860 = A0  5B
+
+
+
+
+
+FBA0 = F0  78
+
+
+
+
+5870 = B0  5B
+
+
+
+
+
+FBB0 = 00  79
+
+
+
+
+5880 = C0  5B
+
+
+
+
+
+FBC0 = 10  79
+
+
+
+
+5890 = D0  5B
+
+
+
+
+
+FBD0 = 20  79
+
+
+
+
+58A0 = E0  5B
+
+
+
+
+
+FBE0 = 30  79 
+
+
+
+
+58B0 = F0  5B
+
+
+
+
+
+FBF0 = 40  79
+
+
+
+
+58C0 = 00  5C 
+
+
+
+
+
+FC00 = 50  79
+
+
+
+
+58D0 = 10  5C
+
+
+
+
+
+FC10 = 60  79
+
+
+
+
+58E0 = 20  5C
+
+
+
+
+
+FC20 = 70  79
+
+
+
+
+58F0 = 30  5C
+
+
+
+
+
+FC30 = 80  79
+
+
+
+
+5900 = 40  5C
+
+
+
+
+
+FC40 = 90  79
+
+
+
+
+5910 = 50  5C
+
+
+
+
+
+FC50 = A0  79
+
+
+
+
+5920 = 60  5C
+
+
+
+
+
+FC60 = B0  79
+
+
+
+
+5930 = 70  5C
+
+
+
+
+
+FC70 = C0  79
+
+
+
+
+5940 = 80  5C
+
+
+
+
+
+FC80 = D0  79
+
+
+
+
+5950 = 90  5C
+
+
+
+
+
+FC90 = E0  79
+
+
+
+
+5960 = A0  5C
+
+
+
+
+
+FCA0 = F0  79
+
+
+
+
+5970 = B0  5C
+
+
+
+
+
+FCB0 = 00  7A
+
+
+
+
+5980 = C0  5C
+
+
+
+
+
+FCC0 = 10  7A
+
+
+
+
+5990 = D0  5C
+
+
+
+
+
+FCD0 = 20  7A
+
+
+
+
+59A0 = E0  5C
+
+
+
+
+
+FCE0 = 30  7A
+
+
+
+
+59B0 = F0  5C
+
+
+
+
+
+FCF0 = 40  7A
+
+
+
+
+59C0 = 00  5D
+
+
+
+
+
+FD00 = 50  7A
+
+
+
+
+59D0 = 10  5D
+
+
+
+
+
+FD10 = 60  7A
+
+
+
+
+59E0 = 20  5D
+
+
+
+
+
+FD20 = 70  7A
+
+
+
+
+59F0 = 30  5D
+
+
+
+
+
+FD30 = 80  7A
+
+
+
+
+5A00 = 40  5D
+
+
+
+
+
+FD40 = 90  7A
+
+
+
+
+5A10 = 50  5D
+
+
+
+
+
+FD50 = A0  7A
+
+
+
+
+5A20 = 60  5D
+
+
+
+
+
+FD60 = B0  7A
+
+
+
+
+5A30 = 70  5D
+
+
+
+
+
+FD70 = C0  7A
+
+
+
+
+5A40 = 80  5D
+
+
+
+
+
+FD80 = D0  7A
+
+
+
+
+5A50 = 90 5D
+
+
+
+
+
+FD90 = E0  7A
+
+
+
+
+5A60 = A0  5D
+
+
+
+
+
+FDA0 = F0  7A
+
+
+
+
+5A70 = B0  5D
+
+
+
+
+
+FDB0 = 00  7B
+
+
+
+
+5A80 = C0  5D
+
+
+
+
+
+FDC0 = 10  7B
+
+
+
+
+5A90 = D0  5D
+
+
+
+
+
+FDD0 = 20  7B
+
+
+
+
+5AA0 = E0  5D
+
+
+
+
+
+FDE0 = 30  7B
+
+
+
+
+5AB0 = F0  5D
+
+
+
+
+
+FDF0 = 40  7B
+
+
+
+
+5AC0 = 00  5E
+
+
+
+
+
+FE00 = 50  7B
+
+
+
+
+5AD0 = 10  5E
+
+
+
+
+
+FE10 = 60  7B
+
+
+
+
+5AE0 = 20  5E
+
+
+
+
+
+FE20 = 70  7B
+
+
+
+
+5AF0 = 30  5E
+
+
+
+
+
+FE30 = 80  7B
+
+
+
+
+5B00 = 40  5E
+
+
+
+
+
+FE40 = 90  7B
+
+
+
+
+5B10 = 50  5E
+
+
+
+
+
+FE50 = A0  7B
+
+
+
+
+5B20 = 60  5E
+
+
+
+
+
+FE60 = B0  7B
+
+
+
+
+5B30 = 70  5E
+
+
+
+
+
+FE70 = C0  7B
+
+
+
+
+5B40 = 80  5E
+
+
+
+
+
+FE80 = D0  7B
+
+
+
+
+5B50 = 90  5E
+
+
+
+
+
+FE90 = E0  7B
+
+
+
+
+5B60 = A0  5E
+
+
+
+
+
+FEA0 = F0  7B
+
+
+
+
+5B70 = B0  5E
+
+
+
+
+
+FEB0 = 00  7C
+
+
+
+
+5B80 = C0  5E
+
+
+
+
+
+FEC0 = 10  7C
+
+
+
+
+5B90 = D0  5E
+
+
+
+
+
+FED0 = 20  7C
+
+
+
+
+5BA0 = E0  5E
+
+
+
+
+
+FEE0 = 30  7C
+
+
+
+
+5BB0 = F0  5E
+
+
+
+
+
+FEF0 = 40  7C
+
+
+
+
+5BC0 = 00  5F
+
+
+
+
+
+FF00 = 50  7C
+
+
+
+
+5BD0 = 10  5F
+
+
+
+
+
+FF10 = 60  7C
+
+
+
+
+5BE0 = 20  5F
+
+
+
+
+
+FF20 = 70  7C
+
+
+
+
+5BF0 = 30  5F
+
+
+
+
+
+FF30 = 80  7C
+
+
+
+
+5C00 = 40  5F
+
+
+
+
+
+FF40 = 90  7C
+
+
+
+
+5C10 = 50  5F
+
+
+
+
+
+FF50 = A0  7C
+
+
+
+
+5C20 = 60  5F
+
+
+
+
+
+FF60 = B0  7C
+
+
+
+
+5C30 = 70  5F
+
+
+
+
+
+FF70 = C0  7C
+
+
+
+
+5C40 = 80  5F
+
+
+
+
+
+FF80 = D0  7C
+
+
+
+
+5C50 = 90  5F
+
+
+
+
+
+FF90 = E0  7C
+
+
+
+
+5C60 = A0  5F
+
+
+
+
+
+FFA0 = F0  7C
+
+
+
+
+5c70 = B0  5F
+
+
+
+
+
+FFB0 = 00  7D
+
+
+
+
+5C80 = C0  5F
+
+
+
+
+
+FFC0 = 10  7D
+
+
+
+
+5C90 = D0  5F
+
+
+
+
+
+FFD0 = 20  7D
+
+
+
+
+5CA0 = E0  5F
+
+
+
+
+
+FFE0 = 30  7D
+
+
+
+
+5CB0 = F0  5F
+
+
+
+
+
+FFF0 = 40  7D
+
+
+
+
+5CC0 = 00  60
+
+
+
+
+
+10000 = 50  7D
+
+
+
+
+5CD0 = 10  60
+
+
+
+
+
+
+
+
+
+
+5CE0 = 20  60
+
+
+
+
+
+
+
+
+
+
+5CF0 = 30  60
+
+
+
+
+
+
+
+
+
+
+5D00 = 40  60
+
+
+
+
+
+
+
+
+
+
+5D10 = 50  60
+
+
+
+
+
+
+
+
+
+
+5D20 = 60  60
+
+
+
+
+
+
+
+
+
+
+5D30 = 70  60
+
+
+
+
+
+
+
+
+
+
+5D40 = 80  60
+
+
+
+
+
+
+
+
+
+
+5D50 = 90  60
+
+
+
+
+
+
+
+
+
+
+5D60 = A0  60
+
+
+
+
+
+
+
+
+
+
+5D70 = B0  60
+
+
+
+
+
+
+
+
+
+
+5D80 = C0  60
+
+
+
+
+
+
+
+
+
+
+5D90 = D0  60
+
+
+
+
+
+
+
+
+
+
+5DA0 = E0  60
+
+
+
+
+
+
+
+
+
+
+5DB0 = F0  60
+
+
+
+
+
+
+
+
+
+
+5DC0 = 00  61
+
+
+
+
+
+
+
+
+
+
+5DD0 = 10  61
+
+
+
+
+
+
+
+
+
+
+5DE0 = 20  61
+
+
+
+
+
+
+
+
+
+
+5DF0 = 30  61
+
+
+
+
+
+
+
+
+
+
+5E00 = 40  61
+
+
+
+
+
+
+
+
+
+
+5E10 = 50  61
+
+
+
+
+
+
+
+
+
+
+5E20 = 60  61
+
+
+
+
+
+
+
+
+
+
+5E30 = 70  61
+
+
+
+
+
+
+
+
+
+
+5E40 = 80  61
+
+
+
+
+
+
+
+
+
+
+5E50 = 90  61
+
+
+
+
+
+
+
+
+
+
+5E60 = A0  61
+
+
+
+
+
+
+
+
+
+
+5E70 = B0  61
+
+
+
+
+
+
+
+
+
+
+5E80 = C0  61
+
+
+
+
+
+
+
+
+
+
+5E90 = D0  61
+
+
+
+
+
+
+
+
+
+
+5EA0 = E0  61
+
+
+
+
+
+
+
+
+
+
+5EB0 = F0  61
+
+
+
+
+
+
+
+
+
+
+5EC0 = 00  62
+
+
+
+
+
+
+
+
+
+
+5ED0 = 10  62
+
+
+
+
+
+
+
+
+
+
+5EE0 = 20  62
+
+
+
+
+
+
+
+
+
+
+5EF0 = 30  62
+
+
+
+
+
+
+
+
+
+
+5F00 = 40  62
+
+
+
+
+
+
+
+
+
+
+5F10 = 50  62
+
+
+
+
+
+
+
+
+
+
+5F20 = 60  62
+
+
+
+
+
+
+
+
+
+
+5F30 = 70  62
+
+
+
+
+
+
+
+
+
+
+5F40 = 80  62
+
+
+
+
+
+
+
+
+
+
+5F50 = 90  62
+
+
+
+
+
+
+
+
+
+
+5F60 = A0  62
+
+
+
+
+
+
+
+
+
+
+5F70 = B0  62
+
+
+
+
+
+
+
+
+
+
+5F80 = C0  62
+
+
+
+
+
+
+
+
+
+
+5F90 = D0 62
+
+
+
+
+
+
+
+
+
+
+5FA0 = E0  62
+
+
+
+
+
+
+
+
+
+
+5FB0 = F0  62
+
+
+
+
+
+
+
+
+
+
+5FC0 = 00  63
+
+
+
+
+
+
+
+
+
+
+5FD0 = 10  63
+
+
+
+
+
+
+
+
+
+
+5FE0 = 20  63
+
+
+
+
+
+
+
+
+
+
+5FF0 = 30  63
+
+
+
+
+
+
+
+
+
+
+6000 = 40  63
+
+
+
+
+
+
+
+
+
+
+
+
+3C513 = 4C 81 C5	 
+
+3C591 = 48 A9 06 8D 00 80 A9 09 8D 01 80 20 10 9F 68 4C 4E C6
+
+
+Yukarıdaki 2 ofsete o kodları uyguladıktan sonra boş bölümlerin aktif olması için 2. bölümümüzün ofseti 13F20 ofsetidir. Burada normalde 
+boş bölümler vardır. İşte bu uygulanan yama programı ile burada 4CC0 - C600 – F010 ve 119C0 lı bölümlerin aktif olmasını sağlayacak 
+kodları oluşturuyor. 
+
+
+13F20 ofsetinden 14010 ofsetine kadar aşağıdaki kodları uyguluyoruz.   
+
+
+13F20 = 48 A9 07 8D 00 80 A9 02 8D 01 80 A9 B0 85 D0 A9
+13F30 = AC 85 D1 A9 00 85 D2 A9 50 85 D3 B1 D0 91 D2 A5
+13F40 = D0 C9 FF D0 09 A5 D1 C9 BF D0 03 68 D0 0E E6 D0
+13F50 = D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 48 A9 07 8D
+13F60 = 00 80 A9 06 8D 01 80 A9 F0 85 D0 A9 A5 85 D1 A9
+13F70 = 50 85 D2 A9 63 85 D3 B1 D0 91 D2 A5 D0 C9 FF D0
+13F80 = 09 A5 D1 C9 AF D0 03 68 D0 0E E6 D0 D0 02 E6 D1
+13F90 = E6 D2 D0 02 E6 D3 D0 DF 48 A9 07 8D 00 80 A9 07
+13FA0 = 8D 01 80 A9 00 85 D0 A9 B0 85 D1 A9 60 85 D2 A9
+13FB0 = 6D 85 D3 B1 D0 91 D2 A5 D0 C9 FF D0 09 A5 D1 C9
+13FC0 = BF D0 03 68 D0 0E E6 D0 D0 02 E6 D1 E6 D2 D0 02
+13FD0 = E6 D3 D0 DF 48 A9 07 8D 00 80 A9 08 8D 01 80 A9
+13FE0 = B0 85 D0 A9 B9 85 D1 A9 60 85 D2 A9 7D 85 D3 B1
+13FF0 = D0 91 D2 A5 D0 C9 4F D0 08 A5 D1 C9 BC D0 02 68
+14000 = 60 E6 D0 D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 E0 
+
+
+
+Bu iki işlemi uyguladıktan sonra artık 4CC0 – 6000 arası bölümleri, C600 – D010 arası bölümleri, F010 – 10010 arası bölümleri ve 119C0 – 11C60 arası bölümleri birlikte kullanabiliriz.  
+
+
+-------------------------------------------------------------------------
+
+4CC0 lı bölümleri aşağıdaki yöntemle önceden kullanmışsak; 
+
+Oyunlarımızda önceden 4CC0 lı bölümler için bu aşağıdaki yöntemi kullanmış ve boş bölümleri büyük oranda doldurmuşsak artık buranın kodlarını değiştirmiyoruz. 
+Dolayısıyla 13E34 ve 13E38 ofsetindeki 4CC0 lı bölümler için 00 50 yer gösterme kodların bir işlevi olmuyor.  
+
+48C7 ofsetine gidip 4C 38 A1 yazıyoruz ve sonrasında 4148 ofsetine gidip şu kodları giriyoruz
+
+4140 = 1B 09 80 85 1B E6 3A 60 A9 B0 85 D0 A9 AC 85 D1
+4150 = A9 00 85 D2 A9 60 85 D3 B1 D0 91 D2 A5 D0 C9 FF
+4160 = D0 09 A5 D1 C9 BF D0 03 4C E4 A1 4C EB A1 
+
+41F4 ofsetine de şu kodları giriyoruz
+
+41F4 = 8E 01 80 60 A9 0B 85 ED 4C BB A8 E6 D0 D0 02 E6
+4200 = D1 E6 D2 D0 02 E6 D3 4C 48 A1
+
+4155 ofsetindeki 60 kodu yerine 50 yazarsak 00 50 ile yer gösterme kodlarımız başlar.  
+
+
+---------------------------------------------------------------------
+
+Kodların Dizilim Mantığı: 
+
+
+13F20 = 48 A9 07 8D 00 80 A9 02 8D 01 80 A9 B0 85 D0 A9
+               AC 85 D1 A9 00 85 D2 A9 50 85 D3 B1 D0 91 D2 A5
+            D0 C9 FF D0 09 A5 D1 C9 BF D0 03 68 D0 0E E6 D0
+            D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 
+
+13F5C = 48 A9 07 8D 00 80 A9 06 8D 01 80 A9 F0 85 D0 A9 
+                A5 85 D1 A9 50 85 D2 A9 63 85 D3 B1 D0 91 D2 A5 
+             D0 C9 FF D0 09 A5 D1 C9 AF D0 03 68 D0 0E E6 D0 
+             D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 
+
+13F98 = 48 A9 07 8D 00 80 A9 07 8D 01 80 A9 00 85 D0 A9 
+               B0 85 D1 A9 60 85 D2 A9 6D 85 D3 B1 D0 91 D2 A5 
+            D0 C9 FF D0 09 A5 D1 C9 BF D0 03 68 D0 0E E6 D0 
+            D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 
+
+13FD4 = 48 A9 07 8D 00 80 A9 08 8D 01 80 A9 B0 85 D0 A9 
+                B9 85 D1 A9 60 85 D2 A9 7D 85 D3 B1 D0 91 D2 A5 
+             D0 C9 4F D0 08 A5 D1 C9 BC D0 02 68 60 E6 D0 D0 
+             02 E6 D1 E6 D2 D0 02 E6 D3 D0 E0 
+ 
+
+
+B0 AC kodları 4CC0 ofsetini gösteriyor. Burada A = 4 yi ifade ediyor  / FF BF kodları da bu yer göstermelerin 40 63 yer gösterme kodları ile 600F ofsetinde bittiğini belirliyor.  
+
+F0 A5 kodları C600 ofsetini gösteriyor. Burada A = C yi ifade eder   /  FF AF kodları da bu yer göstermelerin 50 6D yer gösterme kodları ile D00F ofsetinde bittiğini belirliyor.  
+ 
+00 B0 kodları F010 ofsetini gösteriyor. Burada B = F yi ifade eder   /  FF BF kodları da bu yer göstermelerin 50 7D yer gösterme kodları ile 1000F ofsetinde bittiğini belirliyor.  
+
+B0 B9 kodları 119C0 ofsetini gösteriyor. Burada B = 1 yi ifade eder  / 4F BC kodları da bu yer göstermelerin F0 7F yer gösterme kodları ile 11C5F ofsetinde bittiğini belirliyor
+
+
+Her bir bölümün başlangıç kodları 48 kodu ile başlar ve bir sonraki bölümün 48 koduna kadar devam eder.
+
+     
+13F27 deki 02 kodunu; 
+
+03 yapınca ve yer gösterme kodlarını 00 50 yapınca 6CC0 ofsetini gösteriyor
+
+03 yapınca ve yer gösterme kodlarını da 00 60 yapınca 7CC0 ofsetini gösteriyor
+
+
+04 kodu ile yer gösterme kodlarını 00 50 yapınca 8CC0 ofsetini gösteriyor
+
+05 kodu ile ACC0 ofsetini gösteriyor
+
+06 kodu ile CCC0 ofsetini gösteriyor
+
+07 kodu ile ECC0 ofsetini gösteriyor
+
+08 kodu ile 10CC0 ofsetini gösteriyor
+
+09 kodu ile 12CC0 ofsetini gösteriyor
+
+0A kodu ile 14CC0 ofsetini gösteriyor
+
+0B kodu ile 16CC0 ofsetini gösteriyor
+
+0C kodu ile 18CC0 ofsetini gösteriyor
+
+
+13F27 deki bu kodları arttırdıkça 2000 civarı sonrasındaki kodları göstermiş oluruz. Tabi bu 00 50 ile böyle olur. 00 60 olursa 1000 kod sonrasını göstermiş oluruz.    
+
+
+13F2C ofsetindeki B0 kodu ile 13F30 ofsetindeki AC kodu 4CC0 ofsetini gösteriyor
+
+C0 yapınca 4CD0 ofsetini gösteriyor /  D0 kodu ile 4CE0 ofsetini gösteriyor. Yani 00 50 yer gösterme kodları için başlangıç ofseti orası oluyor 
+
+
+00 AD kodu ile 4D10 ofsetini gösteriyor
+
+13F2C ofsetine B0 kodu ile 13F30 ofsetine de AD kodu girersek 4DC0 ofsetini gösteriyor
+
+
+
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de A0 kodunu girersek ve 13F27 ofsetindeki kodu 01 yapınca 00 50 yer gösterme kodları ile 2010 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de A0 kodunu girersek ve 13F27 ofsetindeki kodu 03 yapınca 00 50 yer gösterme kodları ile 6010 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de A0 kodunu girersek ve 13F27 ofsetindeki kodu 03 yapınca 00 60 yer gösterme kodları ile 7010 ofsetini göstermiş oluruz.
+
+13F2C ofsetine B0 kodunu 13F30 ofsetine de BC kodunu girersek ve 13F27 ofsetindeki kodu 0A yapınca 00 50 yer gösterme kodları ile 15CC0 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de BF kodunu girersek ve 13F27 ofsetindeki kodu 0B yapınca 00 50 yer gösterme kodları ile 17F10 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de A0 kodunu girersek ve 13F27 ofsetindeki kodu 0D yapınca 00 50 yer gösterme kodları ile 1A010 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 90 kodunu 13F30 ofsetine de B8 kodunu girersek ve 13F27 ofsetindeki kodu 13 yapınca 00 50 yer gösterme kodları ile 278A0 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 90 kodunu 13F30 ofsetine de B9 kodunu girersek ve 13F27 ofsetindeki kodu 1B yapınca 00 50 yer gösterme kodları ile 379A0 ofsetini göstermiş oluruz.
+
+13F2C ofsetine 00 kodunu 13F30 ofsetine de BD kodunu girersek ve 13F27 ofsetindeki kodu 1D yapınca 00 50 yer gösterme kodları ile 3BD10 ofsetini göstermiş oluruz.
+
+
+
+Aşağıdaki tabloda baştan itibaren 3C000 ofsetine kadar olan tüm bölümlerin yer gösterme kodları mevcut.    
+
+
+
+   
+13F2C ofsetine 00 kodunu 13F30 ofsetine de BD kodunu girersek ve 13F27 ofsetindeki kodu 1D yapınca 00 50 yer gösterme kodları ile 3BD10 ofsetini göstermiş oluruz.
+
+Bu örnekteki pembe ile belirttiğim 2 yer gösterme bölümleri yukarıdaki tablodaki ofsetlere göre belirlenir. 00 ve 1D arasındaki kodlarda 13F27 deki yeşil ile belirttiğim bölüme
+girdiğimiz kodları ifade eder. Oradaki kod ne ise o kodun altındaki ofsetleri belirlemişsiniz demektir. Tabi pembe ile belirttiğim 2 yer gösterme koduyla nereyi gösteriyorsanız oraya
+giriyorsunuz özelliğiniz kodlarını.    
+
+
+
+--------------------------------------------------------------------
+
+13F20 = 48 A9 07 8D 00 80 A9 02 8D 01 80 A9 B0 85 D0 A9
+13F30 = AC 85 D1 A9 00 85 D2 A9 50 85 D3 B1 D0 91 D2 A5
+13F40 = D0 C9 FF D0 09 A5 D1 C9 BF D0 03 68 D0 0E E6 D0
+13F50 = D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 48 A9 07 8D
+13F60 = 00 80 A9 06 8D 01 80 A9 F0 85 D0 A9 A5 85 D1 A9
+13F70 = 50 85 D2 A9 63 85 D3 B1 D0 91 D2 A5 D0 C9 FF D0
+13F80 = 09 A5 D1 C9 AF D0 03 68 D0 0E E6 D0 D0 02 E6 D1
+13F90 = E6 D2 D0 02 E6 D3 D0 DF 48 A9 07 8D 00 80 A9 07
+13FA0 = 8D 01 80 A9 00 85 D0 A9 B0 85 D1 A9 60 85 D2 A9
+13FB0 = 6D 85 D3 B1 D0 91 D2 A5 D0 C9 FF D0 09 A5 D1 C9
+13FC0 = BF D0 03 68 D0 0E E6 D0 D0 02 E6 D1 E6 D2 D0 02
+13FD0 = E6 D3 D0 DF 48 A9 07 8D 00 80 A9 08 8D 01 80 A9
+13FE0 = B0 85 D0 A9 B9 85 D1 A9 60 85 D2 A9 7D 85 D3 B1
+13FF0 = D0 91 D2 A5 D0 C9 4F D0 08 A5 D1 C9 BC D0 02 68
+14000 = 60 E6 D0 D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 E0 
+
+
+Yukarıda mavi ile gösterdiğim kodlar o 4 boş bölümün yer gösterme kodları oluyor. 
+
+Pembe ile gösterdiğim kodlarda o 4 bölümün ofset olarak nerede başlayıp nerede biteceğini gösteriyor. 
+
+13F34 ofsetindeki 00 kodu ve 13F38 ofsetindeki 50 kodları 4CC0 lı bölümler için yer gösterme başlangıç kodları oluyor ve bu şekilde 40 63 kodlarıyla 6000 e kadar devam eder. 
+
+Şimdi burada birde pembe renkli kodlarımız vardı... Bu kodlarda 13F42 ofsetindeki FF kodu ve 13F48 ofsetindeki BF kodları oluyor. İlk FF kodu 600F ye kadar kullanıldığı için FF 
+olarak yer alır. Sonraki BF kodu da 4CC0 lı bölümlerde 5 kodu B ile ifade edildiği için BF olarak burada yer alır. 
+
+
+Sonrasında C600 lü bölümde de 13F70 ve 13F74 deki 50 63 kodları da C600 lü bölümlerin yer gösterme kodları oluyor. 
+
+Pembe renkli FF kodu da yine aynı şekilde D00F ye kadar gittiği için FF ile ifade edilir. AF kodu da C600 lü bölümlerde C başlangıç kodu A ile ifade edildiği için AF olarak geçer. 
+
+Bilirsiniz C li başlangıçlar A ile ifade edilir, D li başlangıçlar B ile, sonrasında E' li başlangıçlar yine A ile ve F' li başlangıçlarda B ile... Bunu müzik kodlarının bulunduğu 1A000 ve 1F000 lı 
+bölümlerde de böyle olduğunu hatırlarsınız. Orada 1C000 lı bölümler A ile ifade edilir. 00 A0 ile 1C010 ofsetini göstermek gibi... 
+
+
+Sonra 3. boş bölümümüz olan F010 - 10000 arası boş bölümler içinde 60 6D kodları yer gösterme başlangıç kodları oluyor ve pembe ile belirttiğim FF BF kodları da 4CC0 lı bölümlerde 
+olduğu gibi F010 ve 1000F arasını belirleyen kodlar oluyor. 
+
+
+4. bölümde 119C0 ve 11C52 arası oluyor. Şimdi burada da 60 7D kodları yer gösterme başlangıç kodları oluyor. Pembe renkli 4F BC kodları da 119C0 ve 11C5F arasındaki bölümleri 
+kullanabilmemizi sağlıyor. 
+
+
+Şimdi biliyorsunuz 11C50 den sonra 12000' e kadar boş bölüm mevcuttur ama buraları kullanamıyoruz. Zira 1. neden 00 50 ve F0 7F arasındaki kodlarla yer gösterme olur ve 00 80 
+veya 00 40 gibi önceki kodları kullanamıyoruz.
+
+2.nedeni de en alttaki son kodlarımız olan pembe ile belirttiğim 4F BC kodları da 11C5F ofsetine kadar olan bölümleri belirttiği için buradan aşağısını kullanamıyoruz. Ama şunu yaparsak 
+mesela 4F yerine FF yazarsak ve BC kodu yerine de BF yazarsak 12000 lere kadar tüm boş bölümleri kullanabiliriz. Tabi bu arada yer gösterme olarak diyelim burayı 00 50 ile veya 
+50 63 gibi kodlarla başlatırsak 12000 lere kadar gidebiliriz. Zira 11C50 de F0 7F ile yer gösterme kodlarımız bitiyor. 
+
+
+
+Eğer önceki oyunlarınızda 4CC0 lı bölümleri diğer yöntemle 48C7 ofsetine 4C 38 A1 kodlarını girip 00 60 ile başlatmışsanız eğer C600 ve F010 lu bölümlerle çakışma
+yaşamaması için o bölümleri bu verdiğim pembe ve yeşil kodlarını ayarlayarak baştan sona kadar seçeceğiniz istediğiniz boş bölümleri 00 50 ile başlatabilirsiniz. 
+
+
+Bu arada biliyorsunuz her maçta takım kadrolarını değiştirme konusu var ve oraya girdiğimiz bazı kodlar sayesinde her istediğimiz kadar maçta takım kadrolarını değiştirebiliyoruz. 48C4 
+ofsetine yer gösterme yapıp bu tarz kodlar  C9 01 D0 1A A2 00 A9 0B 85 ED A0 00 BD 00 FE 99 00 03 E8 98 18 69 0C A8 C9 84 90 F0 68 60  ile her bir kadrosunu değiştireceğimiz maçlar 
+için kodlar irebiliyoruz. Şimdi normalde 15-20 maçta kadro değiştirseniz bu yukarıdaki sayıda birçok kodu her maç için girmeniz gerekiyor. İşte bunu şuana kadar 00 50 gibi kodlarla 4CC0 lı 
+bölümlere giriyorduk ve en üstteki 00 50 ve F0 7F arasındaki yer gösterme kodlarını kullanıyorduk. İşte buna gerek kalmadan yani bu 00 50 ve F0 7F arası yer gösterme kodlarımızı kullanmaya 
+gerek kalmadan 48C4 ofsetine 4C B0 AC kodlarını yazarak 4CC0 ofsetinden itibaren her maçta takım kadromuzu değiştirme kodlarını 4CC0 lı bölümlere girebiliriz. Bu 4CC0 ve 600F arası bölümler 
+zaten 4000 lü bölümlerin başında tanımlı olduğu için hiç 00 50, 50 63, 60 6D ve 60 7D gibi yer gösterim kodlarını kullanmadan direk oraya girebiliriz. 
+
+Şimdi bunu yaptığımızda 00 50 yer gösterme kodlarının başlangıcını neresi yapacağız diye sorabilirsiniz. Bunu da yukarıdaki verdiğim tablo ve örneklere göre istediğiniz boş bölümleri göstererek 
+oralardan başlatabilirsiniz.
+
+Mesela bu aşağıdaki 13F27 ofsetindeki 02 kodunu 0A yapın ve 13F2C ofsetine B0 kodunu 13F30 ofsetine de BC kodunu girerseniz 00 50 yer gösterme kodları ile 15CC0 ofsetini göstermiş 
+olursunuz. Yani buradan itibaren 00 50 yer gösterme kodlarımızla özelliklerimizi buraya girebiliriz. 
+
+13F20 = 48 A9 07 8D 00 80 A9 0A 8D 01 80 A9 B0 85 D0 A9
+               BC 85 D1 A9 00 85 D2 A9 50 85 D3 B1 D0 91 D2 A5
+            D0 C9 FF D0 09 A5 D1 C9 BF D0 03 68 D0 0E E6 D0
+            D0 02 E6 D1 E6 D2 D0 02 E6 D3 D0 DF 
+
+
+Tabi bu boş bölümler kısa ve 16000 de bitiyor. Bu durumda gerisi içinde bir başka boş bölümü göstereceksiniz. Yani 48 ile başlayan ve DF ile biten aynı kodları bu kodların sonuna ekleyerek yeşil, 
+pembe ve mavi yer gösterme kodlarımızı da nerede kalmışsak, ona göre hesap edip buradan gerekli kodları girerek devam ettirebiliriz.  
+ 
+Tabi 13F20 ve 14000 arasındaki o kodlarımızdan sonra boşluk yok, yani 14010 da kodlar olduğu için bu 48 ile başlayan ve DF ile biten o kodları nereye gireceğiz derseniz 
+
+3C591 = 48 A9 06 8D 00 80 A9 09 8D 01 80 20 10 9F 68 4C 4E C6
+
+Buradaki bu 20 10 9F kodları yerine 20 10 9E kodlarını girerek 13E20 ofsetini göstermiş oluruz ve 13F20 yerine 13E20 ye bu kodlarımızı girip istediğimiz sayıda 48 ve DF arasındaki kodları araya 
+yerleştirebileceğiz. Bu kodları araya girmeniz gerekiyor çünkü en sondaki 48 ile başlayan 60 7D yer gösterme kodlarının bölümlerine ait kodlarda E0 gibi kapama kodu vardır. Bu yüzden araya 
+girmeniz gerekiyor. 
+
+
+4CC0 lı bölümlerdeki kadro özelliği örneğinde olduğu gibi bir özelliğin kendi bölümünde boş ofsetler varsa eğer o bölümleri kendi özelliği için kullanın. 38000 li bölümlerdeki özellikler için 3BD00 
+ve 3C000 lı boş bölümleri kullanmak gibi. Yine animasyon kodları için 2BEB0 ve 2C000 arası boş bölümleri kullanmak gibi.  
+
+
+
+Bu Doküman tsubasatr.net sitesi adına Hiena tarafından hazırlanmıştır   
+
+
+
+

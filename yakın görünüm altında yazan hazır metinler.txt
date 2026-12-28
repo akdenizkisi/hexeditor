@@ -1,0 +1,64 @@
+A0 - Topu kurtaracam
+A1 - Hadi.
+A2 - Iste..
+A3 - Hadi .. şut ismi.
+A4 - Ahh! Şut ismi.
+A5 - Har.. Şut ismi
+A6 - Hepiniz geberin.
+A7 - OK!
+A8 - OK!
+A9 - Tut bakalım!
+AA - Hadi Taro
+AB - OK !!
+AC - Kazu
+AD - Kardeşim
+AE - hazır
+AF - Ahh ---- !
+B0 - Ha!! 
+B1 - Bu iş bu kadar!
+B3 - İste bu benim ... Şutum!!
+B5 - Evet
+B6 - Hadi Hyuga
+B7 - Tsubasa!
+B8 - GOL!!
+B9 - Şutlarımızı Durduramazsın!
+BA - !!!  Şut ismi !
+BC - Şut ismi !
+BD - Al Bunu   Şut ismi !!
+BE - Hazır ol!!
+BF - Juan Dias bir dahi!
+C1 - Napolleon
+C3 - Bu da mı? (3. maçta meao topları kurtardıktan sonra dediği cümle.)
+C4 -  UÇ!!
+C5 - İmkânsız!!
+C8 - Yolumdan Çekil!! 
+CB - Misaki
+CD - Dias!
+CE - Pascal!
+CF - Arjantin sorunsuz icra edildi
+D1 - Sawada!
+D2 - Hyuga ve Sawada'dan Toho combi!!
+D4 - Hallet!
+D5 - Bizim özel atağımız!
+D6 - Bende!
+D7 - .
+D8 - Bu sut girmez!
+D9 - Cekilin geliyorum!
+DA - hadi bloc!
+DB - İstemediğin kadar uç!
+DC - Ohh! Tsubasa's olmadı!
+DE - URYAA ------!
+DF - HIYYAAA-----!
+E1 - HAH ----!!
+E5 - Geliyor
+E6 - Kimse yok..!
+E7 - No GK kalede (spikerin sözleri)
+EA - (yazı yazmaz, yakın görünümün altı boş olur.)
+EB - Tsubasa's ...... şut yaptılar!
+ED- Tachibana Skylab!
+EF - Li kardeşler ..... Şut! (Siz hangi şutu almışsanız o şutun adı yazar)
+
+Arkadaşlar 01 den sonrasında çoğunlukla oyunun mesajları. İşte; GK uçuyor, enerji kalmadı, pas attı, pas verdi vs vs. Şut için çalım için falan bunlar yeterli.  Umarım işinizi görür.
+
+PAYLAŞAN: S.Carlos
+

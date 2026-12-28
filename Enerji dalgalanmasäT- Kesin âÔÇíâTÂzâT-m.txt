@@ -1,0 +1,70 @@
+38066 4C 10 FD EA Yaz. 3FD20 Ofsetine gel.Su kodu yaz.
+
+3FD20 : A0 00 B1 34 C9 00 D0 08 A0 01 B1 34 4C 61 80 68
+3FD30 : A0 00 B1 34 C9 63 D0 08 A0 01 B1 34 4C 5A 80 68
+3FD40 : A0 00 B1 34 C9 60 D0 04 4C 28 FD 68 A0 00 B1 34
+3FD50 : C9 35 D0 04 4C 28 FD 68 A0 00 B1 34 C9 22 D0 00
+3FD60 : 4C 18 FD 68 FF FF FF FF FF FF FF FF FF FF FF FF
+
+Siradan oyuncular
+Schneider oyuncu kodu
+Diaz oyuncu kodu
+Furanodaki Matsuyama oyuncu kodu
+
+28 FD KODU 3FD38 Ofsetini gösterir.
+3FD38 deki kodlar : A0 01 B1 34 4C 5A 80 68
+
+18 FD KODU 3FD28 Ofsetini gösterir.
+3FD28 deki kodlar : A0 01 B1 34 4C 61 80 68
+
+
+
+Bu oyuncular kendi takimlarindaki tüm özellikleri aynen kalir.Bizim takimlarimizda bu oyuncularda enerji dalgalanmasi olur.Diger takimimiza aldigim tüm oyuncularda enerji dalgalanmasi olmaz.Ayrica diger oyuncularin skilleri aynen korunur. Ayrica bu kodlari baska yer gösterme yapacaksaniz  18 FD ve 28 FD de oldugu gibi oradaki kodlar nerde ise o yerine yer gösterimini yapacaksiniz.
+
+
+Ayrica bu üç oyuncuyu kendi maçlarinda hizli kosup sinirlenmesi,diger tüm maçlarda enerji dalgalanmasi olmaz.Mesela Schnerderi Almanya maçinda bizim takimda enerji dalgalanmasi olmaz.Skill sabitleme olur.Rakip takimda Schneider hizli kosar,Sinirlenir.Diger tüm maçlarda zaten oyuncularda enerji dalgalanmasi olmaz.
+
+
+
+Iste kod;
+
+38066 4C 10 FD EA Yaz. 3FD20 Ofsetine gel.Su kodu yaz.
+
+
+3FD20 : A0 00 B1 34 C9 00 D0 08 A0 01 B1 34 4C 61 80 68
+3FD30 : A0 00 B1 34 C9 63 D0 1E A5 26 C9 1F D0 0E A5 34
+3FD40 : C9 FC D0 08 A0 01 B1 34 4C 5A 80 68 A5 26 C9 00
+3FD50 : D0 00 4C 18 FD 68 A0 00 B1 34 C9 60 D0 1E A5 26
+3FD60 : C9 1E D0 0E A5 34 C9 F0 D0 08 A0 01 B1 34 4C 34
+3FD70 : FD 68 A5 26 C9 00 D0 00 4C 18 FD 68 A0 00 B1 34
+3FD80 : C9 35 D0 1E A5 26 C9 0A D0 0E A5 34 C9 F0 D0 08
+3FD90 : A0 01 B1 34 4C 34 FD 68 A5 26 C9 00 D0 00 4C 18
+3FDA0 : FD 68 A0 00 B1 34 C9 22 D0 00 B1 34 4C 61 80 68
+
+Schneider oyuncu kodu
+Schneiderin Almanya maçinda rakip takim mevkisi( 11 Numara )
+Almanya maçi kodu
+Diaz oyuncu kodu
+Diazin Arjantin maçinda rakip takim mevkisi( 10 Numara )
+Arjantin maçi kodu
+Furonodaki Matsuyama oyuncu kodu
+Furonodaki  Matsuyamanin Furona maçinda rakip takim mevkisi( 10 Numara )
+Furono maçi kodu
+Siradan oyuncular
+
+18 FD Kodu 3FD28 Ofsetini gösterir.
+3FD28 deki kodlar : A0 01 B1 34 4C 61 80 68
+
+34 FD Kodu 3FD44 Ofsetini gösterir.
+3FD44 deki kodlar : A0 01 B1 34 4C 5A 80 68
+
+
+Arkadaslar en son verdigim kod parçasi ile Matsuyama -Diaz -Schneideri tüm maçlarda enerji dalgalanmasi olmadan oynatabilirsiniz.Ayrica bu oyuncularin sinirlenmesi ,hizlanmasi etkilenmez.Mesela Diazi Arjantin maçinda oynattiginizda bizim takimda enerji dalgalanmasi olmaz.Rakip takimda da hizli kosar,Sinirlenir.Diger alacaginiz rakip oyuncularin hiçbirinde enerji dalgalanmasi olmaz.Böylece enerji dalgalanmasi sorununu kesin olarak çözmüs olduk.Ayrica bu kodlari baska yer gösterme yapacaksaniz  18 FD ve 34 FD de oldugu gibi oradaki kodlar nerde ise o yerine yer gösterimini yapacaksiniz.
+
+
+Bizim Takim Mevki Kodlari ;
+
+GK00020C031804240530063C074808540960106C1178
+Rakip Takim Mevki Kodlari ;
+
+GK840290039C04A805B406C007CC08D809E410F011FC

@@ -1,0 +1,445 @@
+--------------------------------------8--------------------------------------
+
+Track 21:
+Channels = x18CD0
+Main = x18C70
+
+Track 40:
+Channels = x18E78
+Main = x18BEE
+ff
+Track 41:
+Channels = x18E99
+Main = x18BF0
+
+Track 42:
+Channels = x18EDF
+Main = x18BF2
+
+Track 44:
+Channels = x18F24
+Main = x18BF6
+
+Track 53:
+Channels = x18F6A
+Main = x18C08
+
+Track 43:
+Channels = x18FBD
+Main = x18BF4
+
+Track 54:
+Channels = x18FCB
+Main = x18C0A
+
+--------------------------------------8--------------------------------------
+
+
+
+--------------------------------------9--------------------------------------(ofsetler sýralanmadý)
+
+Track 45:
+Channels = x190B4
+Main = x18BF8
+
+Track 46:
+Channels = x19245
+Main = x18BFA
+
+Track 47:
+Channels = x196DC
+Main = x18BFC
+
+Track 48:
+Channels = x19759
+Main = x18BFE
+
+Track 49:
+Channels = x19191
+Main = x18C00
+
+Track 50:
+Channels = x191FA
+Main = x18C02
+
+Track 51:
+Channels = x1912D
+Main = x18C04
+
+Track 52:
+Channels = x19089
+Main = x18C06
+
+Track 55:
+Channels = x1943D
+Main = x18C0C
+
+Track 56:
+Channels = x19472
+Main = x18C0E
+
+Track 57:
+Channels = x194D6
+Main = x18C10
+
+Track 58:
+Channels = x19DF4
+Main = x18C12
+
+Track 59:
+Channels = x19E0D
+Main = x18C14
+
+Track 60:
+Channels = x19369
+Main = x18C16
+
+Track 61:
+Channels = x19663
+Main = x18C18
+
+Track 62:
+Channels = x19E8F
+Main = x18C1A
+
+Track 63:
+Channels = x19787
+Main = x18C1C
+
+Track 64:
+Channels = x19B2E
+Main = x18C1E
+
+Track 65:
+Channels = x19EE3
+Main = x18C20
+
+Track 66:
+Channels = x19ADD
+Main = x18C22
+
+Track 67:
+Channels = x19B60
+Main = x18C24
+
+Track 68:
+Channels = x19BAD
+Main = x18C26
+
+Track 69:
+Channels = x19F07
+Main = x18C2C
+
+Track 70:
+Channels = x1953D
+Main = x18C2E
+
+Track 71:
+Channels = x19567
+Main = x18C30
+
+Track 72:
+Channels = x19CFE
+Main = x18C32
+
+Track 73:
+Channels = x19D68
+Main = x18C34
+
+Track 74:
+Channels = x19D83
+Main = x18C36
+
+Track 75:
+Channels = x19A65
+Main = x18C38
+
+Track 76:
+Channels = x197E6
+Main = x18C3A
+
+Track 77:
+Channels = x19A87
+Main = x18C3C
+
+Track 78:
+Channels = x19463
+Main = x18C3E
+
+Track 79:
+Channels = x19813
+Main = x18C40
+
+Track 80:
+Channels = x19AAA
+Main = x18C42
+
+Track 81:
+Channels = x197AD
+Main = x18C44
+
+Track 82:
+Channels = x1982B
+Main = x18C46
+
+Track 83:
+Channels = x19C23
+Main = x18C48
+
+Track 84:
+Channels = x19F56
+Main = x18CA6
+
+Track 85:
+Channels = x1988E
+Main = x18CA8
+
+Track 86:
+Channels = x198CD
+Main = x18CAA
+
+Track 87:
+Channels = x19954
+Main = x18CAC
+
+Track 88:
+Channels = x1999E
+Main = x18CAE
+
+Track 89:
+Channels = x19CDB
+Main = x18CB0
+
+Track 90:
+Channels = x199C4
+Main = x18CB2
+
+Track 91:
+Channels = x19A0C
+Main = x18CB4
+
+Track 92:
+Channels = x199F7
+Main = x18CB8
+
+Track 93:
+Channels = x19FAC
+Main = x18CBA
+
+Track 94:
+Channels = x19C45
+Main = x18CBC
+
+Track 95:
+Channels = x19FDA
+Main = x18CBE
+
+Track 96:
+Channels = x19C23
+Main = x18C48
+
+Track 97:
+Channels = x19D18
+Main = x18CC2
+
+Track 98:
+Channels = x19E6D
+Main = x18CC4
+
+Track 99:
+Channels = x19E31
+Main = x18CC6
+
+--------------------------------------9--------------------------------------(ofsetler sýralanmadý)
+
+
+
+--------------------------------------A--------------------------------------
+
+Track 22:
+Channels = x1A010
+Main = x18C4C
+
+Track 23: +++++++++++++++ aa a2 - a8 a2
+Channels = x1A2BA
+Main = x18C4E
+
+Track 35: +++++++++++++++ 0b a4 - 90 a3
+Channels = x1A41B
+Main = x18C50
+
+Track 34: +++++++++++++++ c6 a5 - 63 a5
+Channels = x1A5D6
+Main = x18C52
+
+Track 31: +++++++++++++++ 61 a7 - a2 a8 
+Channels = x1A771
+Main = x18C56
+
+Track 24:
+Channels = x1AB3A
+Main = x18C6A
+
+Track 25:
+Channels = x1ABE5
+Main = x18C6C
+
+Track 32:+++++++++++++++ 79 ac - 42 ac
+Channels = x1AC89
+Main = x18C58
+
+--------------------------------------A--------------------------------------
+
+
+
+--------------------------------------B--------------------------------------
+
+Track 28:+++++++++++++++ fa af - f5 af ???????
+Channels = x1B00A
+Main = x18C5A
+
+Track 37:+++++++++++++++ e0 b1 - 32 a6
+Channels = x1B1F0
+Main = x18C5C
+
+Track 36:+++++++++++++++ 2d b3 - 6d ba
+Channels = x1B33D
+Main = x18C5E
+
+Track 27:+++++++++++++++ 14 b5 - ac b3
+Channels = x1B524
+Main = x18C60
+
+Track 38:+++++++++++++++ 8d b6 - 14 a7
+Channels = x1B69D
+Main = x18C54
+
+Track 29:
+Channels = x1B739
+Main = x18C66
+
+Track 26:+++++++++++++++ ea b8 - 7e 8d
+Channels = x1B8FA
+Main = x18C6E
+
+Track 39:+++++++++++++++ 2c b9 - e8 b8
+Channels = x1B93C
+Main = x18C62
+
+Track 33:
+Channels = x1BBAE
+Main = x18C64
+
+Track 30:
+Channels = x1BDC3
+Main = x18C68
+
+--------------------------------------B--------------------------------------
+
+
+
+--------------------------------------C--------------------------------------
+
+Track 15:+++++++++++++++ 00 a0 - e7 a2 ?????
+Channels = x1C010
+Main = x18C82
+
+Track 14:
+Channels = x1C3A9
+Main = x18C80
+
+Track 1:
+Channels = x1C974
+Main = x18C72
+
+Track 6:
+Channels = x1CA95f
+Main = x18C74
+
+Track 5:
+Channels = x1CC3A
+Main = x18C76
+
+Track 13:
+Channels = x1CDF8
+Main = x18C7E
+
+--------------------------------------C--------------------------------------
+
+
+
+--------------------------------------D--------------------------------------
+
+Track 11:
+Channels = x1D08A
+Main = x18C78
+
+Track 12:+++++++++++++++ f3 b2 - ed b2 ?????
+Channels = x1D303
+Main = x18C7A
+
+Track 17:
+Channels = x1D3AC
+Main = x18C86
+
+Track 16:
+Channels = x1D82F
+Main = x18C84
+
+Track 18:
+Channels = x1DB11
+Main = x18C88
+
+--------------------------------------D--------------------------------------
+
+
+
+--------------------------------------E--------------------------------------
+
+Track 10:
+Channels = x1E010
+Main = x18C9C
+
+Track 7:
+Channels = x1E167
+Main = x18C8C
+
+Track 9:
+Channels = x1E208
+Main = x18C96
+
+Track 3:
+Channels = x1E31F
+Main = x18C92
+
+Track 4:
+Channels = x1E5F0
+Main = x18C8E
+
+Track 20:
+Channels = x1E7E9
+Main = x18C94
+
+Track 8:
+Channels = x1E858
+Main = x18C90
+
+Track 2:
+Channels = x1EAB8
+Main = x18C8A
+
+Track 19:
+Channels = x1EC69
+Main = x18C9A
+
+--------------------------------------E--------------------------------------
+
+
+
+--------------------------------------F--------------------------------------
+
+Track 0:
+Channels = x1F7BD
+Main = x18C98
+
+--------------------------------------F--------------------------------------

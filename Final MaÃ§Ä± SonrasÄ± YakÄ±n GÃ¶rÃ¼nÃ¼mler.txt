@@ -1,0 +1,78 @@
+Yakin Görünümlerin Yer Gösterim ve Içerik Sahnesine Ait Kodlari: 
+
+Oyuncu:OfsetYer GösterimIçerik OfsetYakin Görünüm Kodlari: Tsubasa20A6F01  BE23E11F5 FA FC BD FA F6 BD 10 30 91 F0 FBMisaki  [Japonya]20A710D  BE23E1DFA FC BD FA F6 BD 10 30 97 F0 FBHyuga  [Japonya]20A7318  BE23E28FA F6 BD 10 31 9E F0 FBWakashimazu 20A7520  BE23E30FA F6 BD F5 10 32 A4 F0 F5 FBMatsuyama [Furano]20A772A  BE23E3AFA F6 BD 10 30 AF F0 FBMisugi  [Musashi]20A7932  BE23E42FA F6 BD 10 30 AE F0 FBIshizaki  [Nankastsu] 20A7B3A  BE23E4AFA F6 BD 10 30 98 F0 FBSouda  [Tatsunami]20A7D42  BE23E52FA F6 BD 10 30 AD F0 FBNitta  [Nankastsu]20A7F4A  BE23E5AFA F6 BD 10 30 9A F0 FBJitou  [Kunimi]20A8152  BE23E62FA F6 BD 10 30 AA F0 FBMasao-Kazuo [Akita]20A835A  BE23E6AFA F6 BD 50 30 AB F0 FA F6 BD 10 30 AB F0 FBWakabayashi 20A8569  BE23E79FA F6 BD F5 10 33 A6 F0 F5 FBCarlos  [Flamengo]20A8773  BE23E83F5 FA F6 BD 10 30 A9 F0 FBGK. Meao   20A897C  BE23E8CFA F6 BD F5 10 32 A8 F0 F5 FBKaltz   [Hamburg]20A8B86  BE23E96FA F6 BD 10 30 B3 F0 FBPierre20A8D8E  BE23E9EFA F6 BD 10 30 B5 F0 FBNapoleon20A8F96  BE23EA6FA F6 BD 10 30 B4 F0 FBDiaz20A919E  BE23EAEFA F6 BD 10 30 B7 F0 FBPascal20A93A6  BE23EB6FA F6 BD 10 30 B6 F0 FBSchneider20A95AE  BE23EBEFA F6 BD 10 30 B8 F0 FBR.Victorino20A97B6  BE23EC6FA F6 BD 10 30 B2 F0 FBCoimbra20A99BE  BE23ECEFA F6 BD 10 30 BC F0 FB
+
+Buradaki kodlar final maçi sonrasi sirayla gösterilen oyuncularin yakin görünümlerinin kodlarini belirliyor. En bastaki Tsubasa' nin yakin görünümü öncesinde bulunan FA FC BD kodlari 23E0C ofsetindeki  bu kodlari 1D 71 00 F0 FB gösterir. Bu kodlarin islevi sadece sahnenin yani yakin görünümün daha uzun süre ekranda kalmasini sagliyor. 
+
+Diger tüm oyuncularda da bulunan FA F6 BD kodlari da 23E06 ofsetindeki bu kodlari F6 1D 71 00 F0 FB gösterir. Bu kodlarda yine ayni sekilde sahnenin uzamasini saglar.  
+
+Bunlar disindaki diger kodlari inceleyecek olursak 
+
+10 31 9E F0 FB
+
+Burada 10 süre, 31 arka plan yani oyuncunun vücudu, 9E animasyon yani yakin görünüm ve F0 kodlari da diyalog yazisinin kodu oluyor. Tabi burada bütün oyuncularda bu F0 dir ve bu kod diyalog barindirmaz. 27470 li bölümlerde altta diyalog olarak oyuncularin ismi yazdigi için bu kod hepsinde F0 dir. E sondaki FB de kapama kodudur.   
+
+Burada bazi oyuncularin kulüp takimindaki forma renkleri ve bazilarinin da milli takimdaki forma renkleri gösterilir. Siz bunu degistirmek isterseniz eger yukaridaki pembe ile gösterdigim animasyon yani yakin görünüm kodlarini degistireceksiniz. Mesela Carlos' un Flamengo' daki degil de Brezilya' daki forma rengiyle gözükmesini isterseniz eger onun A9 kodu yerine BB kodunu gireceksiniz.   
+
+Yine Akita' daki Tachibana' lar, Kunimi' deki Jitou, Musashi' deki Misugi gibi oyuncularin kulüp takimindaki forma rengi yerine Milli takimdaki forma renklerinin kodunu girebilirsiniz. 
+
+Forma renk kodlari için asagidaki listeye bakabilirsiniz. 
+
+
+Oyuncu Yakin Görünüm Kodlari: 
+
+Hyuga'nin yakin görünüm kodunun önünde 31 kodu vardir. Diger tüm oyuncularin önünde 30 kodu vardir. 
+
+91 = Tsubasa - (Sao Paolo ve Japonya)
+96 = Misaki -  Nankatsu
+97 = Misaki - Japonya
+98 = Ishizaki - Nankatsu
+99 = Ishizaki - Japonya
+9A = Nitta - Nankatsu
+9B = Nitta - Japonya
+9C = Tachibana - Japonya
+9E = Hyuga - Japonya 
+9F = Souda -Japonya
+A0 = Jitou - Japonya
+A1 = Matsuyama - Japonya
+A2 = Sawada - Japonya
+A3 = Misugi - Japonya
+A9 = Carlos - Flamengo
+AA = Jitou - Kunimi
+AB = Tachibana - Akita
+AD = Souda - Tatsunami
+AE = Misugi - Musashi
+AF = Matsuyama - Furano
+B0 = Hyuga - Toho
+B1 = Sawada - Toho
+B2 = R.Victorino - Uruguay
+B3 = Kaltz - Hamburg
+B4 = Napoleon - Fransa
+B5 = Pierre - Fransa
+B6 = Pascal - Arjantin
+B7 = Diaz - Arjantin
+B8 = Schneider - Almanya
+B9 = Kaltz - Almanya
+BA = Schester - Almanya
+BB = Carlos - Brezilya
+BC = Coimbra - Brezilya
+
+Ayrica bu yakin görünümler yerine daha farkli sahneler tasarlamak isterseniz eger 20A70 li bölümlerdeki bu bölümü gösteren yer gösterim kodlarini kullanarak bos bir yer göstereceksiniz ve oraya o sahne için gerekli kodlari gireceksiniz. Yani yapacaginiz çalismalarda final sonrasi yakin görünümlerin gösterilmesini istemiyorsaniz o yer gösterim kodlarini kullanarak daha farkli sahneler yapabilirsiniz.   
+ 
+
+
+ 
+Yakin Görünümlerin Gösterilis Sirasi:
+
+Oyuncu:Ofset:Kod:Carlos274785CMeao2748E5DIshizaki274A756Jitou274BA59Tachibana K.274CE5ASouda274EA57Misugi274FF55Matsuyama2751054Nitta 2752758R.Victorino2753964Kaltz2754E5EPierre275645FNapoleon2757E60Diaz2759361Pascal275A662Schneider275B863Coimbra275D265Misaki275EF51Wakashimazu276025BHyuga2761252Wakabayashi2762553Tsubasa2763D50
+
+Buradaki kodlar ise animasyon kodlarini belirleyen tek kodluk yakin görünüm kodu oluyor. Yakin görünümlerin gösterilis sirasini belirleyen kodlar bunlardir. Siz bu siralamayi degistirmek isterseniz buradaki tek kodlari birbiriyle degistirmeniz gerekiyor. Mesela en iyi oyuncuya göre siralama yapacak olursaniz Carlos'u isminin de bulundugu kodlarla beraber en sonlara alabilirsiniz. 
+
+Tabi burada bu tek kodlardan önce birkaç kod daha bulunur. Örnegin Meao' nun yakin görünüm kodu burada 2748E ofsetindeki 5D kodudur ama ondan önce diger ayar kodlari da su sekildedir;  E5 03 E1 68 E5 02 E0 5D E5 00  
+
+Bu kodlar 27487 ofsetinden baslar ve her oyuncunun isminin bitisi ile bir sonraki oyuncunun baslangiç kodlari arasinda FC kodu vardir. Buradan her oyuncunun baslangiç kodlarini anlayabiliyoruz. Sonrasinda Claudio M. Diye ismi yazar ve FC kodundan sonra Ishizaki' nin kodlari gelir. Bu kodlari o oyuncunun ismi ile beraber farkli bir yere alarak siralamayi düzenleyebilirsiniz.   
+
+
+
+Bu Doküman tsubasatr.net sitesi adina Hiena tarafindan hazirlanmistir   
+

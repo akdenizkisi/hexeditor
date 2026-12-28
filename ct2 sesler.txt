@@ -1,0 +1,56 @@
+﻿00
+01
+02 
+03 top ses çıkarması? (şiiiaaa)
+04 top ses çıkarması (voaaayyşş)
+05 top ses çıkarması (şiiiiuuu)
+06 top ses çıkarması (vavavavaiyyşşş)
+07 top ses çıkarması (uuueeeşşş)
+08 zagalo double eel ayaktan çıkma sesi
+09 twin shoot top çoğalma sesi
+0A korkunçlu twin shot top çoğalma sesi
+0B top ses çıkarması (şiu)
+0C nei kieru feint yok olma 1
+0D nei kieru feint yok olma 2
+0E ara sahne topa vuruş sesi
+0F zagalo double eel gidişat sesi
+10 ara sahne top ayaktan çıkma sesi (geffevm)
+11 nei kieru feint ortaya çıkma
+12 normal şut topa vurma
+13 drive şut topa vurma
+14 ct1 drive şut topa vurma
+15 eagle shot perde sesi
+16 drive shoot perde sesi 
+17 razor ve slider shot perde sesi (jıyjıjıjıjıjyyyn)
+18 acayip korkunçlu gök gürlemesi
+19 normal şut ayak açma
+1a normal şut topa vurma???
+1b kafa vuruşu
+1c (bunu tanıyamadım)
+1d razor shot topa vuruş
+1e heel lift
+1f carlos bunshin dribble sesi
+20 yağmur / eagle shot uzun perde sesi
+21 
+22 güzel perde sesi olabilir (şişşişişişişiyyuvvv)
+23 vole vuruş anı sesi
+24 earrape cyclone kaleye gidişi (jejejejejejejennnnmmm)
+25 zıplama sesi (haçik)
+26 gouinna dribble (hatatatatatat)
+27 pardon asıl gouinna dribble buymuş (rrRRatatatatatat)
+28 tackle
+29 (tanıyamadım)
+2a catch
+2b pas verme sanırım
+2c pas alma
+2d kayma sonrası topu kapma
+2e faul yapma ya da havada çarpışma sesi
+2f bilmiyom
+30 yıldırım / yakın görünüm parlama sesi
+31
+32 son 5 dk
+
+... gerisi müzik
+
+
+4F

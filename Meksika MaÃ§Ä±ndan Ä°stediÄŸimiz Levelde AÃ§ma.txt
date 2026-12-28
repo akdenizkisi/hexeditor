@@ -1,0 +1,21 @@
+487E = 4C 10 FD
+302E = 4C 20 FD
+
+3FD20 = A5 26 C9 1B B0 04 A9 1B 85 26 C9 06 4C 72 A8  
+3FD30 = BD 55 04 D0 05 A9 28 9D 55 04 4C 21 B0
+
+
+3FD23 ve 3FD27 ofsetindeki 1B kodlari Meksika maç kodlari oluyor. 
+
+3FD36 ofsetindeki 28 kodu da o maçta oyuncularimizin 25 levelde baslamasini sagliyor. 
+
+
+Takim Kodlari:  
+
+
+  Takim:Kod:1-Fluminense:002-Corinthians:013-Gremio:024-Palmeiras:035-Santos:046-Flamengo:057-Kunimi:068-Akita:079-Tatsunami:0810-Musashi:0911-Furano:0A12-Toho:0B13-Roma:0C14-Uruguay:0D15-Hamburg:0E16-Japonya:0F17-Suriye:1018-Çin:1119-Iran:1220-Tayvan:1321-S.Arabistan:1422-G.Kore:1523-Vasco da gama1624-Polonya:1725-Ingiltere:1826-Rusya:1927-Fransa:1A28-Meksika:1B29-Italya:1C30-Hollanda:1D31-Arjantin:1E32-Almanya:1F33-Brezilya:2034-Brezilya:21
+
+
+
+Bu Doküman tsubasatr.net sitesi adina Hiena tarafindan hazirlanmistir   
+

@@ -1,0 +1,115 @@
+Burada yapacagimiz islemler ile oyuna girdigimizde Kick off & Continue bölümü seçeneklerinden Continue/Sifre bölümü yerine A+B+Start tuslarina basarak girdigimiz müzik dinleme bölümünü, 
+bu sifre bölümü yerine girebilmeyi saglayacak bilgileri paylasacagim. Tek maçlik veya 6 maç gibi kisa hack çalismalarinizda bu islem ise sifre bölümünü kaldirmis olursunuz.  
+
+F4 ofsetine 09 A2 kodlarini girdigimizde sifre bölümü yerine müzik dinleme bölümü açilir. Tabi ismi yine Continue diye gözükür. Onu da degistirmek için asagidaki islemleri yapabiliriz.
+
+
+Continue ismini degistirip Müzik yapmak içinde asagidaki islemleri yapabiliriz. Buraya MUSIC yazmak için asagidaki ofsetlere karsisindaki kodlari giriyoruz. 
+
+1126D = 0E kodu M harfi 
+
+1126E = 15 kodu U harfi 
+
+1126F = 13 kodu S harfi
+
+11270 = 0B kodu I harfi
+
+1127E = 05 kodu C harfi
+
+
+Kalan yazilari silmek içinde asagidaki islemleri yapiyoruz. 
+
+1127F ofsetine 00 kodunu giriyoruz 
+11280 ofsetine 00 kodunu giriyoruz 
+11281 ofsetine 00 kodunu giriyoruz 
+
+
+MUSIC yerine farkli bir isim yazmak isterseniz tüm harflerin ve rakamlarin kodlari asagida yer aliyor. 
+
+
+Harflerin Kod Karsiliklari: 
+
+00 - Bosluk
+01 - Içi doldurulmus kare
+02 - Copyright Isareti (yuvarlak içi C)
+03 - A
+04 - B
+05 - C
+06 - D
+07 - E
+08 - F
+09 - G
+0A - H
+0B - I
+0C - K
+0D - L
+0E - M
+0F - N
+10 - O
+11 - P
+12 - R
+13 - S
+14 - T
+15 - U
+16 - V
+17 - Y
+        Z  (Yok. Bunu tecmo yazisinin altindaki Japonca harflerden biri yerine biz çizebiliriz. Kodu da 23 olacaktir)  
+18 - 1
+19 - 2
+1A - 3
+1B - 4
+1C - 5
+1D - 6
+1E - 7
+1F - 8
+20 - 9
+21 - JAPONCA KARAKTER
+22 - JAPONCA KARAKTER
+23 - JAPONCA KARAKTER
+24 - JAPONCA KARAKTER
+25 - JAPONCA KARAKTER
+26 - JAPONCA KARAKTER
+27 - JAPONCA KARAKTER
+28 - JAPONCA KARAKTER
+
+
+21 den sonrasi Japon harfleri oluyor, onlarda 21 ve 33 arasi kodlarla ifade ediliyor 
+
+1EF1 kodundaki 30 yazi rengi, 1EC1 kodundaki 00 gölge rengi
+
+
+Not: Buradaki yazi kodlari normal maç ve ara sahnelerdeki yazi kodlarindan farklidir. 
+
+Not 2: Z harfi yoktur normalde. VOL.II yazisinin yanindaki harfi yyh-chr ile Z harfi yapabiliriz. Kodu da 23 oluyor
+
+
+Ben yy-chr ile yapamayabilirim diyenler için ben bu programla ekleme yaptiktan sonra hex editörde bu Z harfi için olusan kodlari sizinle paylasayim. 5F240 ofsetine asagidaki kodlari girmeniz yeterli. 
+
+5F240 = FF 06 0C 18 30 60 FF 00 FF 7F 0E 1C 38 70 FF 7F 
+
+Bu kodlari girdikten sonra Artik Z harfini de eklemis olursunuz. Z harfinin kodu da 23 olacaktir. Bu vesile ile isterseniz MUSIC yazmak yerine MUZIK yazabilirsiniz. 
+
+
+
+Orijinal halinde Japonca harf bu sekilde iken;
+
+
+
+
+
+Yy-Chr ile veya 5F240' a girecegimiz kodlarla bu sekilde Z harfi elde etmis olduk
+
+
+
+
+
+Mesela ben oyunumda Müzik ismini bu sekilde yazdim.  
+
+
+
+
+Bu arada Kick off kismi yerine Giris yazma ve en altta kendi isminizi ve sitenin yazma gibi islemler içinde sitede daha önce paylasilan 
+
+Kick Off & Contine Bölümüne Kendi Isminizi Yazma (tsubasatr.net)
+
+isimli konu basligindan gerekli dökümani indirerek diger 3 bölüme de istediginiz yaziyi yazabilirsiniz.  

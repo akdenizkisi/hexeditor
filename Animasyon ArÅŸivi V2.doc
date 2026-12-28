@@ -1,0 +1,5248 @@
+{\rtf1\ansi\ansicpg1254\deff0\deflang1055{\fonttbl{\f0\fswiss\fcharset162{\*\fname Arial;}Arial TUR;}{\f1\fnil\fcharset0 ;}}
+{\colortbl ;\red0\green128\blue0;\red255\green0\blue0;\red0\green0\blue0;}
+{\*\generator Msftedit 5.41.15.1515;}\viewkind4\uc1\pard\f0\fs20 Merhaba TsubasaTR.net \'fcyeleri.\par
+\par
+Bu d\'f6k\'fcman sitedeki 5000. mesaj\'fdm\'fdn \'feerefine toparlanm\'fd\'fe olup sizlerle payla\'fe\'fdlm\'fd\'fet\'fdr.\par
+\par
+A\'fea\'f0\'fdda \'e7e\'feit \'e7e\'feit animasyonlar olup, arada \cf1\b ayn\'fdlar\'fdda\cf0\b0  \'e7\'fdkabilir. Elimdeki b\'fct\'fcn animasyon kodlar\'fdn\'fd tek dosyada toparlamak istedim.\par
+\par
+\'ddspanyolca k\'fds\'fdmlar i\'e7in ;\par
+\par
+Jugador > \cf2 Oyuncu\cf0\par
+Balon > \cf2 Top\cf0\par
+Portre > \cf2 Kaleci/Yak\'fdn G\'f6r\'fcn\'fcm\par
+\par
+\cf3 +++++++++++++++++++++\par
+\par
+Adam \'e7apraz olarak a\'fea\'f0\'fd gelir \'f6nce sola sonra sa\'f0a gider. \'c7al\'fdm animasyonu\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 5F BE 70 A0 04 \par
+F1 5F BB 70 A0 00 \par
+F1 5F C1 70 A0 08 25 \par
+F1 CC 6D 54 CC 05 \par
+F1 CC 6C 54 CC 01 \par
+F1 CC 6F 54 CC 09 19 \par
+F1 E1 BE 70 CC 04 \par
+F1 E1 BB 70 CC 00 \par
+F1 E1 C1 70 CC 08 F0\par
+\par
+Adam sola kayar, sa\'f0a kayar, \'fcstten ortaya iner ve gertise dark illision gibi da\'f0\'fdl\'fdr. En sonunda topu aya\'f0\'fdna al\'fdr\par
+\par
+F5 81 F4 28 29 2A 0B F1 E0 10 FD BF 00 19 \par
+F1 CD 11 FF BF 00 18 \par
+F1 E9 10 00 5D 05 22 F6 15 \par
+F1 2E 10 02 BF 01 \par
+F1 2E 10 D9 BF 05 F0 \par
+F5 81 F4 28 29 2A 0B \par
+F1 CD 11 FF BD 05 \par
+F1 CC 12 FF CE 01 24 F6 15 \par
+F1 00 3C 06 BF 01 F0\par
+\par
+Adam ve top farkl\'fd y\'f6nden gelir, top d\'f6n\'fcyor. Titrer, geri giderler ve tekrar ortaya gelirler.\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 CC 55 15 B5 00 \par
+F1 CC 2E 12 BA 04 \par
+F1 CD 53 E0 E0 09 2A \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 10 \par
+F1 CD 55 15 B5 01 \par
+F1 CD 2E 12 BA 05 \par
+F1 CC 53 E0 E0 08 2A \par
+F1 CC 55 15 B5 00 \par
+F1 CC 2E 12 BA 04 \par
+F1 CD 53 E0 E0 09 F0 \par
+\par
+Levin topa vuru\'fe, topun d\'f6n\'fc\'fe\'fc k\'fdsa.\par
+\par
+F5 85 F4 04 07 00 00 \par
+F1 00 64 09 C6 05 \par
+F1 E9 65 21 95 01 0B F6 15 \par
+F1 00 EB 09 C3 01 05 \par
+F1 C4 65 C5 BF 05 25 \par
+F1 00 67 00 C3 01 \par
+F1 00 66 00 C3 05 28 F7 23 5B \par
+F1 3E 66 00 C3 05 \par
+F1 AD 65 00 BF 01 F0\par
+\par
+Ortaya top gelir, \'fcst\'fcne iki tane \'e7\'fdkar. 3 tane top ileri gider gider ve en sonunda patlar\par
+\par
+F5 09 F4 00 29 2A 00 \par
+F1 4E 12 97 C3 01 02 \par
+F1 4E 12 97 C3 05 02 \par
+F1 4E 12 97 C3 09 \par
+F1 4E 12 97 C3 0D \par
+F1 4E 12 97 C3 11 \par
+F1 4E 12 97 C3 15 70 \par
+F1 C2 12 F0 C2 04 \par
+F1 C3 12 F0 C6 08 12 \par
+F1 00 12 F0 AA 04 \par
+F1 00 12 F0 DC 08 20 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 F7 03 7B \par
+F1 4E 12 F0 B5 00 \par
+F1 4E 12 F0 D0 04 \par
+F1 21 12 F0 C3 08 \par
+F1 0C 12 F0 C3 0C \par
+F1 21 12 F0 DC 10 \par
+F1 0C 12 F0 AA 14 F0\par
+\par
+Ortaya top gelir, yan\'fdnda toplar \'e7\'fdkar. 2. top gelir \'e7arpar ve da\'f0\'fdl\'fdrlar\par
+\par
+F5 09 F4 00 29 2A 00 F7 00 74 1B \par
+F1 CC 12 70 C0 01 0B \par
+F1 00 12 07 C1 01 20 \par
+F1 00 12 EC B7 04 0A \par
+F1 00 12 ED CE 08 0A \par
+F1 00 12 D9 A8 0C 0A \par
+F1 00 12 D9 DB 10 0A \par
+F1 CC 12 FF C3 15 20 \par
+F1 CC 12 00 C0 01 \par
+F1 A8 12 EC B7 04 \par
+F1 48 12 ED CE 08 \par
+F1 93 12 D9 A8 0C \par
+F1 92 12 D9 DB 10 \par
+F1 0D 12 00 C1 15 01 F0\par
+\par
+Top ekrana d\'f6nerek gelir, geri gider 2 tane gelir, geri gider 3 tane gelir.\par
+\par
+F5 09 F4 04 07 00 00 \par
+F1 CC 64 B0 C8 01 15 \par
+F1 00 64 FD C8 00 25 \par
+F1 00 EB 00 C3 01 35 \par
+F1 E1 64 00 C8 01 30 \par
+F1 CC EB C0 E2 01 \par
+F1 CC EB C0 A4 05 19 \par
+F1 00 EB 00 E2 01 \par
+F1 00 EB 00 A4 05 30 \par
+F1 E1 EB 00 A4 01 \par
+F1 E1 EB 00 E2 05 35 F7 00 70 01 \par
+F1 CC EB C5 C8 01 \par
+F1 CC EB C8 9D 05 \par
+F1 CC EB C0 E9 09 15 \par
+F1 00 EB 00 C0 01 \par
+F1 00 EB 00 9D 05 \par
+F1 00 EB 00 E9 09 15 \par
+F1 2E EB 09 C0 01 \par
+F1 2E EB 29 E9 05 F8 E8 68 F0\par
+\par
+\par
+Adam yandan gelir ve topa vurur (Birle\'feik 4A + 41)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 CC 2E FF AB 05 \par
+F1 CD 2D FF AB 01 30 \par
+F1 B5 2E 00 BB 05 06 F6 15 17 \par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 D3 01 10 \par
+F1 00 65 30 CB 05 04 \par
+F1 00 67 00 D3 05 \par
+F1 00 66 00 D3 01 06 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 F6 15 \par
+F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Harika bir topa vuru\'fe an\'fd (normal)\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 CC 66 00 d3 01 06 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+6A'ya uygun topa vuru\'fe an\'fd\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 C3 01 10 \par
+F1 00 65 30 CB 05 04 \par
+F1 00 67 00 C3 05 \par
+F1 00 66 00 C3 01 06 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Harika bir topa vuru\'fe an\'fd (6A)\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 CC 66 00 c3 01 06 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 C3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Jairo gibi yukar\'fddan iner TAM CYCLONE\par
+\par
+F5 80 F4 10 11 12 13 F7 03 7B \par
+F1 C2 53 02 70 05 6A \par
+F1 B2 53 02 D0 05 7A F7 03 9B \par
+F1 38 53 02 BB 05 6A F7 03 7B \par
+F1 C2 53 E3 7B 0C \par
+F1 00 00 80 83 00 01 \par
+F1 C2 55 15 54 01 \par
+F1 C2 2E 12 58 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Ekrandan top ge\'e7er, ortaya top gelir ve iki yandan top \'e7\'fdkar\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 C0 05 04 \par
+F1 2B 23 65 C0 09 04 \par
+F1 2B 23 65 C0 0D 04 \par
+F1 2B 23 65 C0 11 04 \par
+F1 2B 23 65 C0 15 2F \par
+F1 01 23 00 C0 05 30 \par
+F1 CC 23 00 C0 09 \par
+F1 CD 23 00 C0 0D F0\par
+\par
+Sola sa\'f0a sola ve birle\'fe\par
+\par
+F5 05 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 9B 05 2A \par
+F1 2B 23 65 C0 09 2A \par
+F1 2B 23 65 E3 0D 2A \par
+F1 2B 23 65 9B 05 \par
+F1 CD 23 00 C0 09 \par
+F1 2B 23 65 E3 0D F0\par
+\par
+\par
+Top ekranda zigzag \'e7izerken birden ekrana dalar\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 72 23 00 BB 05 F0\par
+\par
+Gabriel Neo Tigre Raiju'nun kale giderken topun d\'f6nmesi\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 3E 23 00 BB 05 F0\par
+\par
+Top ekrana yukar\'fdya kalkarak gelir ve a\'fea\'f0\'fdya d\'f6ner\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 3B 23 00 BB 05 03 \par
+F1 3B 23 00 BB 09 03 \par
+F1 3B 23 00 BB 0D 03 \par
+F1 3B 23 00 BB 11 03 F0\par
+\par
+3 top ekrandan ge\'e7er \par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 9B 05 \par
+F1 2B 23 65 C0 09 \par
+F1 2B 23 65 E3 0D F0\par
+\par
+Wakashimazu'nun drive tiger animasyonunu \'e7\'fdkartt\'fdk panpa\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C1 16 00 B9 01 38 \par
+F1 00 51 0A AF 0D \par
+F1 CD 51 DE AF 11 07 F0\par
+\par
+4'l\'fc twin i\'e7in ilk ad\'fdm (adamlar\'fdn yar\'fds\'fd siyah b\'f6lgede, ters \'e7evrilecek)\par
+\par
+F5 80 F4 16 17 2D 00 F7 03 7B \par
+F1 00 69 00 E7 01 F0\par
+\par
+Top havaya gider, 4 ki\'fei topun yan\'fdnda birle\'feir\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C1 16 00 B9 01 38 \par
+F1 CC 51 FA CA 0D \par
+F1 CD 51 DE CA 11 07 \par
+F1 B5 51 60 30 05 \par
+F1 AC 51 7F 33 08 F0\par
+\par
+Jairo animasyonu, aya\'f0\'fdn\'fd sonradan kald\'fdr\'fdp topa indirme \par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 C2 2D 18 50 01 \par
+F1 C2 2E 15 53 05 80 \par
+F1 15 2E 15 B3 05 25 \par
+F1 00 2E FC CD 04 F0\par
+\par
+Adam ekrana gelir, aya\'f0\'fdda hemen arkas\'fdndan adama gelir ;\par
+\par
+F5 87 F4 10 11 12 13 \par
+F1 C4 2E B9 BD 05 \par
+F1 CA 2D 50 BB 01 F0\par
+\par
+Adam sa\'f0dan sola do\'f0ru topla z\'fdplar\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 C8 2D 80 C0 01 \par
+F1 C8 2E 80 C0 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Adam soldan ters \'feekilde topa gelir (Top \'f6n\'fcndedir)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 33 2D C1 A4 01 \par
+F1 33 2E C1 A9 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Ortaya top gelir ve \'fcstten alttan ters y\'f6nlere top ge\'e7er\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 EB 00 \par
+F1 E1 23 10 9B 05 \par
+F1 EB 23 01 BB 09 \par
+F1 E0 23 01 DB 0D F0\par
+\par
+3 Top ekrana kavisle gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 EA 23 40 9B 05 \par
+F1 EA 23 40 BB 09 \par
+F1 EA 23 70 DB 0D F0\par
+\par
+Zagalo Zigzag 3'l\'fc versiyon :) (Ba\'fear\'fdyorsun Jairo, aferin..)\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 93 C4 A0 93 00 \par
+F1 93 C4 A0 A3 04 \par
+F1 93 C4 A0 B3 08 F0\par
+\par
+3 Tane top ekrandan kavis al\'fdr\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 61 BA 01 F3 01 \par
+F1 61 BA 01 E3 05 \par
+F1 61 BA 01 D3 09 F0\par
+\par
+Bir s\'fcr\'fc top ekrana yukar\'fddan gelerek y\'fckselir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 48 C4 98 90 00 \par
+F1 48 C4 A8 90 04 \par
+F1 48 C4 B8 90 08 \par
+F1 48 C4 C8 90 0C \par
+F1 48 C4 D8 90 10 \par
+F1 48 C4 E8 90 14 F0\par
+\par
+Yukar\'fddan bir s\'fcr\'fc top ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 3C CF 90 7B 04 \par
+F1 00 00 80 FB 00 \par
+F1 3C CF A0 7B 08 \par
+F1 3C CF B0 7B 0C \par
+F1 3C CF C0 7B 10 \par
+F1 3C CF D0 7B 14 F0\par
+\par
+Habilidad Saltar\par
+\par
+F5 80 F4 08 09 0A 0B F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01 F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09 F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01 F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03 F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+\par
+\par
+portero\par
+\par
+F5 83 F4 04 05 1E 1F F1 6C B8 00 EB 01\par
+F1 6B 8D 10 C7 05 F8 A7 8B\par
+\par
+\par
+F5 80 F4 13 00 00 0B F7 03 74\par
+F1 C8 29 80 F0 01 09 F1 3C 49 60 EE 06 15\par
+F4 1C 1D 00 00 F1 C8 0E 3D C3 01 08\par
+F1 C1 0C 11 AF 01 07 F4 27 1F 00 0B\par
+F1 5E 0B 09 AA 01 04 F1 E0 49 FB 9E 04 0C\par
+F4 1C 1D 00 00 F1 5E 0E DD C3 00 05\par
+F1 5E 0C C9 D1 00 09 F4 13 00 00 0B\par
+F1 E9 29 AC CC 00 F0 \par
+\par
+F585F406070000F1006490C60011\par
+F1C4658ABB052EF1006790C30401\par
+F1006690C30049F615F12B659CBB0001F0\par
+\par
+>>>>>\par
+\par
+\par
+F580F404052321F70374\par
+F10D889DD300F1C130A0CB04F17533FCBB0C42\par
+F196234BAC01F1C1335E990D20F10000000001F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+F580F404050F00F70376\par
+F11EB867DE00F1772B75ED0540\par
+F1C12BF09E04F1B523F09100F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+F583F418191A2BF1380504D601F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+F583F404051E1FF100B801D001\par
+F1008C00D70538F1000080FB01\par
+F1000080FB0530F412000000\par
+F17B0140E501F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+F580F408090A0BF70674F13F6D70C305F13F6C70C301\par
+F13F6F70C30920F404052300F11BCF10D601\par
+F11CE710CB05F1000080FB0930F418191A1B\par
+F1D815008811F1000080FB05F1000080F0092008F408090A0B\par
+F1E44F21BA11F1E44D21BA0DF1E44B21BA09F1D849083B0528\par
+F1E06D00C311F1E06C00C30DF1E06F00C309F10000000005F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+\par
+F52FF406000000F1E1EAF7CB04\par
+F1E0E8F7CB08F176E9F7CB0CF19563F7CB10F0\par
+\par
+\par
+>>>>>\par
+\par
+\par
+F583F418191A1BF1B115809C0003\par
+F1B115809C0403F1B115809C0803\par
+F1B115809C0C03F1B115809C1003\par
+F1B115809C143EF404051A1B\par
+F148C0409D0103F148C0409D0503\par
+F148C0409D0903F148C0409D0D03\par
+F148C0409D1103F148C0409D15F0 \par
+\par
+F5 09 F4 04 05 06 07 F7 03 74\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 09\par
+F1 00 00 90 C3 01 05\par
+F1 00 00 90 C3 05 05\par
+F1 00 00 90 C3 09 05\par
+F1 00 00 90 C3 0D 05\par
+F1 00 00 90 C3 11 05\par
+F1 00 00 90 C3 15 F0 \par
+\par
+F5 80 F4 08 09 0A 0B\par
+F7 02 74 F1 00 6D 09 C3 05\par
+F1 00 6C 09 C3 01\par
+F1 00 6F 09 C3 09 09\par
+F1 00 6D 00 C3 05\par
+F1 00 6C 00 C3 01\par
+F1 00 6F 00 C3 09 09\par
+F1 00 6D 09 C3 05\par
+F1 00 6C 09 C3 01\par
+F1 00 6F 09 C3 09 09\par
+F1 00 6D 00 C3 05\par
+F1 00 6C 00 C3 01\par
+F1 00 6F 00 C3 09 09\par
+F1 00 6D 09 C3 05\par
+F1 00 6C 09 C3 01\par
+F1 00 6F 09 C3 09 05 05\par
+F1 00 6D 00 C3 05\par
+F1 00 6C 00 C3 01\par
+F1 00 6F 00 C3 09 06\par
+F1 00 6D 09 C3 05\par
+F1 00 6C 09 C3 01\par
+F1 00 6F 09 C3 09 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+F1 72 6F 18 C3 09 06 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+F1 72 6F 18 C3 09 06 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+F1 72 6F 18 C3 09 06 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+F1 72 6F 18 C3 09 06 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+F1 72 6F 18 C3 09 06 01\par
+F1 72 6D 18 C3 05\par
+F1 72 6C 18 C3 01\par
+\par
+\par
+F5 85 F4 06 07 00 00\par
+F1 E6 64 10 D3 05 02\par
+F1 6B 65 00 CD 01 30 F0\par
+\par
+\par
+\par
+\par
+F5 80 F4 27 1E 00 0B\par
+F1 00 13 EF D0 04\par
+F1 C0 49 15 DA 01 04 F0\par
+\par
+\par
+\par
+\par
+F5 83 F4 04 05 1E 1F\par
+F1 00 8C 00 D0 01\par
+F1 6C B8 03 EA 05 10\par
+F1 6E B8 00 E3 09 10\par
+F1 6D B8 00 E8 0D 10\par
+F1 6D B8 10 30 11 10\par
+F1 E8 B8 00 D4 15 10 F0\par
+\par
+\par
+\par
+\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 08 03\par
+F1 D9 BA D0 C3 0C 03\par
+F1 75 BA D0 C3 10 03\par
+F1 D9 BA D0 C3 14 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 0C 03 F0\par
+\par
+\par
+\par
+\par
+\par
+F5 83 F4 04 05 1E 1F\par
+F1 E8 8C FC C3 00 10\par
+F1 E8 8C FC C3 04 10\par
+F1 E8 8C FC C3 08 10\par
+F1 E8 8C FC C3 0C 10\par
+F1 E8 8C FC C3 10 10\par
+F1 E8 8C FC C3 14 10\par
+\par
+\par
+\par
+\par
+\par
+F5 83 F4 04 05 1E 1F\par
+F1 00 00 80 A3 00\par
+F1 00 00 80 DB 04\par
+F1 00 8C 00 BB 09\par
+F1 E5 8C 00 BB 0D\par
+F1 E6 8C 00 BB 11 96 F7 03 7B\par
+F6 00 F6 15 F6 3F F6 54\par
+F5 83 F4 04 05 1E 1F\par
+F1 E8 8C FC C3 00 10\par
+F1 E8 8C FC C3 04 03\par
+F1 E8 8C FC C3 08 03\par
+F1 E8 8C FC C3 0C 03\par
+F1 E8 8C FC C3 10 03\par
+F1 E8 8C FC C3 14 03 F0\par
+\par
+\par
+\par
+\par
+F5 80 F4 08 09 0A 0B\par
+F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01\par
+F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09\par
+F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01\par
+F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03\par
+F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+\par
+\par
+\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 E8 EC FC C3 00 03\par
+F1 E8 EC FC C3 04 03\par
+F1 E8 EC FC C3 08 03\par
+F1 E8 EC FC C3 0C 03\par
+F1 E8 EC FC C3 10 03\par
+F1 E8 EC FC C3 14 03 F0\par
+\par
+\par
+\par
+\par
+\par
+F5 83 F4 18 19 1A 1B F7 23 5B\par
+F1 E8 1B 80 A3 00\par
+F1 CF 1B 80 DB 04\par
+F1 E5 70 00 BB 09\par
+F1 84 1B 00 BB 0D\par
+F1 E8 1F 00 BB 11 96 F7 03 7B\par
+F6 00 F6 15 F6 3F F6 54 F0\par
+\par
+\par
+\par
+\par
+\par
+F5 80 F4 04 05 20 21\par
+F1 B6 32 50 AB 04\par
+F1 C2 C6 EF 7F 0C F0 \par
+\par
+\par
+\par
+F5 80 F4 16 17 2D 00 F7 03 7B F1 00 69 00 E7 01 F0\par
+\par
+\par
+\par
+\par
+\par
+\par
+\par
+el c\'f3digo para la bicicleta\par
+\par
+\par
+\par
+F5 80 F4 13 00 00 0B F7 03 7B F1 00 00 80 FB 00\par
+F1 B7 29 10 2B 07 F1 31 49 AC FF 0A 28\par
+F4 27 1F 00 0B F1 00 0B 00 BB 05 04\par
+F1 B5 C9 FD 9F 08 F8 4E 8E F0\par
+\par
+\par
+\par
+el c\'f3digo de Tsubasa nuevo disparo\par
+\par
+F5 80 F4 27 1E 00 0B F1 00 13 EF D0 04\par
+F1 C0 49 15 DA 01 04 F0\par
+\par
+\par
+Sus pies el bal\'f3n al pago retroactivo\par
+\par
+\par
+F5 85 F4 06 07 00 00 F1 E6 64 10 D3 05 02\par
+F1 6B 65 00 CD 01 30 F0\par
+\par
+\par
+\par
+\par
+\par
+Adam\'fdn Jairo Gibi Yukar\'fddan Gelmesi\par
+\par
+\par
+F5 80 F4 10 11 12 13 F1 00 \par
+00 80 83 00 28 F1 C2 2D 13 \par
+54 01 F1 C2 2E 10 58 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+\par
+Balon \par
+\par
+F580F41009120B15F7037B \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE04 \par
+F1CC49F8CE0907 \par
+F19F4987600C \par
+F19449599F1109 \par
+F1DF49008A0140 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE1520 \par
+F600F615F62A \par
+F63FF654F669 \par
+F18A4900CE15F0 \par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F408090A0B \par
+F1DC4D60B305 \par
+F1DC4B60B301 \par
+F1DC5860B3091E \par
+F1DD4F20C309 \par
+F1DD4D20C305 \par
+F1DD4B20C301 \par
+F1D74908EB0D19 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41300000BF70374 \par
+F10049089701 \par
+F1002AD0B00404 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41C1D000B \par
+F10049089701 \par
+F1000FD0B00403 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41C1D000B \par
+F10049089701 \par
+F1000DE0B00405F0 \par
+\par
+\par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F41C1D000B \par
+F10049F89704 \par
+F1C10C15AA0107 \par
+F42711120B \par
+F1000B03B001F0 \par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F410111213F7037B \par
+F12C2E70B315 \par
+F1430080E408 \par
+F12C2D70B311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62A \par
+F63FF12E2D70B311 \par
+F12E2E70B315F0 \par
+\par
+>> \par
+\par
+Balon \par
+\par
+F509F404050000F7037B \par
+F12CCF3CC301 \par
+F1430080E408 \par
+F12CCF3CC305C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF12EEC00C301F0 \par
+\par
+>> \par
+\par
+F580F410111213F7037B \par
+F1E0559FB30101 \par
+F1E02EA4A60525 \par
+F17B5588DA0801 \par
+F17B5355FF0C01 \par
+F17B2E86DD10A5 \par
+F1A12E1FB81101F0 \par
+\par
+>> \par
+\par
+Balon \par
+\par
+F583F418191A1B \par
+F1801590A40033 \par
+F18115B7F30031 \par
+F18015F9A50034 \par
+F1811524F3012E \par
+F1801560A10133F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F410111213F7037B \par
+F14F2D40A301 \par
+F14F2E40A305D0F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F40C0D0E0FF7037B \par
+F1CC1EF5B005 \par
+F1281CE8BB0840 \par
+F1151E00B0053FF600 \par
+F615F62AF63FF654F669 \par
+F1001CF8B608 \par
+F12947F0B60830 \par
+F12A20F0B608 \par
+F1000080FB00 \par
+F19F1EFCAB04F84E8E \par
+\par
+>> \par
+\par
+F509F404050000 \par
+F15F729FBB0003 \par
+F15F729FBB0403 \par
+F15F729FBB0803 \par
+F15F729FBB0C03 \par
+F15F729FBB1003 \par
+F15F729FBB1403F0 \par
+\par
+>> \par
+\par
+portero \par
+\par
+F583F404051E1FF7037B \par
+F1D9BC3DA00115 \par
+F1608DC8FD05F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F408090A0BF70274 \par
+F1CD6DF9C305 \par
+F1CC6CF9C301 \par
+F1C36F00FF0920 \par
+F1006F01C309F0 \par
+\par
+>> \par
+\par
+F583F418191A1BF7235B \par
+F1000080A300 \par
+F1000080DB04 \par
+F1CF7000BB09 \par
+F1E51B00BB0D \par
+F1E61F00BB1196F7037B \par
+F600F615F63FF654F0 \par
+\par
+>> \par
+\par
+F509F404050000F70373 \par
+F1CF7100C3010A \par
+F1E87100C3050A \par
+F1CF7100C309F0 \par
+\par
+>> \par
+\par
+F580F408090A0B \par
+F13A56B0BB08 \par
+F13A4CB0BB00 \par
+F13A4EB0BB0414 \par
+F13F49C0EB00 \par
+F13E5CC0C304 \par
+F13E5DC0C308 \par
+F13E5EC0C30C14 \par
+F63FF13D565BC308 \par
+F13D4C5BC300 \par
+F13D4E5BC304F0 \par
+\par
+>> \par
+\par
+F580F41300000BF70374 \par
+F1C82980F00109 \par
+F13C4960EE0615 \par
+F41C1D0000 \par
+F1C80E3DC30108 \par
+F1C10C11AF0107 \par
+F4271F000B \par
+F15E0B09AA0104 \par
+F1E049FB9E040C \par
+F41C1D0000 \par
+F15E0EDDC30005 \par
+F15E0CC9D10009 \par
+F41300000B \par
+F1E929ACCC00F0 \par
+\par
+>> \par
+\par
+F583F418191A2BF7037B \par
+F13000809B04 \par
+F1430080E408 \par
+F12C0570C311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF600 \par
+F615F62AF63FF654F669 \par
+F12E0522990103 \par
+F12E0544BB0503 \par
+F12E0577DC0903F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F40C0D0E0FF1511C00C00C \par
+F19E1E689D091EF62A \par
+F12947E0C00C02 \par
+F10020E8C00C \par
+F1001EFFB01030 \par
+F14122FCB01001FB01234501FB013245F86C9D \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F408090A0B \par
+F1984B90B301 \par
+F1984D90B305 \par
+F1984F90B30919 \par
+F600F615F62A \par
+F63FF654F669 \par
+F428292A2B \par
+F1511213CB00 \par
+F13F1070BB0550 \par
+F1E01216CB01 \par
+F1001008BB05F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F580F428292A0B \par
+F1E01270C301 \par
+F1E01290C305 \par
+F1E012B0C309 \par
+F1E01285A30D \par
+F1E01285E311 \par
+F1E012D0C31520 \par
+F600F615F62A \par
+F63FF654F669F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F160CF98E30004 \par
+F160CF98E30404 \par
+F160CF98E30804 \par
+F160CF98E30C04 \par
+F160CF98E31004 \par
+F160CF98E314F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F18ABA00EB0104 \par
+F18ABA00EB0504 \par
+F18ABA00EB0904 \par
+F18ABA00EB0D04 \par
+F18ABA00EB1104 \par
+F18ABA00EB15F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F15FCF98AB0004 \par
+F15FCF98AB0404 \par
+F15FCF98AB0804 \par
+F15FCF98AB0C04 \par
+F15FCF98AB1004 \par
+F15FCF98AB14F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F161C400EB0104 \par
+F161C400EB0504 \par
+F161C400EB0904 \par
+F161C400EB0D04 \par
+F161C400EB1104 \par
+F161C400EB15F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F193C4A0A30004 \par
+F193C4A0A30404 \par
+F193C4A0A30804 \par
+F193C4A0A30C04 \par
+F193C4A0A31004 \par
+F193C4A0A314F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000F7235B \par
+F18DCF98C30004 \par
+F18DCF98C30404 \par
+F18DCF98C30804 \par
+F18DCF98C30C04 \par
+F18DCF98C31004 \par
+F18DCF98C314F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F416172D53 \par
+F100462C9E01F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F416172D53F7037B \par
+F1004632F001F060\par
+\par
+\par
+\par
+F5 34 F4 04 05 00 00 \par
+F1 E1 BA 55 C1 00 05 \par
+F1 E1 BA 55 C1 04 05 \par
+F1 E1 BA 55 C1 08 05 \par
+F1 E1 BA 55 C1 0C 05 \par
+F1 E1 BA 55 C1 10 05 F0 \par
+F1 B1 C4 90 CD 14 F0 \par
+\par
+--------------------\par
+\par
+F5 34 F4 06 00 00 00 \par
+F1 9D B5 FC C4 00 \par
+F1 9E B5 03 C4 05 03 \par
+F1 9D B5 FC C4 08 03 \par
+F1 9E B5 03 C4 0D 03 \par
+F1 9D B5 FC C4 10 02 \par
+F1 9E B5 03 C4 15 F0 \par
+\par
+---------------------\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 89 23 C0 71 00 03 \par
+F1 89 23 C0 71 04 03 \par
+F1 89 23 C0 71 08 03 \par
+F1 89 23 C0 71 0C 03 \par
+F1 89 23 C0 71 10 03 \par
+F1 89 23 C0 71 14 F0 \par
+\par
+---------------------\par
+\par
+\par
+\par
+F583F418191A2BF7037B \par
+F13000809B04 \par
+F1430080E408 \par
+F12C0570C311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF600 \par
+F615F62AF63FF654F669 \par
+F12E0522990103 \par
+F12E0544BB0503 \par
+F12E0577DC0903F0\par
+\par
+\par
+Zagalo Zigzag\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 93 C4 A0 A3 00 04 \par
+F1 93 C4 A0 A3 04 04 \par
+F1 93 C4 A0 A3 08 04 \par
+F1 93 C4 A0 A3 0C 04 \par
+F1 93 C4 A0 A3 10 04 \par
+F1 93 C4 A0 A3 14 F0\par
+\par
+\par
+Top yukar\'fd atar\par
+\par
+F5 80 F4 06 00 21 26 F1 C0 \par
+51 3A C8 01 09 F1 C8 16 33 \par
+DD 05 09 F1 C8 16 33 DD 09 \par
+09 F1 C8 16 33 DD 0D 09 F1 \par
+C8 16 33 DD 11 09 F0\par
+\par
+\par
+Topa Vuru\'fe An\'fd Vurdu\'f0unda Biraz Bekler ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 01 \par
+F1 00 65 10 CA 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 \par
+F6 15 F1 00 68 C0 C2 00 05 F6 00 30 F0\par
+\par
+\par
+\par
+Birle\'femi\'fe animasyonlar >\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 60 CF 98 E3 00 04 \par
+F1 60 CF 98 E3 04 04 \par
+F1 60 CF 98 E3 08 04 \par
+F1 60 CF 98 E3 0C 04 \par
+F1 60 CF 98 E3 10 20 \par
+F6 54 F6 15 F6 2A F6 \par
+3F 05 F1 EA 23 70 CB \par
+01 04 F1 EA 23 70 CB \par
+05 04 F1 EA 23 70 CB \par
+09 04 F1 EA 23 70 CB \par
+0D 03 15 F6 00 F6 15 \par
+F6 2A F6 3F F1 EA 23 \par
+70 CB 01 04 F1 EA 23 \par
+70 CB 05 04 F1 EA 23 \par
+70 CB 09 04 F1 EA 23 \par
+70 CB 0D 03 20 F6 00 \par
+F6 15 F6 2A F6 3F F7 \par
+00 74 F1 E9 CF 00 82 \par
+01 F1 E9 CF 40 82 05 F1 E9 CF C0\par
+\par
+Muhte\'feem bir oyuncu animasyonu ;\par
+\par
+F5 17 F4 10 11 12 13 \par
+F1 E0 53 1D E0 08 02 \par
+F1 E0 55 51 B5 00 \par
+F1 E0 2E 4D BA 04 \par
+25 F1 D6 53 DF E0 \par
+08 10 F1 D6 53 DF \par
+E0 08 10 F1 D6 53 \par
+DF DF 08 34 F1 DF \par
+53 DF 66 08 09 F1 \par
+DF 53 DF 99 08 20 \par
+F5 80 40 F6 2A F5 \par
+85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 \par
+01 F1 00 65 10 CA \par
+05 04 F1 00 67 00 \par
+D3 05 01 F1 00 66 \par
+00 D3 01 30 F6 15 \par
+F1 00 68 C0 C2 00 \par
+05 F6 00 35 F0\par
+\par
+De\'f0i\'feik bir r\'f6va\'feata animasyonu ;\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 00 58 00 C3 09 \par
+F1 00 4B 00 C3 01 \par
+F1 00 4D 00 C3 05 30 \par
+F1 00 4F 00 C3 09 \par
+F1 71 49 E8 EA 0C \par
+40 F1 C3 49 FA EA \par
+0C 2D F1 00 49 FA \par
+A1 0C 2C F6 00 F6 \par
+15 F6 2A F5 80 F4 \par
+13 00 00 0B F7 00 \par
+74 F1 00 29 FC C0 \par
+14 1A F1 C3 29 FC \par
+C0 14 0A F1 C3 49 \par
+FA A1 0C 2A F1 C3 \par
+29 FC 20 16 0A F1 \par
+C3 49 FA 01 0E C0 \par
+F4 27 1F 00 0B F6 \par
+69 F1 00 0B FC BB \par
+00 59 F1 B5 49 FA \par
+A0 0C 25 F5 09 F4 \par
+04 05 00 00 F1 5F \par
+CF 98 AB 00 04 F1 \par
+5F CF 98 AB 04 04 \par
+F1 5F CF 98 AB 08 \par
+04 F1 5F CF 98 AB \par
+0C 04 27 F5 09 F4 \par
+06 07 00 00 F1 00 \par
+66 00 D4 01 3C F5 \par
+80 F4 04 05 20 21 \par
+F6 00 F1 00 32 11 \par
+C0 15 10 F1 E8 C0 \par
+01 CC 05 04 F1 E8 \par
+C0 01 CC 09 04 F1 \par
+E8 C0 01 CC 0D 80 \par
+F1 00 C0 FF CB 10 \par
+60 F6 00 F6 15 F6 \par
+2A F6 3F F6 54 F6 \par
+69 F5 80 F4 16 17 \par
+2D 53 F1 00 46 08 \par
+BB 01 50 F5 80 F4 \par
+04 05 20 21 F1 00 \par
+71 E8 DB 00 F1 00 \par
+33 F8 CB 04 50 F6 00 F6 15 F0\par
+\par
+\par
+Top yere inerek birden y\'fckselir da\'f0\'fdlarak ;\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 48 71 7E 97 00 03\par
+F1 48 71 7E 97 04 03\par
+F1 48 71 7E 97 08 03\par
+F1 48 71 7E 97 0C 03\par
+F1 48 71 7E 97 10 03\par
+F1 48 71 7E 97 14 3B\par
+F1 00 00 00 00 00\par
+F1 00 00 00 00 04\par
+F1 00 00 00 00 08\par
+F1 00 00 00 00 0C\par
+F1 00 00 00 00 10\par
+F1 00 00 00 00 14 F0 \par
+\par
+Top \'e7aprazlamas\'fdna da\'f0\'fdlarak a\'fea\'f0\'fd iner ;\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 5F 72 9F BB 00 03 \par
+F1 5F 72 9F BB 04 03 \par
+F1 5F 72 9F BB 08 03 \par
+F1 5F 72 9F BB 0C 03 \par
+F1 5F 72 9F BB 10 03 \par
+F1 5F 72 9F BB 14 03 F0\par
+\par
+Top da\'f0\'fdlarak ekrana do\'f0ru gelir ( Slider Cannon 3. sahne gibi ama animasyon )\par
+\par
+F509F404050000F70373 \par
+F1CF7100C3010A \par
+F1E87100C3050A \par
+F1CF7100C309F0 \par
+\par
+Tek top yukar\'fd a\'fea\'f0\'fd kaybolmadan gider ;\par
+\par
+F583F418191A1B \par
+F1801590A40033 \par
+F18115B7F30031 \par
+F18015F9A50034 \par
+F1811524F3012E \par
+F1801560A10133F0 \par
+\par
+Fire Shot topun d\'fcm d\'fcz gitti\'f0i ilk sahne ;\par
+\par
+F5 09 F4 04 05 00 00 \par
+F7 23 5B F1 8D CF 98 \par
+C3 00 04 F1 8D CF 98 \par
+C3 04 04 F1 8D CF 98 \par
+C3 08 04 F1 8D CF 98 \par
+C3 0C 04 F1 8D CF 98 \par
+C3 10 04 F1 8D CF 98 C3 14 F0\par
+\par
+Top Y\'f6n \'dd\'feareti ;\par
+\par
+F580F428292A0B \par
+F1E01270C301 \par
+F1E01290C305 \par
+F1E012B0C309 \par
+F1E01285A30D \par
+F1E01285E311 \par
+F1E012D0C31520 \par
+F600F615F62A \par
+F63FF654F669F0 \par
+\par
+Top sa\'f0 sola giderek yak\'fdnla\'fe\'fdr ;\par
+\par
+F5 80 F4 00 05 00 00 \par
+F1 E0 88 A0 90 01 25 \par
+F4 00 2B 00 00 F1 E1 \par
+04 50 A0 00 25 F4 27 \par
+0B 00 00 F1 E0 C9 A0 \par
+B0 01 25 F1 E1 86 50 \par
+C0 00 25 F4 00 25 26 \par
+00 F1 E0 0A A0 D0 01 \par
+25 F1 E1 07 50 E0 00 \par
+25 F5 85 F4 06 07 00 \par
+00 F1 E0 64 A0 EC 01 F0\par
+\par
+Topa vuru\'fe an\'fd duraksama ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 72 67 00 D3 05 F1 \par
+72 66 00 D3 01 29 F6 \par
+15 F1 00 68 C0 C3 00 \par
+05 F6 00 F0 15 F6 3F F6 54 F0\par
+\par
+R\'f6va\'feata Animasyonu ;\par
+\par
+F5 80 F4 13 00 00 0B \par
+F7 03 74 F1 C8 29 80 \par
+F0 01 09 F1 3C 49 60 \par
+EE 06 15 F4 1C 1D 00 \par
+00 F1 C8 0E 3D C3 01 \par
+08 F1 C1 0C 11 AF 01 \par
+07 F4 27 1F 00 0B F1 \par
+5E 0B 09 AA 01 04 F1 \par
+E0 49 FB 9E 04 0C F4 \par
+1C 1D 00 00 F1 5E 0E \par
+DD C3 00 05 F1 5E 0C \par
+C9 D1 00 09 F4 13 00 \par
+00 0B F1 E9 29 AC CC 00 F0\par
+\par
+Schneider Fire Shot\par
+\par
+F6 F7 3C F9 02 06 19 63 54 00 \par
+F7 3C F9 02 07 1A 02 CB F0 \par
+F9 02 07 F7 3C 1B 63 CB F0 \par
+F7 3C F9 02 5E 1C 63 67 00 \par
+F9 02 00 F7 3C F6 FB\par
+\par
+\par
+\par
+Cyclone 2. sahne top d\'f6ner oyuncuyla birlikte yukar\'fddan gelir. Sonra top sabit kal\'fdr oyuncu sa\'f0dan topa yakla\'fe\'fdr\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 C2 53 E0 80 0C \par
+F1 C2 55 15 55 01 \par
+F1 C2 2E 12 59 05 70 \par
+F6 00 F6 15 F6 2A \par
+F6 3F F6 54 F6 69 \par
+F1 00 53 E0 DF 0C 30 \par
+F1 DD 55 70 B3 01 \par
+F1 DD 2E 70 B3 05 30 \par
+F1 B5 2E 00 C7 05 04 F6 15 F0\par
+\par
+\par
+Top sa\'f0dan sola do\'f0ru da\'f0\'fdlarak gider, Gabriel hack Flash Schneider ve Hyuga Twin shot gidi\'fei\par
+\par
+\par
+F5 09 F4 04 05 06 07 F7 03 74\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 09\par
+F1 00 00 90 C3 01 05\par
+F1 00 00 90 C3 05 05\par
+F1 00 00 90 C3 09 05\par
+F1 00 00 90 C3 0D 05\par
+F1 00 00 90 C3 11 05\par
+F1 00 00 90 C3 15 F0 \par
+\par
+\par
+Top ikiye ayr\'fdlarak ekrana gelir\par
+\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 08 03\par
+F1 D9 BA D0 C3 0C 03\par
+F1 75 BA D0 C3 10 03\par
+F1 D9 BA D0 C3 14 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 0C 03 F0\par
+\par
+\par
+\'c7al\'fdm animasyonu topu iki aya\'f0\'fdn\'fdn aras\'fdna al\'fdr ve yukar\'fd z\'fdplar\par
+\par
+\par
+F5 80 F4 08 09 0A 0B\par
+F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01\par
+F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09\par
+F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01\par
+F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03\par
+F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+\par
+De\'f0i\'feik bir animasyon top \'f6nce yerden seker sonra uzakla\'fe\'fdr birle\'feik animasyondur F0 F0 F0 ile ayar kodlar\'fd birle\'fetirilir\par
+\par
+F583F418191A1BF1B115809C0003\par
+F1B115809C0403F1B115809C0803\par
+F1B115809C0C03F1B115809C1003\par
+F1B115809C143EF404051A1B\par
+F148C0409D0103F148C0409D0503\par
+F148C0409D0903F148C0409D0D03\par
+F148C0409D1103F148C0409D15F0 \par
+\par
+\par
+\par
+\par
+Topu yerde s\'fcr\'fckleyerek vurur ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F7 2A 74 F1 54 67 83 C3 05 01 \par
+F1 54 66 80 C3 01 2B \par
+F1 2B 66 00 C2 01 \par
+F1 69 65 00 BC 05 F0\par
+\par
+\par
+Topa vurur gibi yapar ama vurmaz ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 D3 15 09 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 01 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 \par
+F6 69 23 F6 15 \par
+F5 18 F4 13 00 00 0B \par
+F7 03 74 F1 C8 77 80 F0\par
+\par
+Tiger Tackle, ara sahnedeki gibi\par
+\par
+[[[[F7 10 F9 02 10 15 05 00 00 F9 02 28 \par
+FC 04 15 57 99 00 F9 02 28 FC 04 15 \par
+F0 F0 00 F9 02 28 FC 04 15 F0 F0 00 \par
+F9 02 0E FC 04 30 F0 F0 00 F9 02 21 \par
+FC 04 90 F0 F0 00 F6 F9 02 03 40 31 9E 00 FB \par
+\par
+For finish in offset 22428 put FA 70 FD FB]]]]\par
+\par
+F5 81 F4 28 29 2A 0B \par
+F1 00 00 80 A4 00 \par
+F1 16 11 80 B0 00 15 \par
+F1 16 11 80 B0 00 15 \par
+F1 16 11 80 B0 00 15 \par
+F1 00 11 E2 BB 00 F0\par
+\par
+Slider shot animasyonu g\'f6ky\'fcz\'fcnden seker\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 94 BA 80 E3 00 03 \par
+F1 94 BA 80 E3 04 03 \par
+F1 94 BA 80 E3 08 03 \par
+F1 94 BA 80 E3 0C 03 \par
+F1 94 BA 80 E3 10 03 \par
+F1 94 BA 80 E3 14 03 F0\par
+\par
+Top \'e7ok par\'e7a halinde ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 3B C4 A0 A3 00 03 \par
+F1 48 C4 A0 A3 04 03 \par
+F1 92 C4 A0 A3 08 03 \par
+F1 93 C4 A0 A3 0C 03 \par
+F1 2E C4 D0 C3 10 03 \par
+F1 0D C4 A0 D0 14 03 F0\par
+\par
+Top uzaktan ekrana do\'f0ru yak\'fdnla\'fe\'fdr\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 3B BA D0 C3 00 03 \par
+F1 3B BA D0 C3 04 03 \par
+F1 3B BA D0 C3 08 03 \par
+F1 3B BA D0 C3 0C 03 \par
+F1 3B BA D0 C3 10 03 \par
+F1 3B BA D0 C3 14 03 F0\par
+\par
+Top d\'f6nerek ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 E8 BA FC C3 00 03 \par
+F1 E8 BA FC C3 04 03 \par
+F1 E8 BA FC C3 08 03 \par
+F1 E8 BA FC C3 0C 03 \par
+F1 E8 BA FC C3 10 03 \par
+F1 E8 BA FC C3 14 03 F0\par
+\par
+6-7 tane top ekranda titrer\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 EB B0 B0 00 \par
+F1 00 EC B0 D0 04 \par
+F1 00 EB 00 B0 09 \par
+F1 00 EC 00 D0 0D \par
+F1 00 EB 50 B0 11 \par
+F1 00 EC 50 D0 15 F0\par
+\par
+Topu \'f6nce \'e7evirir sonra vurur\par
+\par
+F5 85 F4 04 07 00 00 F7 23 5B \par
+F1 00 64 FF C6 00 11 \par
+F1 E9 65 15 90 05 0D \par
+F6 00 F6 15 F6 2A F6 3F F6 54 F6 69 \par
+F1 00 EB FF C3 00 11 \par
+F1 C4 65 F0 BB 05 2E \par
+F1 00 67 FF C3 04 01 \par
+F1 00 66 FF C3 00 49 F6 15 \par
+F1 2B 65 FF BB 00 01 \par
+F1 AD 65 FF C3 04 01 \par
+F1 3E 66 EF C3 00 49 F0 FF \par
+F5 80 F4 04 05 00 00 F7 03 7B \par
+F1 6E EB FF EF 00 40 \par
+F1 51 EB 17 C4 04 40 \par
+F1 E0 EB 3E C4 08 40 \par
+F1 DF EB FF 80 0C 80 \par
+F6 00 F6 15 F6 2A F6 3F F6 54 F6 69 \par
+F1 E1 EB F7 CB 04 \par
+F1 E0 EB F7 CB 08 \par
+F1 76 EB F7 CB 0C \par
+F1 95 EB F7 CB 10 F0\par
+\par
+Oyuncu kayma animasyonu (Rastgele yazd\'fd\'f0\'fdm kodlar)\par
+\par
+F5 81 F4 28 29 2A 0B F7 03 7B \par
+F1 00 00 80 FB 00 \par
+F1 93 11 B0 A3 04 F0\par
+\par
+\'c7al\'fdm animasyonu, \'f6nce y\'fcr\'fcr sonra topu aya\'f0\'fdyla kald\'fdr\'fdr\par
+\par
+F5 80 F4 08 09 0A 0B F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01 F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09 F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01 F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03 F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+Top \'f6nce ekrana yakla\'fe\'fdr sonra ekrana de\'f0erek uzakla\'fe\'fdr\par
+\par
+F583F418191A1BF1B115809C0003\par
+F1B115809C0403F1B115809C0803\par
+F1B115809C0C03F1B115809C1003\par
+F1B115809C143EF404051A1B\par
+F148C0409D0103F148C0409D0503\par
+F148C0409D0903F148C0409D0D03\par
+F148C0409D1103F148C0409D15F0 \par
+\par
+Ekrana iki top gelir d\'f6nerek\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 08 03\par
+F1 D9 BA D0 C3 0C 03\par
+F1 75 BA D0 C3 10 03\par
+F1 D9 BA D0 C3 14 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 0C 03 F0\par
+\par
+Top ekranda da\'f0\'fdl\'fdr titreyerek\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 E8 EC FC C3 00 03\par
+F1 E8 EC FC C3 04 03\par
+F1 E8 EC FC C3 08 03\par
+F1 E8 EC FC C3 0C 03\par
+F1 E8 EC FC C3 10 03\par
+F1 E8 EC FC C3 14 03 F0\par
+\par
+Aya\'f0\'fdn\'fd yerde s\'fcrter topa dokunur top geri geri gider\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 E6 64 10 D3 05 02 \par
+F1 6B 65 00 CD 01 30 F0\par
+\par
+\par
+\par
+Topa yerden vurur pas i\'e7in olur\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 FF C6 00 11 \par
+F1 20 65 87 BB 04 05 \par
+F1 20 65 87 BB 08 05 \par
+F1 20 65 87 BB 0C 23 \par
+F1 00 64 FF C6 01 01 \par
+F1 7B 64 FF C3 00 49 F0\par
+\par
+Top yerden gider, tam \'fcst\'fcmdeki animasyona uygundur\par
+\par
+F5 09 F4 06 00 00 00 \par
+F1 85 B7 60 93 00 03 \par
+F1 85 B7 60 93 04 03 \par
+F1 85 B7 60 93 08 03 \par
+F1 85 B7 60 93 0C 03 \par
+F1 85 B7 60 93 10 03 \par
+F1 85 B7 60 93 14 F0\par
+\par
+Misaki i\'e7in yak\'fdn g\'f6r\'fcn\'fcm soldan gelme animasyonu\par
+\par
+F5 84 82 F4 36 37 00 00 \par
+F1 CC 9E F8 D3 01 F0 FF \par
+F5 80 F4 10 11 12 13 F1 \par
+4F 2E 0A A8 05 F1 4F 2D 0D A5 01 00 F0\par
+\par
+Kaleci animasyonu ( Gertise )\par
+\par
+F5 83 F4 18 19 1A 2B \par
+F1 2C 05 70 C3 01 10 \par
+F1 2C 05 70 C3 05 10 \par
+F1 2C 05 70 C3 09 10 \par
+F1 2C 05 70 C3 0D 10 \par
+F1 2C 05 70 C3 11 10 \par
+F1 2C 05 70 C3 15 70 \par
+F1 2C 05 37 C3 01 10 \par
+F1 2C 05 37 C3 05 10 \par
+F1 2C 05 37 C3 09 10 \par
+F1 2C 05 37 C3 0D 10 \par
+F1 2C 05 37 C3 11 10 \par
+F1 2C 05 37 C3 15 DD \par
+F1 00 00 00 33 01 \par
+F1 00 00 00 33 05 \par
+F1 00 00 00 33 09 \par
+F1 00 00 00 33 0D \par
+F1 00 00 00 33 11 \par
+F1 00 00 00 33 15 80 \par
+F1 2E 17 00 C3 01 F0\par
+\par
+Kaleci animasyonu\par
+\par
+F5 83 F4 18 19 1A 2B F1 02 14 77 C6 00 18 F1 02 14 77 C6 00 17 F1 02 14 77 C6 00 16 F1 02 14 77 C6 00 1A F1 00 14 FC BF 00 11 F6 00 33 F1 00 14 FC BF 00 01 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 07 F1 72 14 17 BF 01 06 F1 72 14 17 BF 01 06 F1 72 14 17 BF 01 06 F1 72 14 17 BF 01 05 F1 72 14 17 BF 01 05 F1 72 14 17 BF 01 05 F1 72 14 17 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 72 14 10 BF 01 03 F1 AB 05 00 BF 01 44 F1 5E 14 88 99 01 30 F1 00 00 00 00 01 19 F1 2E 14 EE C4 00 07 F1 2E 14 EE C4 04 07 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 04 F1 2E 14 EE C4 04 F0 F5 83 F4 18 19 1A 1B F1 5F 15 98 AB 00 04 F1 5F 15 98 AB 04 04 F1 5F 15 98 AB 08 04 F1 5F 15 98 AB 0C 04 F1 5F 15 98 AB 10 04 F1 5F 15 98 AB 14 F0\par
+\par
+Adam ko\'fearken par\'e7alan\'fdr\par
+\par
+F5 80 F4 08 09 0A 0B F7 \par
+02 74 F1 00 6D 09 C3 05 \par
+F1 00 6C 09 C3 01 F1 00 \par
+6F 09 C3 09 09 F1 00 6D \par
+00 C3 05 F1 00 6C 00 C3 \par
+01 F1 00 6F 00 C3 09 09 \par
+F1 00 6D 09 C3 05 F1 00 \par
+6C 09 C3 01 F1 00 6F 09 \par
+C3 09 09 F1 00 6D 00 C3 \par
+05 F1 00 6C 00 C3 01 F1 \par
+00 6F 00 C3 09 09 F1 00 \par
+6D 09 C3 05 F1 00 6C 09 \par
+C3 01 F1 00 6F 09 C3 09 \par
+05 05 F1 00 6D 00 C3 05 \par
+F1 00 6C 00 C3 01 F1 00 \par
+6F 00 C3 09 06 F1 00 6D \par
+09 C3 05 F1 00 6C 09 C3 \par
+01 F1 00 6F 09 C3 09 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 CC 6D 00 \par
+C3 05 F1 CD 6C 00 C3 01 \par
+F1 E9 6F 00 C3 09 06 F0\par
+\par
+R\'f6va\'feata animasyonu\par
+\par
+F5 80 F4 13 00 00 0B F7 03 74 \par
+F1 C8 29 80 F0 01 09 \par
+F1 3C 49 60 EE 06 15 \par
+F4 1C 1D 00 00 F1 C8 \par
+0E 3D C3 01 08 F1 C1 \par
+0C 11 AF 01 07 F4 27 \par
+1F 00 0B F1 5E 0B 09 \par
+AA 01 04 F1 E0 49 FB \par
+9E 04 0C F4 1C 1D 00 \par
+00 F1 5E 0E DD C3 00 \par
+05 F1 5E 0C C9 D1 00 \par
+09 F4 13 00 00 0B F1 \par
+E9 29 AC CC 00 F0 FF \par
+FF FF F5 80 F4 06 00 \par
+21 26 F1 C0 51 3A C8 \par
+01 09 F1 C8 16 33 DD \par
+05 09 F1 C8 16 33 DD \par
+09 09 F1 C8 16 33 DD \par
+0D 09 F1 C8 16 33 DD 11 09 F0\par
+\par
+Top da\'f0\'fdlarak yana do\'f0ru gelir\par
+\par
+F5 09 F4 04 05 06 07 F7 03 74 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 09 \par
+F1 00 00 90 C3 01 05 \par
+F1 00 00 90 C3 05 05 \par
+F1 00 00 90 C3 09 05 \par
+F1 00 00 90 C3 0D 05 \par
+F1 00 00 90 C3 11 05 \par
+F1 00 00 90 C3 15 F0\par
+\par
+Ortaya top gelir \'e7aprazlara top \'e7\'fdkar \par
+\par
+F5 83 F4 00 19 00 1B \par
+F1 12 15 66 CC 00 16 \par
+F1 00 15 FF CC 00 29 \par
+F1 E0 15 FF CC 04 19 \par
+F1 23 15 FF CC 08 19 \par
+F1 38 15 FF CC 04 19 \par
+F1 B3 15 FF CC 04 19 \par
+F1 E1 15 FF CC 08 19 F7 00 74 \par
+F1 63 15 FF CC 08 19 \par
+F1 B5 15 FF CC 08 33 \par
+F1 E0 15 FF CC 04 \par
+F1 E1 15 FF CC 08 \par
+F1 B7 15 FF CC 0C \par
+F1 DF 15 FF CC 00 F0\par
+\par
+Adam a\'fea\'f0\'fddan gelir\par
+\par
+F5 80 F4 10 11 12 13 \par
+F7 00 74 F1 C3 2E 1B 10 07 \par
+F1 C3 2D 1B 10 03 50 \par
+F1 C1 2E 1B AF 05 10 \par
+F1 C1 2E 10 BB 05 10 \par
+F1 C1 2E 00 CA 05 10 F6 15 F0\par
+\par
+R\'f6va\'feata i\'e7in \'e7er\'e7eveli vuru\'fe\par
+\par
+F5 80 F4 27 07 00 0B F7 00 66 \par
+F1 00 C9 10 DD 05 \par
+F1 00 0B 20 F3 01 05 \par
+F1 00 13 05 F3 01 \par
+F1 00 C9 00 DD 05 15 F6 15 \par
+F1 00 13 C8 F3 00 \par
+F1 00 C9 C2 DD 04 02 \par
+F1 00 00 00 00 00 \par
+F1 00 00 00 00 04 F0 2C 4C BF 49 \par
+F7 10 F9 01 14 19 41 9C 00 FB \par
+00 9F 00 05 06 00 A8 00 0E \par
+06 00 C2 02 05 06 FF F5 09 \par
+F4 04 05 00 00 F1 12 BC \par
+77 C4 00 01 F1 12 BC 66 \par
+C4 04 01 F1 12 BC 55 C4 \par
+08 01 F1 12 BC 44 C4 0C \par
+33 F1 4F C0 44 C4 01 09 \par
+F1 4F C0 44 C4 05 70 \par
+F1 0A C0 70 D9 08 04 \par
+F1 0A C0 70 D9 0C 04 \par
+F1 0A C0 70 D9 10 04 \par
+F1 0A C0 70 D9 14 F0 \par
+F4 F9 01 06 33 00 79 \par
+00 F9 01 6B 70 65 F0\par
+\par
+Ortaya top gelir 1 - 2 - 3 en sonunda tamamen patlar\par
+\par
+F5 80 F4 00 29 2A 00 \par
+F1 4E 12 77 C2 00 \par
+F1 4E 12 55 C2 04 \par
+F1 4E 12 33 C2 08 \par
+F1 4E 12 11 C2 0C 14 \par
+F1 00 12 FF C2 00 \par
+F1 4E 12 DD C2 04 05 F6 15 \par
+F1 4E 12 D8 C2 08 05 F6 2A \par
+F1 4E 12 D8 C2 0C 05 F6 3F 30 F7 00 74 \par
+F1 00 12 FF C2 00 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C 19 \par
+F1 00 12 FF C2 00 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C 19 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C F6 00 F0\par
+\par
+Gabriel Estrella vs Androider Carlos'un \'feutu kaleye gidi\'fe\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 12 CF 80 C1 00 03 \par
+F1 12 CF 80 C1 04 03 \par
+F1 12 CF 80 C1 08 03 \par
+F1 12 CF 80 C1 0C 03 \par
+F1 12 CF 80 C1 10 30 F6 00 \par
+F6 15 F6 2A F6 3F F6 54 \par
+F5 83 F4 00 19 00 1B \par
+F1 12 15 80 C1 00 13 \par
+F1 00 15 FF C1 00 11 \par
+F1 00 15 FA BE 04 \par
+F1 00 15 04 C2 09 03 \par
+F1 00 15 F7 BB 04 \par
+F1 00 15 07 C5 09 03 \par
+F1 00 15 F4 B8 04 \par
+F1 00 15 0A C8 09 03 \par
+F1 00 15 F1 B5 04 \par
+F1 00 15 0D CB 09 03 \par
+F1 00 15 EE B2 04 \par
+F1 00 15 0F CE 09 03 \par
+F1 00 15 F1 AF 04 \par
+F1 00 15 0C D1 09 03 \par
+F1 00 15 F4 AC 04 \par
+F1 00 15 09 D4 09 03 \par
+F1 00 15 F7 AA 04 \par
+F1 00 15 06 D7 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 03 D7 09 03 \par
+F1 00 15 FF AA 04 \par
+F1 00 15 01 D8 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 06 D8 09 03 \par
+F1 00 15 F5 AA 04 \par
+F1 00 15 0B D8 09 03 \par
+F1 00 15 F0 AA 04 \par
+F1 00 15 10 D8 09 03 \par
+F1 00 15 EB AA 04 \par
+F1 00 15 15 D8 09 03 \par
+F1 00 15 E6 AA 04 \par
+F1 00 15 1A D8 09 03 \par
+F1 00 15 E1 AA 04 \par
+F1 00 15 1F D8 09 03 \par
+F1 00 15 DC AA 04 \par
+F1 00 15 24 D8 09 03 \par
+F1 00 15 D7 AA 04 \par
+F1 00 15 29 D8 09 03 \par
+F1 00 15 D2 AA 04 \par
+F1 00 15 2E D8 09 03 \par
+F1 00 15 CD AA 04 \par
+F1 00 15 33 D8 09 03 \par
+F1 00 15 C8 AA 04 \par
+F1 00 15 38 D8 09 03 \par
+F1 00 15 C3 AA 04 \par
+F1 00 15 3D D8 09 03 \par
+F1 00 15 BE AA 04 \par
+F1 00 15 42 D8 09 03 \par
+F1 00 15 B9 AA 04 \par
+F1 00 15 47 D8 09 03 \par
+F1 00 15 B4 AA 04 \par
+F1 00 15 4C D8 09 03 \par
+F1 00 15 AF AA 04 \par
+F1 00 15 51 D8 09 03 \par
+F1 00 15 AA AA 04 \par
+F1 00 15 56 D8 09 03 \par
+F1 00 15 A5 AA 04 \par
+F1 00 15 5B D8 09 03 \par
+F1 00 15 A0 AA 04 \par
+F1 00 15 60 D8 09 F0\par
+\par
+Topu atar yerden gider biri gelir vurur\par
+\par
+F5 80 F4 04 05 23 00 \par
+F1 C4 CF 10 D3 01 \par
+F1 5A E7 10 CB 05 05 \par
+F1 C4 CF 10 D3 09 05 \par
+F1 C4 CF 10 D3 0D 05 \par
+F1 C4 CF 10 D3 11 05 \par
+F1 C4 CF 10 D3 15 33 \par
+F6 15 F5 80 F4 00 00 00 0B \par
+F1 54 49 99 E5 01 05 \par
+F1 54 49 99 E5 05 05 \par
+F1 54 49 99 E5 09 05 \par
+F1 54 49 99 E5 0D 05 \par
+F1 54 49 99 E5 15 39 \par
+F5 14 F4 08 09 0A 0B \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 F0 \par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 F6 15 \par
+F1 00 68 C0 C3 00 05 22 \par
+F5 14 F4 04 05 23 00 \par
+F1 B9 E7 10 CB 05 \par
+F1 2B CF 10 D3 01 04 \par
+F1 2B CF 10 D3 09 04 \par
+F1 2B CF 10 D3 0D F0\par
+\par
+\par
+Gabriel, En iyi Forum videosundaki Misaki ve Tsubasa'n\'fdn vurdu\'f0u \'feut. Yerden seke seke gider\par
+\par
+F5 80 F4 00 29 2A 00 \par
+F1 7E 12 70 E9 00 29 \par
+F1 00 12 A0 E9 00 \par
+F1 7E 12 A0 E9 04 29 \par
+F1 00 12 D0 E9 04 \par
+F1 7E 12 D0 E9 08 29 \par
+F1 00 12 00 E9 09 \par
+F1 7E 12 00 E9 0D 29 \par
+F1 00 12 30 E9 0D \par
+F1 7E 12 30 E9 11 29 \par
+F1 00 12 60 E9 11 33 \par
+F1 5C 12 A0 E9 00 \par
+F1 5C 12 D0 E9 04 \par
+F1 5C 12 00 E9 09 \par
+F1 5C 12 30 E9 0D \par
+F1 5C 12 60 E9 11 \par
+F7 00 70 55 F1 B7 12 A0 FF 00 \par
+F1 B7 12 D0 FF 04 \par
+F1 B7 12 00 FF 09 \par
+F1 B7 12 30 FF 0D \par
+F1 B7 12 60 FF 11 F7 00 70 09 \par
+F1 00 12 A0 BB 00 \par
+F1 00 12 D0 BB 04 \par
+F1 00 12 00 BB 09 \par
+F1 00 12 30 BB 0D \par
+F1 00 12 60 BB 11 05 \par
+F1 E8 12 A0 BB 00 09 \par
+F1 E8 12 D0 BB 04 09 \par
+F1 E8 12 00 BB 09 09 \par
+F1 E8 12 30 BB 0D 09 \par
+F1 E8 12 60 BB 11 F0\par
+\par
+\par
+Gabriel Argentina vs Brasil, Top kalede d\'f6ner ortaya top gelir ve gol olur\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 12 BC 77 C4 00 01 \par
+F1 12 BC 66 C4 04 01 \par
+F1 12 BC 55 C4 08 01 \par
+F1 12 BC 44 C4 0C 33 \par
+F1 4F C0 44 C4 01 09 \par
+F1 4F C0 44 C4 05 70 \par
+F1 0A C0 70 D9 08 04 \par
+F1 0A C0 70 D9 0C 04 \par
+F1 0A C0 70 D9 10 04 \par
+F1 0A C0 70 D9 14 F0 \par
+F4 F9 01 06 33 00 79 00 \par
+F9 01 6B 70 65 F0\par
+\par
+\par
+Ortada duran topun etraf\'fdnda top 8 \'e7izer\par
+\par
+F5 83 F4 00 19 00 1B \par
+F1 49 15 6C C3 00 15 \par
+F1 00 15 00 C3 01 19 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 F0\par
+\par
+\par
+Top da\'f0\'fdlarak yana do\'f0ru gider\par
+\par
+F5 83 F4 18 19 1A 1B F7 00 74 \par
+F1 CD 15 85 C2 00 05 \par
+F1 77 15 AA C2 04 01 \par
+F1 B5 15 AE C2 08 05 \par
+F1 77 15 DA C2 0C 01 \par
+F1 B5 15 DE C2 10 07 \par
+F1 77 15 08 C2 15 01 \par
+F1 B5 15 0C C2 09 07 \par
+F1 77 15 48 C2 0D 01 \par
+F1 B5 15 4C C2 11 22 \par
+F5 83 F4 18 19 1A 1B F7 00 74 F1 00 15 F0\par
+\par
+\par
+Cyclone 2. sahne top d\'f6ner oyuncuyla birlikte yukar\'fddan gelir. Sonra top sabit kal\'fdr oyuncu sa\'f0dan topa yakla\'fe\'fdr\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 C2 53 E0 80 0C \par
+F1 C2 55 15 55 01 \par
+F1 C2 2E 12 59 05 70 \par
+F6 00 F6 15 F6 2A \par
+F6 3F F6 54 F6 69 \par
+F1 00 53 E0 DF 0C 30 \par
+F1 DD 55 70 B3 01 \par
+F1 DD 2E 70 B3 05 30 \par
+F1 B5 2E 00 C7 05 04 F6 15 F0\par
+\par
+\par
+Top sa\'f0dan sola do\'f0ru da\'f0\'fdlarak gider, Gabriel hack Flash Schneider ve Hyuga Twin shot gidi\'fei\par
+\par
+\par
+F5 09 F4 04 05 06 07 F7 03 74\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 03\par
+F1 E0 72 90 C3 01 05\par
+F1 E0 72 90 C3 05 05\par
+F1 E0 72 90 C3 09 05\par
+F1 E0 72 90 C3 0D 05\par
+F1 E0 72 90 C3 11 05\par
+F1 E0 72 90 C3 15 09\par
+F1 00 00 90 C3 01 05\par
+F1 00 00 90 C3 05 05\par
+F1 00 00 90 C3 09 05\par
+F1 00 00 90 C3 0D 05\par
+F1 00 00 90 C3 11 05\par
+F1 00 00 90 C3 15 F0 \par
+\par
+\par
+Top ikiye ayr\'fdlarak ekrana gelir\par
+\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 08 03\par
+F1 D9 BA D0 C3 0C 03\par
+F1 75 BA D0 C3 10 03\par
+F1 D9 BA D0 C3 14 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 0C 03 F0\par
+\par
+\par
+\'c7al\'fdm animasyonu topu iki aya\'f0\'fdn\'fdn aras\'fdna al\'fdr ve yukar\'fd z\'fdplar\par
+\par
+\par
+F5 80 F4 08 09 0A 0B\par
+F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01\par
+F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09\par
+F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01\par
+F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03\par
+F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+\par
+De\'f0i\'feik bir animasyon top \'f6nce yerden seker sonra uzakla\'fe\'fdr birle\'feik animasyondur F0 F0 F0 ile ayar kodlar\'fd birle\'fetirilir\par
+\par
+F583F418191A1BF1B115809C0003\par
+F1B115809C0403F1B115809C0803\par
+F1B115809C0C03F1B115809C1003\par
+F1B115809C143EF404051A1B\par
+F148C0409D0103F148C0409D0503\par
+F148C0409D0903F148C0409D0D03\par
+F148C0409D1103F148C0409D15F0 \par
+\par
+Kay\'fd\'fe animasyonu, Gertise dark illision gibi. Bir s\'fcr\'fc adam var.\par
+\par
+F5 81 F4 28 29 2A 0B \par
+F7 03 7B F1 2E 11 00 C3 11 F0\par
+\par
+Adam oldu\'f0u yerde y\'fcr\'fcyor, etraf\'fdnda top d\'f6n\'fcyor.\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 00 4F 20 C3 09 \par
+F1 00 4D 20 C3 05 \par
+F1 00 4B 20 C3 01 \par
+F1 E8 49 08 EB 0D F0\par
+\par
+Capilman, Sidewind Shot topun falso ald\'fd\'f0\'fd sahne animasyon olarak bol toplu.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 61 C4 00 EB 01 03 \par
+F1 61 C4 00 EB 05 03 \par
+F1 61 C4 00 EB 09 03 \par
+F1 61 C4 00 EB 0D 03 \par
+F1 61 C4 00 EB 11 03 F0\par
+\par
+Zagalo Zigzag\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 93 C4 A0 A3 00 04 \par
+F1 93 C4 A0 A3 04 04 \par
+F1 93 C4 A0 A3 08 04 \par
+F1 93 C4 A0 A3 0C 04 \par
+F1 93 C4 A0 A3 10 04 \par
+F1 93 C4 A0 A3 14 F0\par
+\par
+Diablo, yandan geli\'fe animasyonu v2\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 CC 2D FF B3 01 \par
+F1 CC 2E FF B3 05 D0 \par
+F1 CC 2E FF 00 03 06 F0\par
+\par
+Adam kayarken daire \'e7iziyor.\par
+\par
+F5 81 F4 28 29 2A 0B F7 03 7B \par
+F1 30 00 80 9B 04 \par
+F1 43 00 80 E4 08 \par
+F1 E8 11 F8 A5 04 C0 F7 1C 63 \par
+F1 00 00 80 E3 0C 10 F7 24 5B \par
+F1 00 00 80 A4 00 \par
+F1 00 00 80 DB 0C 10 F7 2B 53 \par
+F1 00 00 80 AB 00 \par
+F1 00 00 80 D3 0C 10 F7 33 4B \par
+F1 00 00 80 B3 00 \par
+F1 00 00 80 CB 0C 60 F7 03 7B \par
+F6 00 F6 15 F6 2A F6 3F \par
+F1 2E 11 F8 C0 04 F0\par
+\par
+Schneider, Fire Shot 3. sahne. Etraf\'fdnda ufac\'fdk tefecik toplar d\'f6n\'fcyor.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 BA FF C5 00 05 \par
+F1 E8 88 F5 CC 04 05 \par
+F1 E8 88 F5 CC 08 05 \par
+F1 E8 88 F5 CC 0C 05 \par
+F1 E8 88 F5 CC 10 05 F0\par
+\par
+Topu aya\'f0\'fdna ald\'fd\'f0\'fd gibi yard\'fdr\'fdyor.\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 3E 6D 20 CC 05 \par
+F1 3E 6C 20 CC 01 \par
+F1 3E 6F 20 CC 09 F0\par
+\par
+Adam yukar\'fddan ko\'fearak iniyor. YOK ARTIK.\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 E9 6D 10 70 05 \par
+F1 E9 6C 10 70 01 \par
+F1 E9 6F 10 70 09 F0\par
+\par
+Adam ekran\'fdn tepesinde ko\'feuyor lan.\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 3E 6D FF 90 05 \par
+F1 3E 6C FF 90 01 \par
+F1 3E 6F FF 90 09 F0\par
+\par
+Adam g\'f6t\'fcyle topa vuruyor.\par
+\par
+F5 80 F4 0C 0D 0E 0F \par
+F1 B6 21 55 99 04 \par
+F1 92 1E 30 83 01 F0\par
+\par
+Slider Shot 3. sahne, animasyon.\par
+\par
+F5 09 F4 04 05 00 00 F7 03 73 \par
+F1 CF 71 00 C3 01 0A \par
+F1 E8 71 00 C3 05 0A \par
+F1 CF 71 00 C3 09 F0\par
+\par
+Toplar \'e7apraz s\'fdra halinde yan tarafa do\'f0ru gider.\par
+\par
+F5 0A F4 04 05 00 00 \par
+F1 E1 BA 55 A1 00 05 \par
+F1 E1 BA 55 B1 04 05 \par
+F1 E1 BA 55 C1 08 05 \par
+F1 E1 BA 55 D1 0C 05 \par
+F1 E1 BA 55 E1 10 05 F0\par
+\par
+Adam ekranda daire \'e7izer.\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 E8 2D 18 93 01 \par
+F1 E8 2E 18 93 05 D0 \par
+F1 E8 2E 06 38 93 06 F0\par
+\par
+Ekranda yukar\'fd a\'fea\'f0\'fd titreyen top animasyonu, F5'ten sonraki kod k\'fdrm\'fdz\'fd yapar.\par
+\par
+F5 6E F4 04 05 00 00 \par
+F1 2E BA EE C3 00 05 \par
+F1 2E BA EE B4 04 05 \par
+F1 2E BA EE D5 08 05 \par
+F1 2E BA EE A6 0C 05 \par
+F1 2E BA EE E7 10 05 F0\par
+\par
+Coimbra Mach Shot, kaybolmadan \'f6nceki gibi olup top da\'f0\'fdl\'fdr. Daha sonra Gertise dark\par
+illision gibi bir s\'fcr\'fc top ekranda belirir.\par
+\par
+F5 09 F4 04 05 00 00 F7 23 5B \par
+F1 00 00 80 A3 00 \par
+F1 00 00 80 DB 04 \par
+F1 CF EC 00 BB 09 \par
+F1 E5 EC 00 BB 0D \par
+F1 E6 EC 00 BB 11 96 \par
+F7 03 7B F6 00 F6 15 F6 3F F6 54 F0\par
+\par
+Drive Shot 3. sahne, topun a\'fea\'f0\'fdya ini\'fei.\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 3C CF E0 7B 04 03 \par
+F1 3C CF E0 7B 08 03 \par
+F1 3C CF E0 7B 0C 03 \par
+F1 3C CF E0 7B 10 03 \par
+F1 3C CF E0 7B 14 03 \par
+F1 00 00 80 FB 00 F0\par
+\par
+Top yukar\'fdya do\'f0ru \'e7\'fdkarak \'e7aprazlamas\'fdna ekrana dalar zaa\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 00 00 80 FB 00 \par
+F1 3B BA D0 C3 04 03 \par
+F1 3B BA D0 C3 08 03 \par
+F1 3B BA D0 C3 0C 03 \par
+F1 3B BA D0 C3 10 03 \par
+F1 3B BA D0 C3 14 03 F0 \par
+\par
+Top a\'fea\'f0\'fdya do\'f0ru inerek ekrana yakla\'fe\'fdr, sonra uzakla\'fe\'fdr.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 48 C4 98 A4 00 03 \par
+F1 48 C4 98 A4 04 03 \par
+F1 48 C4 98 A4 08 03 \par
+F1 48 C4 98 A4 0C 03 \par
+F1 48 C4 98 A4 10 03 F0 \par
+\par
+Top d\'f6nerek ekrana gelir, geldi\'f0inde s\'fcrekli \'e7ember \'e7izer.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 E8 BA FC C3 00 03 \par
+F1 E8 BA FC C3 04 03 \par
+F1 E8 BA FC C3 08 03 \par
+F1 E8 BA FC C3 0C 03 \par
+F1 E8 BA FC C3 10 F0 \par
+F5 81 F4 28 29 2A 0B \par
+F1 A2 11 8A 8D 00 17 \par
+F1 A2 11 8A 8D 00 17 \par
+F1 A2 11 8A 8D 00 17 \par
+F1 A2 11 8A 8D 00 17 F0\par
+\par
+Top ekranda titreyerek da\'f0\'fdl\'fdr.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 E8 EC FC C3 00 03 \par
+F1 E8 EC FC C3 04 03 \par
+F1 E8 EC FC C3 08 03 \par
+F1 E8 EC FC C3 0C 03 \par
+F1 E8 EC FC C3 10 03 \par
+F1 E8 EC FC C3 14 03 F0\par
+\par
+Toplar s\'fcrekli d\'f6ner, 2. sahnede ayr\'fdl\'fdr, 3. sahnede \'e7ember \'e7izer.\par
+\par
+F5 81 F4 28 29 2A 0B \par
+F1 E8 12 FC C3 00 10 \par
+F1 E8 12 FC C3 04 10 \par
+F1 E8 12 FC C3 08 10 \par
+F1 E8 12 FC C3 0C 10 \par
+F1 E8 12 FC C3 10 10 \par
+F1 E8 12 FC C3 14 10 \par
+F5 81 F4 28 29 2A 0B \par
+F1 00 00 80 A3 00 \par
+F1 00 00 80 DB 04 \par
+F1 00 12 00 BB 09 \par
+F1 E5 12 00 BB 0D \par
+F1 E6 12 00 BB 11 96 \par
+F7 03 7B F6 00 F6 15 F6 3F F6 54 \par
+F5 81 F4 28 29 2A 0B \par
+F1 E8 12 FC C3 00 10 \par
+F1 E8 12 FC C3 04 03 \par
+F1 E8 12 FC C3 08 03 \par
+F1 E8 12 FC C3 0C 03 \par
+F1 E8 12 FC C3 10 03 \par
+F1 E8 12 FC C3 14 03 F0\par
+\par
+Top yukar\'fd \'e7\'fdkarak a\'fea\'f0\'fdya do\'f0ru seker.\par
+\par
+F5 05 F4 06 00 00 00 \par
+F1 94 63 76 E3 00 09 \par
+F1 94 E8 76 E3 04 09 \par
+F1 94 E9 76 E3 08 09 \par
+F1 94 EA 76 E3 0C 09 \par
+F1 94 E8 76 E3 10 09 \par
+F5 02 F1 94 63 76 E3 00 09 \par
+F1 94 E8 76 E3 04 09 \par
+F1 94 E9 76 E3 08 09 \par
+F1 94 EA 76 E3 0C 09 \par
+F1 94 E8 76 E3 10 09 \par
+F5 06 F1 94 63 76 E3 00 09 \par
+F1 94 E8 76 E3 04 09 \par
+F1 94 E9 76 E3 08 09 \par
+F1 94 EA 76 E3 0C 09 \par
+F1 94 E8 76 E3 10 09 F0\par
+\par
+Adam yandan yava\'fe yava\'fe gelir.\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 0F 00 98 B3 01 \par
+F1 0F 2D 98 B3 05 D0 \par
+F1 0F 2D 98 00 03 06 F0\par
+\par
+Top yana do\'f0ru gelir, tek s\'fdra.\par
+\par
+F5 0A F4 04 05 00 00 \par
+F1 E1 BA 55 C1 00 05 \par
+F1 E1 BA 55 C1 04 05 \par
+F1 E1 BA 55 C1 08 05 \par
+F1 E1 BA 55 C1 0C 05 \par
+F1 E1 BA 55 C1 10 05 F0 \par
+F1 B1 C4 90 CD 14 F0\par
+\par
+Gertise'nin dark illision, Coimbra'n\'fdn top kaybolmadan \'f6nceki d\'f6nme versiyonu.\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 2C EC 00 C3 01 \par
+F1 43 00 80 E4 08 \par
+F1 2C EC 00 C3 05 C0 F7 1C 63 \par
+F1 00 00 80 E3 0C 10 F7 24 5B \par
+F1 00 00 80 A4 00 \par
+F1 00 00 80 DB 0C 10 F7 2B 53 \par
+F1 00 00 80 AB 00 \par
+F1 00 00 80 D3 0C 10 F7 33 4B \par
+F1 00 00 80 B3 00 \par
+F1 00 00 80 CB 0C 60 F7 03 7B \par
+F6 00 F6 15 F6 2A F6 3F \par
+F1 2E EC 00 C3 01 F0\par
+\par
+Gertise'nin dark illision, oyuncu versiyonu.\par
+\par
+F5 80 F4 10 11 12 13 F7 03 7B \par
+F1 2C 2E 70 B3 05 \par
+F1 43 00 80 E4 08 \par
+F1 2C 2D 70 B3 11 C0 F7 1C 63 \par
+F1 00 00 80 E3 0C 10 F7 24 5B \par
+F1 00 00 80 A4 00 \par
+F1 00 00 80 DB 0C 10 F7 2B 53 \par
+F1 00 00 80 AB 00 \par
+F1 00 00 80 D3 0C 10 F7 33 4B \par
+F1 00 00 80 B3 00 \par
+F1 00 00 80 CB 0C 60 F7 03 7B F6 00 \par
+F6 15 F6 2A F6 3F \par
+F1 2E 2D 70 B3 11 F0\par
+\par
+Topa vuru\'fe an\'fd, bir s\'fcr\'fc ayak zaa\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 2E 64 30 D4 01 01 \par
+F1 2E 65 10 CB 05 04 \par
+F1 2E 67 00 D4 05 \par
+F1 2E 66 00 D4 01 26 F6 15 \par
+F1 2E 68 C0 C3 00 05 F6 00 F0\par
+\par
+Ekranda toplar titrer sonra top b\'fcy\'fcr bu ne\par
+\par
+F5 09 F4 06 00 00 00 F1 2E B5 00 C0 01 60 F5 09 F4 04 05 00 00 F1 2E EC 00 C3 01 F0\par
+\par
+Oyuncu kay\'fd\'fe animasyonu ;\par
+\par
+F5 81 F4 28 29 2A 0B \par
+F1 2E 11 FB BB 10 10 F6 15 \par
+F1 C2 11 00 50 05 F0 \par
+\par
+De\'f0i\'feik bir \'e7al\'fdm animasyonu (Oyuncu \'f6nce g\'f6r\'fcn\'fcr havadan sonra kaybolur)\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 93 6D 00 80 05 \par
+F1 93 6C 00 80 01 \par
+F1 93 6F 00 80 09 \par
+F1 93 6C 00 80 0D 02 \par
+F1 93 6D 00 80 11 02 \par
+F1 93 6F 00 80 15 02 F0\par
+\par
+Top g\'f6\'f0\'fcs\'fcne \'e7arpmadan kafa vurur, animasyondur !\par
+\par
+F5 80 F4 0C 0D 0E 0F F7 03 7B \par
+F1 9E 1E 68 93 05 \par
+F1 28 1C C8 BB 08 2A F6 15 \par
+F1 29 47 E0 BB 08 20 \par
+F1 2A 20 E8 BB 08 \par
+F1 00 00 80 FB 00 \par
+F1 9F 1E FC AB 04 F8 4E 8E \par
+F9 02 26 1A 23 D0 49 \par
+F7 23 F9 02 27 \par
+F8 02 78 23 D1 49 \par
+FB FA C7 BB F3 \par
+C7 05 04 08 07 0D \par
+FA 5B 68 F6 FB \par
+F7 32 FA 8B AA F6 FB \par
+F7 03 FA 8B AA F6 FB F3 \par
+C7 05 04 09 08 0F FA \par
+5B 68 F2 83 AA F7 32 \par
+FA 8B AA F2 83 AA F7 \par
+03 FA 8B AA F2 83 AA \par
+FA B6 7A F2 58 A8 FA \par
+B6 7A F2 B7 AA FA B6 \par
+7A F2 E9 B3 F7 24 F9 \par
+02 26 35 23 DD 49 F6 \par
+F7 24 F9 02 30 35 23 \par
+D0 00 F6 FB FA BA 68 \par
+F7 24 F9 02 28 25 23 \par
+60 00 F7 24 F9 02 26 1E F0\par
+\par
+Top yandan da\'f0\'fdlarak ekrana gelir, bittikten sonra ekranda bir s\'fcr\'fc top yukar\'fd a\'fea\'f0\'fd sallan\'fdr\par
+\par
+F5 09 F4 04 05 06 07 F7 03 74 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 09 \par
+F1 00 00 90 C3 01 05 \par
+F1 00 00 90 C3 05 05 \par
+F1 00 00 90 C3 09 05 \par
+F1 00 00 90 C3 0D 05 \par
+F1 00 00 90 C3 11 05 \par
+F1 00 00 90 C3 15 03 \par
+F5 09 F4 04 05 00 00 \par
+F1 2E BA EE C3 00 05 \par
+F1 2E BA EE B4 04 05 \par
+F1 2E BA EE D5 08 05 \par
+F1 2E BA EE A6 0C 05 \par
+F1 2E BA EE E7 10 05 F0 \par
+F1 00 42 00 C3 01 20 \par
+F5 84 09 F4 33 00 00 00 \par
+F1 00 98 00 D3 01 53 \par
+F5 85 F4 41 04 00 00 \par
+F1 00 2F 00 D3 01 14 \par
+F5 80 F4 06 00 21 26 \par
+F1 C0 51 3A C8 01 09 \par
+F1 C8 16 33 DD 05 09 \par
+F1 C8 16 33 DD 09 09 \par
+F1 C8 16 33 DD 0D 09 \par
+F1 C8 16 33 DD 11 09 F0\par
+\par
+Topa perde sonunda vurur, top d\'f6n\'fcyor.\par
+\par
+F5 09 F4 04 07 00 00 \par
+F1 00 EB 9A C6 00 11 \par
+F1 C4 65 8A BB 05 2E \par
+F1 00 67 9A C3 04 01 \par
+F1 00 66 9A C3 00 49 F6 15 \par
+F1 2B 65 9C BB 00 01 F0\par
+\par
+Tsubasa yak\'fdn g\'f6r\'fcn\'fcm yandan getirme animasyonu ;\par
+\par
+F5 84 80 F4 33 31 32 00 F1 CC 98 F8 D3 01 F0\par
+\par
+Adam yandan gelir (Hack Diablo vuru\'fe an\'fd)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 CC 2E FC B9 05 \par
+F1 CC 2D FF BB 01 8C F6 05 \par
+F1 B5 2E 01 B7 05 F0\par
+\par
+\'ddki ki\'fei havadan twin vurmak i\'e7in gelir (Jairo Animasyonu ama iki ki\'fei)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 C2 C3 38 53 0D \par
+F1 C2 C2 38 53 09 \par
+F1 C2 6B C8 53 04 \par
+F1 C2 6A C8 53 00 F0\par
+\par
+\'c7ok top soldan ekrana gelir, ard\'fdndan ekrana da\'f0\'fdlan bir s\'fcr\'fc top gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 73 71 9F BB 00 03 \par
+F1 73 71 9F BB 04 03 \par
+F1 73 71 9F BB 08 03 \par
+F1 73 71 9F BB 0C 03 \par
+F1 73 71 9F BB 10 03 \par
+F1 73 71 9F BB 14 25 \par
+F6 00 F6 15 F6 2A F6 \par
+3F F6 54 F6 69 F7 03 7B \par
+F1 2E 71 22 99 01 03 \par
+F1 2E 71 44 BB 05 03 \par
+F1 2E 71 77 DC 09 03 F0\par
+\par
+Ortada 3 ki\'fei top \'e7evirir, teki topu havaya atar\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C2 51 55 70 01 \par
+F1 C2 88 55 82 05 01 \par
+F1 C2 51 FC 41 08 11 \par
+F1 C2 51 A7 70 0C 7C \par
+F1 CC 88 55 E1 05 01 14 \par
+F1 04 88 A7 E2 04 11 \par
+F1 14 88 FD B0 04 10 \par
+F1 A8 88 55 E1 05 01 0B \par
+F1 62 B4 31 CF 05 01 17 11 \par
+F1 CA 51 55 CF 01 \par
+F1 C2 51 FC A0 08 \par
+F1 C9 51 AC CF 0C 19 \par
+F1 00 51 FC B7 08 25 F6 00 \par
+F6 15 F6 2A F6 3F F6 \par
+54 F6 69 F5 80 F4 13 00 00 00 \par
+F1 40 29 D8 CB 00 2A \par
+F1 40 29 D8 CB 00 2A \par
+F1 40 29 D8 CB 00 2A \par
+F5 80 F4 13 00 0F 00 \par
+F7 00 74 \par
+F1 D7 2B 30 0B 03 06 \par
+F1 D7 2B 00 0B 07 06 \par
+F1 D7 2B CC 0B 0A 40 \par
+F6 00 2A F5 80 F4 04 05 0F 21 F7 00 74 \par
+F1 00 54 10 BB 09 F1 00 2B 05 C8 0D \par
+F1 C1 C4 00 CB 01 F0 F3 B4 03 05 01 \par
+F2 A1 73 F9 01 0B 27 \par
+2B EA 00 F9 01 0B 25 2A F0\par
+\par
+\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 F6 15 \par
+F1 00 68 C0 C3 00 05 22 \par
+F5 80 F4 04 05 23 00 \par
+F1 B9 E7 10 CB 05 \par
+F1 2B CF 10 D3 01 04 \par
+F1 2B CF 10 D3 09 04 \par
+F1 2B CF 10 D3 0D F0\par
+\par
+\par
+3 Tane top ekrandan d\'f6nerek uzakla\'fe\'fdr, daha sonra ekrana iki top gelir.\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 E8 C0 F7 C5 00 04 \par
+F1 E8 C0 AA C5 04 04 \par
+F1 E8 C0 44 C5 09 70 \par
+F1 00 CF D9 C5 0C \par
+F1 00 CF 29 C5 11 F0\par
+\par
+Jairo animasyonu, ama vuru\'fe an\'fd ile birle\'feik.\par
+\par
+F5 10 F4 10 11 12 03 \par
+F1 00 00 80 83 00 07 \par
+F1 C2 2D 15 54 01 \par
+F1 C2 2E 12 58 05 D0 \par
+F1 B5 2E 06 BE 05 06 F6 15 07 \par
+F5 0F F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 99 F6 15 \par
+F1 00 68 C0 C3 00 05 F6 00 F0\par
+\par
+Topu g\'f6\'f0\'fcse alma animasyonu (Challenge hack i\'e7in muhte\'feem)\par
+\par
+F5 18 F4 0C 0D 0E 0F \par
+F1 29 3F 11 B3 05 EE F6 00 \par
+F6 15 F6 2A F6 3F F6 54 \par
+F1 00 21 15 B3 05 \par
+F1 00 1E 0C B5 01 44 \par
+F1 04 21 15 B3 05 \par
+F1 04 1E 0C B5 01 29 \par
+F5 18 F4 1C 1D 00 00 F7 00 74 \par
+F1 95 0C 7F 23 07 \par
+F1 00 00 80 FB 00 F0\par
+\par
+Gabriel Estrella vs Androides ( Carlos'un \'feutu ama tek 2. sahne, top ortaya gelir ve b\'f6l\'fcn\'fcr )\par
+\par
+F5 83 F4 00 19 00 1B \par
+F1 12 15 80 C1 00 13 \par
+F1 00 15 FF C1 00 11 \par
+F1 00 15 FA BE 04 \par
+F1 00 15 04 C2 09 03 \par
+F1 00 15 F7 BB 04 \par
+F1 00 15 07 C5 09 03 \par
+F1 00 15 F4 B8 04 \par
+F1 00 15 0A C8 09 03 \par
+F1 00 15 F1 B5 04 \par
+F1 00 15 0D CB 09 03 \par
+F1 00 15 EE B2 04 \par
+F1 00 15 0F CE 09 03 \par
+F1 00 15 F1 AF 04 \par
+F1 00 15 0C D1 09 03 \par
+F1 00 15 F4 AC 04 \par
+F1 00 15 09 D4 09 03 \par
+F1 00 15 F7 AA 04 \par
+F1 00 15 06 D7 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 03 D7 09 03 \par
+F1 00 15 FF AA 04 \par
+F1 00 15 01 D8 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 06 D8 09 03 \par
+F1 00 15 F5 AA 04 \par
+F1 00 15 0B D8 09 03 \par
+F1 00 15 F0 AA 04 \par
+F1 00 15 10 D8 09 03 \par
+F1 00 15 EB AA 04 \par
+F1 00 15 15 D8 09 03 \par
+F1 00 15 E6 AA 04 \par
+F1 00 15 1A D8 09 03 \par
+F1 00 15 E1 AA 04 \par
+F1 00 15 1F D8 09 03 \par
+F1 00 15 DC AA 04 \par
+F1 00 15 24 D8 09 03 \par
+F1 00 15 D7 AA 04 \par
+F1 00 15 29 D8 09 03 \par
+F1 00 15 D2 AA 04 \par
+F1 00 15 2E D8 09 03 \par
+F1 00 15 CD AA 04 \par
+F1 00 15 33 D8 09 03 \par
+F1 00 15 C8 AA 04 \par
+F1 00 15 38 D8 09 03 \par
+F1 00 15 C3 AA 04 \par
+F1 00 15 3D D8 09 03 \par
+F1 00 15 BE AA 04 \par
+F1 00 15 42 D8 09 03 \par
+F1 00 15 B9 AA 04 \par
+F1 00 15 47 D8 09 03 \par
+F1 00 15 B4 AA 04 \par
+F1 00 15 4C D8 09 03 \par
+F1 00 15 AF AA 04 \par
+F1 00 15 51 D8 09 03 \par
+F1 00 15 AA AA 04 \par
+F1 00 15 56 D8 09 03 \par
+F1 00 15 A5 AA 04 \par
+F1 00 15 5B D8 09 03 \par
+F1 00 15 A0 AA 04 \par
+F1 00 15 60 D8 09 F0\par
+\par
+Oyuncu sa\'f0dan gelir, topa vurur ve top ayaktan da\'f0\'fdlarak \'e7\'fdkar (B\'ddRLE\'de\'ddK !)\par
+\par
+F5 80 F4 10 11 12 00 \par
+F1 54 2D AA B3 01 \par
+F1 54 2E A5 B8 05 44 \par
+F1 C1 2E 0D B8 05 11 \par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 F6 15 \par
+F1 00 68 C0 C3 00 05 19 \par
+F5 80 F4 04 05 23 00 \par
+F1 C4 CF 10 D3 01 \par
+F1 5A E7 10 CB 05 05 \par
+F1 C4 CF 10 D3 09 05 \par
+F1 C4 CF 10 D3 0D 05 \par
+F1 C4 CF 10 D3 11 05 \par
+F1 C4 CF 10 D3 15 33 F6 15 \par
+F5 80 F4 00 00 00 0B \par
+F1 54 49 99 E5 01 05 \par
+F1 54 49 99 E5 05 05 \par
+F1 54 49 99 E5 09 05 \par
+F1 54 49 99 E5 0D 05 \par
+F1 54 49 99 E5 15 39 \par
+F5 14 F4 08 09 0A 0B \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 F0\par
+\par
+Top d\'f6nerek yukardan gelir, oyuncu sonradan gelir ve aya\'f0\'fdn\'fd g\'f6steren \'feey sa\'f0da belirerek\par
+oyuncuya yakla\'fe\'fdr.\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 C2 53 DD 77 00 90 \par
+F1 DF 55 10 44 05 0B \par
+F1 DF 55 10 88 05 05 \par
+F1 00 55 10 AA 05 22 \par
+F1 00 2E 55 AC 09 22 \par
+F1 54 2E 55 AC 09 18 \par
+F1 00 2E 0F AC 09 33 \par
+F1 C1 2E 0F AC 09 11 \par
+F6 2A F5 85 F4 06 07 00 00 F7 2A 74 \par
+F1 54 67 83 C3 05 01 \par
+F1 54 66 80 C3 01 2B \par
+F1 2B 66 00 C2 01 \par
+F1 69 65 00 BC 05 F0\par
+\par
+\par
+Topu yerde s\'fcr\'fckleyerek vurur ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F7 2A 74 F1 54 67 83 C3 05 01 \par
+F1 54 66 80 C3 01 2B \par
+F1 2B 66 00 C2 01 \par
+F1 69 65 00 BC 05 F0\par
+\par
+\par
+Topa vurur gibi yapar ama vurmaz ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 D3 15 09 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 01 \par
+F1 00 65 30 CB 05 04 01 \par
+F1 00 65 00 CB 05 04 01 \par
+F1 00 65 11 CB 05 04 \par
+F6 69 23 F6 15 \par
+F5 18 F4 13 00 00 0B \par
+F7 03 74 F1 C8 77 80 F0\par
+\par
+Tiger Tackle, ara sahnedeki gibi\par
+\par
+[[[[F7 10 F9 02 10 15 05 00 00 F9 02 28 \par
+FC 04 15 57 99 00 F9 02 28 FC 04 15 \par
+F0 F0 00 F9 02 28 FC 04 15 F0 F0 00 \par
+F9 02 0E FC 04 30 F0 F0 00 F9 02 21 \par
+FC 04 90 F0 F0 00 F6 F9 02 03 40 31 9E 00 FB \par
+\par
+For finish in offset 22428 put FA 70 FD FB]]]]\par
+\par
+F5 81 F4 28 29 2A 0B \par
+F1 00 00 80 A4 00 \par
+F1 16 11 80 B0 00 15 \par
+F1 16 11 80 B0 00 15 \par
+F1 16 11 80 B0 00 15 \par
+F1 00 11 E2 BB 00 F0\par
+\par
+Slider shot animasyonu g\'f6ky\'fcz\'fcnden seker\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 94 BA 80 E3 00 03 \par
+F1 94 BA 80 E3 04 03 \par
+F1 94 BA 80 E3 08 03 \par
+F1 94 BA 80 E3 0C 03 \par
+F1 94 BA 80 E3 10 03 \par
+F1 94 BA 80 E3 14 03 F0\par
+\par
+Top \'e7ok par\'e7a halinde ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 3B C4 A0 A3 00 03 \par
+F1 48 C4 A0 A3 04 03 \par
+F1 92 C4 A0 A3 08 03 \par
+F1 93 C4 A0 A3 0C 03 \par
+F1 2E C4 D0 C3 10 03 \par
+F1 0D C4 A0 D0 14 03 F0\par
+\par
+Top uzaktan ekrana do\'f0ru yak\'fdnla\'fe\'fdr\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 3B BA D0 C3 00 03 \par
+F1 3B BA D0 C3 04 03 \par
+F1 3B BA D0 C3 08 03 \par
+F1 3B BA D0 C3 0C 03 \par
+F1 3B BA D0 C3 10 03 \par
+F1 3B BA D0 C3 14 03 F0\par
+\par
+Top d\'f6nerek ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 E8 BA FC C3 00 03 \par
+F1 E8 BA FC C3 04 03 \par
+F1 E8 BA FC C3 08 03 \par
+F1 E8 BA FC C3 0C 03 \par
+F1 E8 BA FC C3 10 03 \par
+F1 E8 BA FC C3 14 03 F0\par
+\par
+6-7 tane top ekranda titrer\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 EB B0 B0 00 \par
+F1 00 EC B0 D0 04 \par
+F1 00 EB 00 B0 09 \par
+F1 00 EC 00 D0 0D \par
+F1 00 EB 50 B0 11 \par
+F1 00 EC 50 D0 15 F0\par
+\par
+Topu \'f6nce \'e7evirir sonra vurur\par
+\par
+F5 85 F4 04 07 00 00 F7 23 5B \par
+F1 00 64 FF C6 00 11 \par
+F1 E9 65 15 90 05 0D \par
+F6 00 F6 15 F6 2A F6 3F F6 54 F6 69 \par
+F1 00 EB FF C3 00 11 \par
+F1 C4 65 F0 BB 05 2E \par
+F1 00 67 FF C3 04 01 \par
+F1 00 66 FF C3 00 49 F6 15 \par
+F1 2B 65 FF BB 00 01 \par
+F1 AD 65 FF C3 04 01 \par
+F1 3E 66 EF C3 00 49 F0 FF \par
+F5 80 F4 04 05 00 00 F7 03 7B \par
+F1 6E EB FF EF 00 40 \par
+F1 51 EB 17 C4 04 40 \par
+F1 E0 EB 3E C4 08 40 \par
+F1 DF EB FF 80 0C 80 \par
+F6 00 F6 15 F6 2A F6 3F F6 54 F6 69 \par
+F1 E1 EB F7 CB 04 \par
+F1 E0 EB F7 CB 08 \par
+F1 76 EB F7 CB 0C \par
+F1 95 EB F7 CB 10 F0\par
+\par
+Oyuncu kayma animasyonu\par
+\par
+F5 81 F4 28 29 2A 0B F7 03 7B \par
+F1 00 00 80 FB 00 \par
+F1 93 11 B0 A3 04 F0\par
+\par
+\'c7al\'fdm animasyonu, \'f6nce y\'fcr\'fcr sonra topu aya\'f0\'fdyla kald\'fdr\'fdr\par
+\par
+F5 80 F4 08 09 0A 0B F1 DC 4D 60 B3 05\par
+F1 DC 4B 60 B3 01 F1 DC 58 60 B3 09 1E\par
+F1 DD 4F 20 C3 09 F1 DD 4D 20 C3 05\par
+F1 DD 4B 20 C3 01 F5 85 F4 06 07 00 00\par
+F1 C8 64 D4 C3 00 03 F1 C8 65 EF C3 04 03\par
+F1 C8 65 C7 C3 08 03 F0\par
+\par
+Top \'f6nce ekrana yakla\'fe\'fdr sonra ekrana de\'f0erek uzakla\'fe\'fdr\par
+\par
+F583F418191A1BF1B115809C0003\par
+F1B115809C0403F1B115809C0803\par
+F1B115809C0C03F1B115809C1003\par
+F1B115809C143EF404051A1B\par
+F148C0409D0103F148C0409D0503\par
+F148C0409D0903F148C0409D0D03\par
+F148C0409D1103F148C0409D15F0 \par
+\par
+Ekrana iki top gelir d\'f6nerek\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 08 03\par
+F1 D9 BA D0 C3 0C 03\par
+F1 75 BA D0 C3 10 03\par
+F1 D9 BA D0 C3 14 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 04 03\par
+F1 75 BA D0 C3 00 03\par
+F1 D9 BA D0 C3 0C 03 F0\par
+\par
+Top ekranda da\'f0\'fdl\'fdr titreyerek\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 E8 EC FC C3 00 03\par
+F1 E8 EC FC C3 04 03\par
+F1 E8 EC FC C3 08 03\par
+F1 E8 EC FC C3 0C 03\par
+F1 E8 EC FC C3 10 03\par
+F1 E8 EC FC C3 14 03 F0\par
+\par
+Aya\'f0\'fdn\'fd yerde s\'fcrter topa dokunur top geri geri gider\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 E6 64 10 D3 05 02 \par
+F1 6B 65 00 CD 01 30 F0\par
+\par
+\par
+\par
+Topa yerden vurur pas i\'e7in olur\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 FF C6 00 11 \par
+F1 20 65 87 BB 04 05 \par
+F1 20 65 87 BB 08 05 \par
+F1 20 65 87 BB 0C 23 \par
+F1 00 64 FF C6 01 01 \par
+F1 7B 64 FF C3 00 49 F0\par
+\par
+Top yerden gider, tam \'fcst\'fcmdeki animasyona uygundur\par
+\par
+F5 09 F4 06 00 00 00 \par
+F1 85 B7 60 93 00 03 \par
+F1 85 B7 60 93 04 03 \par
+F1 85 B7 60 93 08 03 \par
+F1 85 B7 60 93 0C 03 \par
+F1 85 B7 60 93 10 03 \par
+F1 85 B7 60 93 14 F0\par
+\par
+Misaki i\'e7in yak\'fdn g\'f6r\'fcn\'fcm soldan gelme animasyonu\par
+\par
+F5 84 82 F4 36 37 00 00 \par
+F1 CC 9E F8 D3 01 F0 FF \par
+F5 80 F4 10 11 12 13 F1 \par
+4F 2E 0A A8 05 F1 4F 2D 0D A5 01 00 F0\par
+\par
+Kaleci animasyonu ( Gertise )\par
+\par
+F5 83 F4 18 19 1A 2B \par
+F1 2C 05 70 C3 01 10 \par
+F1 2C 05 70 C3 05 10 \par
+F1 2C 05 70 C3 09 10 \par
+F1 2C 05 70 C3 0D 10 \par
+F1 2C 05 70 C3 11 10 \par
+F1 2C 05 70 C3 15 70 \par
+F1 2C 05 37 C3 01 10 \par
+F1 2C 05 37 C3 05 10 \par
+F1 2C 05 37 C3 09 10 \par
+F1 2C 05 37 C3 0D 10 \par
+F1 2C 05 37 C3 11 10 \par
+F1 2C 05 37 C3 15 DD \par
+F1 00 00 00 33 01 \par
+F1 00 00 00 33 05 \par
+F1 00 00 00 33 09 \par
+F1 00 00 00 33 0D \par
+F1 00 00 00 33 11 \par
+F1 00 00 00 33 15 80 \par
+F1 2E 17 00 C3 01 F0\par
+\par
+Kaleci animasyonu\par
+\par
+F5 83 F4 18 19 1A 2B \par
+F1 02 14 77 C6 00 18 \par
+F1 02 14 77 C6 00 17 \par
+F1 02 14 77 C6 00 16 \par
+F1 02 14 77 C6 00 1A \par
+F1 00 14 FC BF 00 11 F6 00 33 \par
+F1 00 14 FC BF 00 01 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 07 \par
+F1 72 14 17 BF 01 06 \par
+F1 72 14 17 BF 01 06 \par
+F1 72 14 17 BF 01 06 \par
+F1 72 14 17 BF 01 05 \par
+F1 72 14 17 BF 01 05 \par
+F1 72 14 17 BF 01 05 \par
+F1 72 14 17 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 72 14 10 BF 01 03 \par
+F1 AB 05 00 BF 01 44 \par
+F1 5E 14 88 99 01 30 \par
+F1 00 00 00 00 01 19 \par
+F1 2E 14 EE C4 00 07 \par
+F1 2E 14 EE C4 04 07 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 04 \par
+F1 2E 14 EE C4 04 F0 F5 83 F4 18 19 1A 1B \par
+F1 5F 15 98 AB 00 04 \par
+F1 5F 15 98 AB 04 04 \par
+F1 5F 15 98 AB 08 04 \par
+F1 5F 15 98 AB 0C 04 \par
+F1 5F 15 98 AB 10 04 \par
+F1 5F 15 98 AB 14 F0\par
+\par
+Adam ko\'fearken par\'e7alan\'fdr\par
+\par
+F5 80 F4 08 09 0A 0B F7 \par
+02 74 F1 00 6D 09 C3 05 \par
+F1 00 6C 09 C3 01 F1 00 \par
+6F 09 C3 09 09 F1 00 6D \par
+00 C3 05 F1 00 6C 00 C3 \par
+01 F1 00 6F 00 C3 09 09 \par
+F1 00 6D 09 C3 05 F1 00 \par
+6C 09 C3 01 F1 00 6F 09 \par
+C3 09 09 F1 00 6D 00 C3 \par
+05 F1 00 6C 00 C3 01 F1 \par
+00 6F 00 C3 09 09 F1 00 \par
+6D 09 C3 05 F1 00 6C 09 \par
+C3 01 F1 00 6F 09 C3 09 \par
+05 05 F1 00 6D 00 C3 05 \par
+F1 00 6C 00 C3 01 F1 00 \par
+6F 00 C3 09 06 F1 00 6D \par
+09 C3 05 F1 00 6C 09 C3 \par
+01 F1 00 6F 09 C3 09 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 72 6D 18 \par
+C3 05 F1 72 6C 18 C3 01 \par
+F1 72 6F 18 C3 09 06 01 \par
+F1 72 6D 18 C3 05 F1 72 \par
+6C 18 C3 01 F1 72 6F 18 \par
+C3 09 06 01 F1 CC 6D 00 \par
+C3 05 F1 CD 6C 00 C3 01 \par
+F1 E9 6F 00 C3 09 06 F0\par
+\par
+R\'f6va\'feata animasyonu\par
+\par
+F5 80 F4 13 00 00 0B F7 03 74 \par
+F1 C8 29 80 F0 01 09 \par
+F1 3C 49 60 EE 06 15 \par
+F4 1C 1D 00 00 F1 C8 \par
+0E 3D C3 01 08 F1 C1 \par
+0C 11 AF 01 07 F4 27 \par
+1F 00 0B F1 5E 0B 09 \par
+AA 01 04 F1 E0 49 FB \par
+9E 04 0C F4 1C 1D 00 \par
+00 F1 5E 0E DD C3 00 \par
+05 F1 5E 0C C9 D1 00 \par
+09 F4 13 00 00 0B F1 \par
+E9 29 AC CC 00 F0 FF \par
+FF FF F5 80 F4 06 00 \par
+21 26 F1 C0 51 3A C8 \par
+01 09 F1 C8 16 33 DD \par
+05 09 F1 C8 16 33 DD \par
+09 09 F1 C8 16 33 DD \par
+0D 09 F1 C8 16 33 DD 11 09 F0\par
+\par
+Top da\'f0\'fdlarak yana do\'f0ru gelir\par
+\par
+F5 09 F4 04 05 06 07 F7 03 74 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 03 \par
+F1 E0 72 90 C3 01 05 \par
+F1 E0 72 90 C3 05 05 \par
+F1 E0 72 90 C3 09 05 \par
+F1 E0 72 90 C3 0D 05 \par
+F1 E0 72 90 C3 11 05 \par
+F1 E0 72 90 C3 15 09 \par
+F1 00 00 90 C3 01 05 \par
+F1 00 00 90 C3 05 05 \par
+F1 00 00 90 C3 09 05 \par
+F1 00 00 90 C3 0D 05 \par
+F1 00 00 90 C3 11 05 \par
+F1 00 00 90 C3 15 F0\par
+\par
+Ortaya top gelir \'e7aprazlara top \'e7\'fdkar \par
+\par
+F5 83 F4 00 19 00 1B \par
+F1 12 15 66 CC 00 16 \par
+F1 00 15 FF CC 00 29 \par
+F1 E0 15 FF CC 04 19 \par
+F1 23 15 FF CC 08 19 \par
+F1 38 15 FF CC 04 19 \par
+F1 B3 15 FF CC 04 19 \par
+F1 E1 15 FF CC 08 19 F7 00 74 \par
+F1 63 15 FF CC 08 19 \par
+F1 B5 15 FF CC 08 33 \par
+F1 E0 15 FF CC 04 \par
+F1 E1 15 FF CC 08 \par
+F1 B7 15 FF CC 0C \par
+F1 DF 15 FF CC 00 F0\par
+\par
+Adam a\'fea\'f0\'fddan gelir\par
+\par
+F5 80 F4 10 11 12 13 \par
+F7 00 74 F1 C3 2E 1B 10 07 \par
+F1 C3 2D 1B 10 03 50 \par
+F1 C1 2E 1B AF 05 10 \par
+F1 C1 2E 10 BB 05 10 \par
+F1 C1 2E 00 CA 05 10 F6 15 F0\par
+\par
+R\'f6va\'feata i\'e7in \'e7er\'e7eveli vuru\'fe\par
+\par
+F5 80 F4 27 07 00 0B F7 00 66 \par
+F1 00 C9 10 DD 05 \par
+F1 00 0B 20 F3 01 05 \par
+F1 00 13 05 F3 01 \par
+F1 00 C9 00 DD 05 15 F6 15 \par
+F1 00 13 C8 F3 00 \par
+F1 00 C9 C2 DD 04 02 \par
+F1 00 00 00 00 00 \par
+F1 00 00 00 00 04 F0 2C 4C BF 49 \par
+F7 10 F9 01 14 19 41 9C 00 FB \par
+00 9F 00 05 06 00 A8 00 0E \par
+06 00 C2 02 05 06 FF F5 09 \par
+F4 04 05 00 00 F1 12 BC \par
+77 C4 00 01 F1 12 BC 66 \par
+C4 04 01 F1 12 BC 55 C4 \par
+08 01 F1 12 BC 44 C4 0C \par
+33 F1 4F C0 44 C4 01 09 \par
+F1 4F C0 44 C4 05 70 \par
+F1 0A C0 70 D9 08 04 \par
+F1 0A C0 70 D9 0C 04 \par
+F1 0A C0 70 D9 10 04 \par
+F1 0A C0 70 D9 14 F0 \par
+F4 F9 01 06 33 00 79 \par
+00 F9 01 6B 70 65 F0\par
+\par
+Ortaya top gelir 1 - 2 - 3 en sonunda tamamen patlar\par
+\par
+F5 80 F4 00 29 2A 00 \par
+F1 4E 12 77 C2 00 \par
+F1 4E 12 55 C2 04 \par
+F1 4E 12 33 C2 08 \par
+F1 4E 12 11 C2 0C 14 \par
+F1 00 12 FF C2 00 \par
+F1 4E 12 DD C2 04 05 F6 15 \par
+F1 4E 12 D8 C2 08 05 F6 2A \par
+F1 4E 12 D8 C2 0C 05 F6 3F 30 F7 00 74 \par
+F1 00 12 FF C2 00 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C 19 \par
+F1 00 12 FF C2 00 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C 19 \par
+F1 0C 12 FF C2 04 \par
+F1 4E 12 FF C2 08 \par
+F1 21 12 FF C2 0C F6 00 F0\par
+\par
+Gabriel Estrella vs Androider Carlos'un \'feutu kaleye gidi\'fe\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 12 CF 80 C1 00 03 \par
+F1 12 CF 80 C1 04 03 \par
+F1 12 CF 80 C1 08 03 \par
+F1 12 CF 80 C1 0C 03 \par
+F1 12 CF 80 C1 10 30 F6 00 \par
+F6 15 F6 2A F6 3F F6 54 \par
+F5 83 F4 00 19 00 1B \par
+F1 12 15 80 C1 00 13 \par
+F1 00 15 FF C1 00 11 \par
+F1 00 15 FA BE 04 \par
+F1 00 15 04 C2 09 03 \par
+F1 00 15 F7 BB 04 \par
+F1 00 15 07 C5 09 03 \par
+F1 00 15 F4 B8 04 \par
+F1 00 15 0A C8 09 03 \par
+F1 00 15 F1 B5 04 \par
+F1 00 15 0D CB 09 03 \par
+F1 00 15 EE B2 04 \par
+F1 00 15 0F CE 09 03 \par
+F1 00 15 F1 AF 04 \par
+F1 00 15 0C D1 09 03 \par
+F1 00 15 F4 AC 04 \par
+F1 00 15 09 D4 09 03 \par
+F1 00 15 F7 AA 04 \par
+F1 00 15 06 D7 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 03 D7 09 03 \par
+F1 00 15 FF AA 04 \par
+F1 00 15 01 D8 09 03 \par
+F1 00 15 FA AA 04 \par
+F1 00 15 06 D8 09 03 \par
+F1 00 15 F5 AA 04 \par
+F1 00 15 0B D8 09 03 \par
+F1 00 15 F0 AA 04 \par
+F1 00 15 10 D8 09 03 \par
+F1 00 15 EB AA 04 \par
+F1 00 15 15 D8 09 03 \par
+F1 00 15 E6 AA 04 \par
+F1 00 15 1A D8 09 03 \par
+F1 00 15 E1 AA 04 \par
+F1 00 15 1F D8 09 03 \par
+F1 00 15 DC AA 04 \par
+F1 00 15 24 D8 09 03 \par
+F1 00 15 D7 AA 04 \par
+F1 00 15 29 D8 09 03 \par
+F1 00 15 D2 AA 04 \par
+F1 00 15 2E D8 09 03 \par
+F1 00 15 CD AA 04 \par
+F1 00 15 33 D8 09 03 \par
+F1 00 15 C8 AA 04 \par
+F1 00 15 38 D8 09 03 \par
+F1 00 15 C3 AA 04 \par
+F1 00 15 3D D8 09 03 \par
+F1 00 15 BE AA 04 \par
+F1 00 15 42 D8 09 03 \par
+F1 00 15 B9 AA 04 \par
+F1 00 15 47 D8 09 03 \par
+F1 00 15 B4 AA 04 \par
+F1 00 15 4C D8 09 03 \par
+F1 00 15 AF AA 04 \par
+F1 00 15 51 D8 09 03 \par
+F1 00 15 AA AA 04 \par
+F1 00 15 56 D8 09 03 \par
+F1 00 15 A5 AA 04 \par
+F1 00 15 5B D8 09 03 \par
+F1 00 15 A0 AA 04 \par
+F1 00 15 60 D8 09 F0\par
+\par
+Topu atar yerden gider biri gelir vurur\par
+\par
+F5 80 F4 04 05 23 00 \par
+F1 C4 CF 10 D3 01 \par
+F1 5A E7 10 CB 05 05 \par
+F1 C4 CF 10 D3 09 05 \par
+F1 C4 CF 10 D3 0D 05 \par
+F1 C4 CF 10 D3 11 05 \par
+F1 C4 CF 10 D3 15 33 \par
+F6 15 F5 80 F4 00 00 00 0B \par
+F1 54 49 99 E5 01 05 \par
+F1 54 49 99 E5 05 05 \par
+F1 54 49 99 E5 09 05 \par
+F1 54 49 99 E5 0D 05 \par
+F1 54 49 99 E5 15 39 \par
+F5 14 F4 08 09 0A 0B \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 1C \par
+F1 42 4C 80 BB 00 \par
+F1 42 4E 80 BB 04 \par
+F1 42 50 80 BB 08 F0 \par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 F6 15 \par
+F1 00 68 C0 C3 00 05 22 \par
+F5 14 F4 04 05 23 00 \par
+F1 B9 E7 10 CB 05 \par
+F1 2B CF 10 D3 01 04 \par
+F1 2B CF 10 D3 09 04 \par
+F1 2B CF 10 D3 0D F0\par
+\par
+\par
+Gabriel, En iyi Forum videosundaki Misaki ve Tsubasa'n\'fdn vurdu\'f0u \'feut. Yerden seke seke gider\par
+\par
+F5 80 F4 00 29 2A 00 \par
+F1 7E 12 70 E9 00 29 \par
+F1 00 12 A0 E9 00 \par
+F1 7E 12 A0 E9 04 29 \par
+F1 00 12 D0 E9 04 \par
+F1 7E 12 D0 E9 08 29 \par
+F1 00 12 00 E9 09 \par
+F1 7E 12 00 E9 0D 29 \par
+F1 00 12 30 E9 0D \par
+F1 7E 12 30 E9 11 29 \par
+F1 00 12 60 E9 11 33 \par
+F1 5C 12 A0 E9 00 \par
+F1 5C 12 D0 E9 04 \par
+F1 5C 12 00 E9 09 \par
+F1 5C 12 30 E9 0D \par
+F1 5C 12 60 E9 11 \par
+F7 00 70 55 F1 B7 12 A0 FF 00 \par
+F1 B7 12 D0 FF 04 \par
+F1 B7 12 00 FF 09 \par
+F1 B7 12 30 FF 0D \par
+F1 B7 12 60 FF 11 F7 00 70 09 \par
+F1 00 12 A0 BB 00 \par
+F1 00 12 D0 BB 04 \par
+F1 00 12 00 BB 09 \par
+F1 00 12 30 BB 0D \par
+F1 00 12 60 BB 11 05 \par
+F1 E8 12 A0 BB 00 09 \par
+F1 E8 12 D0 BB 04 09 \par
+F1 E8 12 00 BB 09 09 \par
+F1 E8 12 30 BB 0D 09 \par
+F1 E8 12 60 BB 11 F0\par
+\par
+\par
+Gabriel Argentina vs Brasil, Top kalede d\'f6ner ortaya top gelir ve gol olur\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 12 BC 77 C4 00 01 \par
+F1 12 BC 66 C4 04 01 \par
+F1 12 BC 55 C4 08 01 \par
+F1 12 BC 44 C4 0C 33 \par
+F1 4F C0 44 C4 01 09 \par
+F1 4F C0 44 C4 05 70 \par
+F1 0A C0 70 D9 08 04 \par
+F1 0A C0 70 D9 0C 04 \par
+F1 0A C0 70 D9 10 04 \par
+F1 0A C0 70 D9 14 F0 \par
+F4 F9 01 06 33 00 79 00 \par
+F9 01 6B 70 65 F0\par
+\par
+\par
+Ortada duran topun etraf\'fdnda top 8 \'e7izer\par
+\par
+F5 83 F4 00 19 00 1B \par
+F1 49 15 6C C3 00 15 \par
+F1 00 15 00 C3 01 19 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 \par
+F1 74 15 00 C3 05 09 \par
+F1 E0 15 38 9A 05 09 \par
+F1 9F 15 CC 93 04 10 \par
+F1 E0 15 2F EA 05 09 \par
+F1 74 15 CE EA 04 08 F0\par
+\par
+\par
+Top da\'f0\'fdlarak yana do\'f0ru gider\par
+\par
+F5 83 F4 18 19 1A 1B F7 00 74 \par
+F1 CD 15 85 C2 00 05 \par
+F1 77 15 AA C2 04 01 \par
+F1 B5 15 AE C2 08 05 \par
+F1 77 15 DA C2 0C 01 \par
+F1 B5 15 DE C2 10 07 \par
+F1 77 15 08 C2 15 01 \par
+F1 B5 15 0C C2 09 07 \par
+F1 77 15 48 C2 0D 01 \par
+F1 B5 15 4C C2 11 22 \par
+F5 83 F4 18 19 1A 1B F7 00 74 F1 00 15 F0\par
+\par
+Aya\'f0\'fdn\'fd yere s\'fcrter perde sonunda topa vurur\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 90 C6 00 11 \par
+F1 C4 65 8A BB 05 2E \par
+F1 00 67 90 C3 04 01 \par
+F1 00 66 90 C3 00 49 F6 15 \par
+F1 2B 65 9C BB 00 01 F0\par
+\par
+\par
+\par
+Top birden farkl\'fd renkte gelir aniden a\'fea\'f0\'fd kayar [ Bkz : Angel Wings 3 ]\par
+\par
+F5 2F F4 06 00 00 00 \par
+F7 09 74 F1 94 63 80 \par
+E3 00 03 F1 94 E8 80 \par
+E3 04 03 F1 94 E9 80 \par
+E3 08 03 F1 94 EA 80 \par
+E3 0C 03 F1 94 E8 80 \par
+E3 10 09 F1 E9 63 03 \par
+AE 01 03 F1 E9 E8 03 \par
+AE 05 03 F1 E9 E9 03 \par
+AE 09 03 F1 E9 EA 03 \par
+AE 0D 03 F1 E9 E8 03 \par
+AE 11 F0 F5 09 F4 04 \par
+05 00 00 F1 0B BA B8 \par
+F3 00 03 F1 0B BA B8 \par
+F3 04 03 F1 0B BA B8 \par
+F3 08 03 F1 0B BA B8 \par
+F3 0C 03 F1 0B BA B8 \par
+F3 10 03 F1 0B BA B8 F3 14 F0\par
+\par
+Oyuncu birden sola do\'f0ru kayar, z\'fdplayarak geri gelir top o esnada d\'f6ner\par
+\par
+F5 80 F4 10 11 12 13 \par
+F7 03 7B F1 E0 55 9F \par
+B3 01 01 F1 E0 2E A4 \par
+A6 05 25 F1 7B 55 88 \par
+DA 08 01 F1 7B 53 55 \par
+FF 0C 01 F1 7B 2E 86 \par
+DD 10 A5 F1 A1 2E 1F B8 11 01 F0\par
+\par
+\par
+Tam alt\'fdmda yazan animasyonu tamamlar :)\par
+\par
+F5 80 F4 1C 1D 12 13 F1 00 53 01 9F 0D F1 00 0E 05 BF 01 08 F1 C1 0C 05 BF 01 07 F4 27 11 12 13 F1 00 0B 05 BF 01 F0\par
+\par
+\par
+R\'f6va\'feata \'e7ekmek i\'e7in havaya z\'fdplar top yukardan d\'f6nerek gelir ama vurmaz\par
+\par
+F5 80 F4 13 11 12 13 F7 03 73 F1 00 00 80 83 00 28 F1 C2 53 FF 40 0C 30 F1 C3 2A 00 30 07 F1 00 00 80 FB 00 F0\par
+\par
+\par
+Top animasyonu, fire shot kaleye gidi\'fe sahne 1 ard\'fdndan ekrana gelen top, etraf\'fdnda toplar d\'f6n\'fcyor ufak\par
+\par
+F5 80 F4 04 05 00 00 \par
+F1 8D CF 98 C3 00 04 \par
+F1 8D CF 98 C3 04 04 \par
+F1 8D CF 98 C3 08 04 \par
+F1 8D CF 98 C3 0C 04 \par
+F1 8D CF 98 C3 10 04 \par
+30 F6 00 F6 15 F6 2A \par
+F6 3F F6 54 F6 69 F1 \par
+E8 88 F5 CC 04 05 F1 \par
+E8 88 F5 CC 08 05 F1 \par
+E8 88 F5 CC 0C 05 F1 \par
+E8 88 F5 CC 10 05 05 \par
+F1 00 BA FF C5 00 05 F0\par
+\par
+\par
+Muhte\'feem bir vole animasyonu, vuru\'fe an\'fdnda etraf\'fdnda top d\'f6ner\par
+\par
+F5 80 F4 04 05 20 21 \par
+F1 CC 32 FF BB 01 30 \par
+F1 E8 88 F5 CC 04 05 \par
+F1 E8 88 F5 CC 08 05 \par
+F1 E8 88 F5 CC 0C 05 \par
+F1 E8 88 F5 CC 10 40 \par
+F1 C5 C0 E0 C3 14 F0\par
+\par
+\par
+Top 3l\'fc \'feekilde Wakan\'fdn Gabrielin oyunundan kopyalad\'fd\'f0\'fd gibi birle\'feik animasyon. \'d6nce soldan 3 top sonra ekrana 3 top gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 8D CF 98 C3 00 F1 \par
+8D CF 98 E3 04 F1 8D \par
+CF 98 A3 08 35 F6 00 \par
+F6 15 F6 2A F6 3F F6 \par
+54 F6 69 F1 00 CF 00 \par
+A3 01 F1 00 CF 40 D0 \par
+05 F1 00 CF BF D0 0C F0\par
+\par
+\par
+\par
+Top tek s\'fdra halinde gider, en son topa \'e7ubuk girer ve patlar\par
+\par
+F5 09 F4 04 23 00 0B \par
+F1 CD 49 86 C3 00 09 \par
+F1 CD 49 86 C3 04 09 \par
+F1 CD 49 86 C3 08 09 \par
+F1 CD 49 86 C3 0C 09 \par
+F1 CD 49 86 C3 10 09 \par
+F5 80 F1 CD 49 86 C3 \par
+00 09 F1 CD 49 86 C3 \par
+04 09 F1 CD 49 86 C3 \par
+08 09 F1 CD 49 86 C3 \par
+0C 09 F1 CD 49 86 C3 \par
+10 09 F5 80 F1 CD 49 \par
+86 C3 00 09 F1 CD 49 \par
+86 C3 04 09 F1 CD 49 \par
+86 C3 08 09 F1 CD 49 \par
+86 C3 0C 09 F1 CD 49 \par
+86 C3 10 09 F1 51 49 \par
+18 C3 0C 25 F6 00 F6 \par
+15 F6 2A F6 3F F6 54 \par
+F6 69 F1 BB 62 1C 8B \par
+01 01 F1 BB 62 1C 8B \par
+05 01 F1 00 49 00 C3 \par
+11 01 20 F6 00 F6 15 \par
+F6 2A F6 3F F6 54 F6 \par
+69 F7 03 7B F1 E1 49 \par
+00 C3 01 F1 E0 49 00 \par
+C3 05 F1 76 49 00 C3 \par
+09 F1 95 49 00 C3 0D \par
+F1 AC 49 00 C3 11 F1 \par
+B5 49 00 C3 15 F0\par
+\par
+\par
+Vole vuru\'fe an\'fd animasyonu \par
+\par
+F5 80 F4 04 2B 20 21 \par
+F1 51 04 05 CF 00 F1 \par
+E9 32 07 60 05 4A F6 \par
+05 F6 15 F6 2A F6 3F \par
+F6 54 F6 69 2A F1 00 \par
+04 ED CF 0C F1 CD 32 \par
+00 C0 04 F1 CC 32 00 \par
+C0 08 03 F1 E9 32 07 60 01 F0\par
+\par
+\par
+Jairo animasyonu, koca ayak versiyon :D\par
+\par
+F5 80 F4 10 09 12 0B \par
+F1 00 00 80 83 00 28 \par
+F1 C2 49 E0 8A 0C F1 \par
+C2 55 15 55 01 F1 C2 \par
+2E 05 67 05 F1 C2 2E \par
+25 49 09 74 F1 5C 2E \par
+09 C4 05 F1 15 2E 1C \par
+B2 09 40 F1 B5 2E 00 \par
+C7 05 F1 B5 2E 00 C7 \par
+09 04 F6 0D F0 F5 84 \par
+16 F4 2D 00 00 00 F1 \par
+02 B3 77 C6 00 18 F1 \par
+02 B3 77 C6 00 17 F1 \par
+02 B3 77 C6 00 16 F1 \par
+02 B3 77 C6 00 1A F1 \par
+00 B3 FC BF 00 11 F6 \par
+00 33 F1 00 B3 FC BF \par
+00 01 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 07 F1 72 B3 17 BF \par
+01 06 F1 72 B3 17 BF \par
+01 06 F1 72 B3 17 BF \par
+01 06 F1 72 B3 17 BF \par
+01 05 F1 72 B3 17 BF \par
+01 05 F1 72 B3 17 BF \par
+01 05 F1 72 B3 17 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 72 B3 10 BF \par
+01 03 F1 AB B3 00 BF \par
+01 44 F1 5E B3 88 99 \par
+01 30 F1 00 00 00 00 \par
+01 19 F1 2E B3 EE C4 00 07 F0\par
+\par
+\par
+\par
+Ortada duran topa soldan \'fcstten sa\'f0dan top gelir ve patlar\par
+\par
+F5 80 F4 04 05 00 00 \par
+F7 03 7B F1 6E EB FF \par
+EF 00 40 F1 51 EB 17 \par
+C4 04 40 F1 E0 EB 3E \par
+C4 08 40 F1 DF EB FF \par
+80 0C 80 F6 00 F6 15 \par
+F6 2A F6 3F F6 54 F6 \par
+69 F1 E1 EB F7 CB 04 \par
+F1 E0 EB F7 CB 08 F1 \par
+76 EB F7 CB 0C F1 95 EB F7 CB 10 F0\par
+\par
+\par
+Top yerden sekerek gider, pas animasyonu olabilir\par
+\par
+F5 09 F4 06 00 00 00 \par
+F1 85 B7 60 93 00 03 \par
+F1 85 B7 60 93 04 03 \par
+F1 85 B7 60 93 08 03 \par
+F1 85 B7 60 93 0C 03 \par
+F1 85 B7 60 93 10 03 \par
+F1 85 B7 60 93 14 F0\par
+\par
+\par
+Cyclone Animasyon, topu yukar\'fd atar ve 4 ki\'fei birle\'feir gibi g\'f6r\'fcn\'fcr ama tek ki\'feidir\par
+\par
+F5 80 F4 06 00 21 26 \par
+F1 C1 16 00 BF 01 F1 \par
+C0 51 06 B3 05 20 F1 \par
+00 80 00 00 05 20 F1 \par
+51 51 14 BC 0C F1 CC \par
+51 F3 BC 11 05 F1 E9 \par
+51 FC 5A 08 0D F1 B7 \par
+51 FC FF 14 0A F1 00 \par
+80 00 00 14 F0 F5 09 \par
+F4 22 23 00 00 F1 2E \par
+62 22 99 01 03 F1 2E \par
+62 44 BB 05 03 F1 2E \par
+62 77 DC 09 03 E0 F6 \par
+00 F6 15 F6 2A F6 3F \par
+F6 54 F6 69 50 F4 10 \par
+11 12 13 F1 2E 2E 22 \par
+99 01 03 F1 2E 2E 44 \par
+BB 05 03 F1 2E 2E 77 DC 09 03 F0\par
+\par
+\par
+\par
+Drive R\'f6va\'feata Animasyonu Kaleye Giderken 1. ve 2. Sahne ama birle\'femi\'fe hali\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 3C 71 C0 7B 00 03 F1 3C 71 \par
+C0 7B 04 03 F1 3C 71 C0 7B 08 \par
+03 F1 3C 71 C0 7B 0C 03 F1 3C \par
+71 C0 7B 10 03 F1 3C 71 C0 7B \par
+14 3B F1 48 71 7E 97 00 03 F1 \par
+48 71 7E 97 04 03 F1 48 71 7E \par
+97 08 03 F1 48 71 7E 97 0C 03 \par
+F1 48 71 7E 97 10 03 F1 48 71 \par
+7E 97 14 3B F1 00 00 00 00 00 \par
+F1 00 00 00 00 04 F1 00 00 00 \par
+00 08 F1 00 00 00 00 0C F1 00 \par
+00 00 00 10 F1 00 00 00 00 14 F0\par
+\par
+\par
+4 Ki\'feinin birle\'feti\'f0i animasyon tepeden g\'f6r\'fcn\'fcm\par
+\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C1 16 00 B9 01 38 \par
+F1 CC 51 FA CA 0D F1 \par
+CD 51 DE CA 11 07 F1 \par
+B5 51 60 30 05 F1 AC 51 7F 33 08 F0\par
+\par
+\par
+\par
+Muhte\'feem \'e7al\'fdm animasyonu [ 0B 0D 10 Trilogy Misugi sa\'f0 sol ]\par
+\par
+F5 80 F4 08 09 0A 0B F1 3E 6D 50 C3 05 \par
+F1 3E 6C 50 C3 01 F1 3E 6F 50 C3 09 1A \par
+F1 3F BE B5 C3 04 F1 3F BB B5 C3 00 F1 \par
+3F C1 B5 C3 08 0A F1 E1 BE 90 C3 04 F1 \par
+E1 BB 90 C3 00 F1 E1 C1 90 C3 08 10 F1 \par
+3E 6D 50 C3 05 F1 3E 6C 50 C3 01 F1 3E \par
+6F 50 C3 09 1A F1 3F BE B5 C3 04 F1 3F \par
+BB B5 C3 00 F1 3F C1 B5 C3 08 0A F1 E1 \par
+BE 90 C3 04 F1 E1 BB 90 C3 00 F1 E1 C1 \par
+90 C3 08 10 F1 3E 6D 50 C3 05 F1 3E 6C \par
+50 C3 01 F1 3E 6F 50 C3 09 1A F1 3F BE \par
+B5 C3 04 F1 3F BB B5 C3 00 F1 3F C1 B5 \par
+C3 08 0A F1 E1 BE 90 C3 04 F1 E1 BB 90 C3 00 F1 E1 C1 90 C3 08 F0\par
+\par
+\par
+1 Top, 2 top, 3 top, birbirine vur ve patla\par
+\par
+F5 83 F4 18 19 1A 1B F7 03 7B \par
+F1 E1 15 50 C4 00 30 F1 E1 15 \par
+50 A4 00 F1 E1 15 50 E4 04 30 \par
+F1 E1 15 50 C4 00 F1 E1 15 50 \par
+A4 04 F1 E1 15 50 E4 08 30 F1 \par
+5F 15 00 86 0C F1 60 15 00 FF \par
+08 0B F1 51 15 18 C4 00 20 F6 \par
+00 F6 15 F6 2A F6 3F F6 54 F6 \par
+69 F1 CD 15 FF C4 00 F1 76 15 FF \par
+C4 04 F1 9F 15 FF C4 08 F0 F5 09 \par
+F4 04 05 00 00 F7 23 5B F1 8D CF \par
+98 C3 00 04 F1 8D CF 98 C3 04 04 \par
+F1 8D CF 98 C3 08 04 F1 8D CF 98 \par
+C3 0C 04 F1 8D CF 98 C3 10 F0\par
+\par
+\par
+\par
+Harika bir oyuncu animasyonu daha [ Chile Al Mundial Matsuyama ] ;\par
+\par
+[ Kullan\'fdlacak hatas\'fdz ayar kodlar\'fd \par
+  F7 02 F9 02 0B 60 05 9D 49 \par
+  F9 02 0E 56 F0 F0 F0 F7 26 \par
+  F9 02 6B C6 F0 F0 F0 \par
+  F9 02 0B 30 F0 F0 F0 \par
+  F9 02 10 20 F0 F0 F0 \par
+  F9 02 5E 15 F0 F0 F0          ]\par
+\par
+F5 80 F4 10 11 12 13 F7 03 75 \par
+F1 61 2D 48 FD 01 F1 61 2E 45 \par
+FF 05 32 F1 88 2D FF 9E 00 F1 \par
+88 2E FC A0 04 40 F1 C8 2D 63 \par
+BC 01 F1 C8 2E 60 BF 05 45 F1 \par
+E6 2D C0 B6 00 F1 E6 2E BD B9 \par
+04 B9 F1 00 55 18 B6 01 F1 00 \par
+2E 15 B9 05 30 F1 00 55 18 B6 \par
+01 F1 00 2E 15 B9 05 F1 3D 53 \par
+90 E0 0C 30 F1 B5 2E 15 B5 05 04 F6 15 F0\par
+\par
+\par
+Topun ayaktan da\'f0\'fdlarak \'e7\'fdkt\'fd\'f0\'fd an ;\par
+\par
+F5 80 F4 04 05 23 00 \par
+F1 5A E7 10 CB 01 F1 \par
+E0 CF 10 D3 05 F1 E0 \par
+CF 10 D3 09 09 F1 E0 \par
+CF 10 D3 0D 09 F1 E0 \par
+CF 10 D3 11 09 F1 E0 CF 10 D3 15 F0\par
+\par
+\par
+Topa s\'fcrekli vurur gibi yapar en sonunda vurur ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 CD 64 60 C6 00 F1 \par
+CC 65 9F BB 05 10 F6 \par
+00 F6 15 F6 2A F6 3F \par
+F6 54 F6 69 01 F1 CD \par
+64 60 C6 00 F1 CC 65 \par
+9F BB 05 10 F6 00 F6 \par
+15 F6 2A F6 3F F6 54 \par
+F6 69 01 F1 CD 64 60 \par
+C6 00 F1 CC 65 9F BB \par
+05 10 F6 00 F6 15 F6 \par
+2A F6 3F F6 54 F6 69 \par
+01 F1 CD 64 60 C6 00 \par
+F1 CC 65 9F BB 05 10 \par
+F1 00 67 FF C3 04 01 \par
+F1 00 66 FF C3 00 29 \par
+F6 15 F1 2B 65 FF BB \par
+00 01 F1 3E 66 EF C3 \par
+00 02 F1 AD 65 FF C3 04 01 F0\par
+\par
+Top kale di\'f0erine \'e7arpar ve yukar\'fd gider ;\par
+\par
+F5 85 F4 18 07 1A 1B \par
+F1 E3 64 64 EF 04 2F \par
+F6 04 F6 15 F6 2A F6 \par
+3F F6 54 F6 69 02 F1 \par
+00 66 38 B6 01 10 F6 \par
+04 F6 15 F6 2A F6 3F \par
+F6 54 F6 69 05 F1 23 64 38 B6 01 F0\par
+\par
+\par
+Topa Vuru\'fe An\'fd Titremeli ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 D3 01 10 \par
+F1 00 65 30 CB 05 04 \par
+F1 00 67 00 D3 05 \par
+F1 00 66 00 D3 01 06 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 F1 \par
+2C 66 00 D3 01 03 F1 \par
+2C 67 00 D3 05 F1 2C \par
+66 00 D3 01 03 F1 2C \par
+67 00 D3 05 F1 2C 66 \par
+00 D3 01 03 F1 2C 67 \par
+00 D3 05 F1 2C 66 00 \par
+D3 01 03 F1 2C 67 00 \par
+D3 05 F1 2C 66 00 D3 \par
+01 03 F1 2C 67 00 D3 \par
+05 F1 2C 66 00 D3 01 \par
+03 F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 F1 \par
+2C 66 00 D3 01 03 F1 \par
+2C 67 00 D3 05 F1 2C \par
+66 00 D3 01 03 F6 15 \par
+F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+\par
+Cyclone topun d\'f6nerek yukar\'fd \'e7\'fdkmas\'fd\par
+\par
+F5 80 F4 10 11 12 13 F7 03 7B\par
+F1 C2 53 02 70 05 6A\par
+F1 B2 53 02 D0 05 7A F7 03 9B\par
+F1 38 53 02 BB 05 6A F7 03 7B\par
+F1 C2 53 E3 7B 0C\par
+F1 00 00 80 83 00 01\par
+F1 C2 55 15 54 01\par
+F1 C2 2E 12 58 05 D0 F0 \par
+\par
+\par
+Top yukar\'fd atar\par
+\par
+F5 80 F4 06 00 21 26 F1 C0 \par
+51 3A C8 01 09 F1 C8 16 33 \par
+DD 05 09 F1 C8 16 33 DD 09 \par
+09 F1 C8 16 33 DD 0D 09 F1 \par
+C8 16 33 DD 11 09 F0\par
+\par
+\par
+Topa Vuru\'fe An\'fd Daha \'c7ok Duraksama ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 01 \par
+F1 00 65 10 CA 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 \par
+F6 15 F1 00 68 C0 C2 00 05 F6 00 30 F0\par
+\par
+\par
+\par
+Birle\'femi\'fe animasyonlar >\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 60 CF 98 E3 00 04 \par
+F1 60 CF 98 E3 04 04 \par
+F1 60 CF 98 E3 08 04 \par
+F1 60 CF 98 E3 0C 04 \par
+F1 60 CF 98 E3 10 20 \par
+F6 54 F6 15 F6 2A F6 \par
+3F 05 F1 EA 23 70 CB \par
+01 04 F1 EA 23 70 CB \par
+05 04 F1 EA 23 70 CB \par
+09 04 F1 EA 23 70 CB \par
+0D 03 15 F6 00 F6 15 \par
+F6 2A F6 3F F1 EA 23 \par
+70 CB 01 04 F1 EA 23 \par
+70 CB 05 04 F1 EA 23 \par
+70 CB 09 04 F1 EA 23 \par
+70 CB 0D 03 20 F6 00 \par
+F6 15 F6 2A F6 3F F7 \par
+00 74 F1 E9 CF 00 82 \par
+01 F1 E9 CF 40 82 05 F1 E9 CF C0\par
+\par
+Muhte\'feem bir oyuncu animasyonu ;\par
+\par
+F5 17 F4 10 11 12 13 \par
+F1 E0 53 1D E0 08 02 \par
+F1 E0 55 51 B5 00 \par
+F1 E0 2E 4D BA 04 \par
+25 F1 D6 53 DF E0 \par
+08 10 F1 D6 53 DF \par
+E0 08 10 F1 D6 53 \par
+DF DF 08 34 F1 DF \par
+53 DF 66 08 09 F1 \par
+DF 53 DF 99 08 20 \par
+F5 80 40 F6 2A F5 \par
+85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 \par
+01 F1 00 65 10 CA \par
+05 04 F1 00 67 00 \par
+D3 05 01 F1 00 66 \par
+00 D3 01 30 F6 15 \par
+F1 00 68 C0 C2 00 \par
+05 F6 00 35 F0\par
+\par
+De\'f0i\'feik bir r\'f6va\'feata animasyonu ;\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 00 58 00 C3 09 \par
+F1 00 4B 00 C3 01 \par
+F1 00 4D 00 C3 05 30 \par
+F1 00 4F 00 C3 09 \par
+F1 71 49 E8 EA 0C \par
+40 F1 C3 49 FA EA \par
+0C 2D F1 00 49 FA \par
+A1 0C 2C F6 00 F6 \par
+15 F6 2A F5 80 F4 \par
+13 00 00 0B F7 00 \par
+74 F1 00 29 FC C0 \par
+14 1A F1 C3 29 FC \par
+C0 14 0A F1 C3 49 \par
+FA A1 0C 2A F1 C3 \par
+29 FC 20 16 0A F1 \par
+C3 49 FA 01 0E C0 \par
+F4 27 1F 00 0B F6 \par
+69 F1 00 0B FC BB \par
+00 59 F1 B5 49 FA \par
+A0 0C 25 F5 09 F4 \par
+04 05 00 00 F1 5F \par
+CF 98 AB 00 04 F1 \par
+5F CF 98 AB 04 04 \par
+F1 5F CF 98 AB 08 \par
+04 F1 5F CF 98 AB \par
+0C 04 27 F5 09 F4 \par
+06 07 00 00 F1 00 \par
+66 00 D4 01 3C F5 \par
+80 F4 04 05 20 21 \par
+F6 00 F1 00 32 11 \par
+C0 15 10 F1 E8 C0 \par
+01 CC 05 04 F1 E8 \par
+C0 01 CC 09 04 F1 \par
+E8 C0 01 CC 0D 80 \par
+F1 00 C0 FF CB 10 \par
+60 F6 00 F6 15 F6 \par
+2A F6 3F F6 54 F6 \par
+69 F5 80 F4 16 17 \par
+2D 53 F1 00 46 08 \par
+BB 01 50 F5 80 F4 \par
+04 05 20 21 F1 00 \par
+71 E8 DB 00 F1 00 \par
+33 F8 CB 04 50 F6 00 F6 15 F0\par
+\par
+Top yukar\'fd atar\par
+\par
+F5 80 F4 06 00 21 26 F1 C0 \par
+51 3A C8 01 09 F1 C8 16 33 \par
+DD 05 09 F1 C8 16 33 DD 09 \par
+09 F1 C8 16 33 DD 0D 09 F1 \par
+C8 16 33 DD 11 09 F0\par
+\par
+\par
+Topa Vuru\'fe An\'fd Daha \'c7ok Duraksama ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 01 \par
+F1 00 65 10 CA 05 04 \par
+F1 00 67 00 D3 05 01 \par
+F1 00 66 00 D3 01 29 \par
+F6 15 F1 00 68 C0 C2 00 05 F6 00 30 F0\par
+\par
+\par
+\par
+Birle\'femi\'fe animasyonlar >\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 60 CF 98 E3 00 04 \par
+F1 60 CF 98 E3 04 04 \par
+F1 60 CF 98 E3 08 04 \par
+F1 60 CF 98 E3 0C 04 \par
+F1 60 CF 98 E3 10 20 \par
+F6 54 F6 15 F6 2A F6 \par
+3F 05 F1 EA 23 70 CB \par
+01 04 F1 EA 23 70 CB \par
+05 04 F1 EA 23 70 CB \par
+09 04 F1 EA 23 70 CB \par
+0D 03 15 F6 00 F6 15 \par
+F6 2A F6 3F F1 EA 23 \par
+70 CB 01 04 F1 EA 23 \par
+70 CB 05 04 F1 EA 23 \par
+70 CB 09 04 F1 EA 23 \par
+70 CB 0D 03 20 F6 00 \par
+F6 15 F6 2A F6 3F F7 \par
+00 74 F1 E9 CF 00 82 \par
+01 F1 E9 CF 40 82 05 F1 E9 CF C0\par
+\par
+Muhte\'feem bir oyuncu animasyonu ;\par
+\par
+F5 17 F4 10 11 12 13 \par
+F1 E0 53 1D E0 08 02 \par
+F1 E0 55 51 B5 00 \par
+F1 E0 2E 4D BA 04 \par
+25 F1 D6 53 DF E0 \par
+08 10 F1 D6 53 DF \par
+E0 08 10 F1 D6 53 \par
+DF DF 08 34 F1 DF \par
+53 DF 66 08 09 F1 \par
+DF 53 DF 99 08 20 \par
+F5 80 40 F6 2A F5 \par
+85 F4 06 07 00 00 \par
+F1 00 64 30 D3 01 \par
+01 F1 00 65 10 CA \par
+05 04 F1 00 67 00 \par
+D3 05 01 F1 00 66 \par
+00 D3 01 30 F6 15 \par
+F1 00 68 C0 C2 00 \par
+05 F6 00 35 F0\par
+\par
+De\'f0i\'feik bir r\'f6va\'feata animasyonu ;\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 00 58 00 C3 09 \par
+F1 00 4B 00 C3 01 \par
+F1 00 4D 00 C3 05 30 \par
+F1 00 4F 00 C3 09 \par
+F1 71 49 E8 EA 0C \par
+40 F1 C3 49 FA EA \par
+0C 2D F1 00 49 FA \par
+A1 0C 2C F6 00 F6 \par
+15 F6 2A F5 80 F4 \par
+13 00 00 0B F7 00 \par
+74 F1 00 29 FC C0 \par
+14 1A F1 C3 29 FC \par
+C0 14 0A F1 C3 49 \par
+FA A1 0C 2A F1 C3 \par
+29 FC 20 16 0A F1 \par
+C3 49 FA 01 0E C0 \par
+F4 27 1F 00 0B F6 \par
+69 F1 00 0B FC BB \par
+00 59 F1 B5 49 FA \par
+A0 0C 25 F5 09 F4 \par
+04 05 00 00 F1 5F \par
+CF 98 AB 00 04 F1 \par
+5F CF 98 AB 04 04 \par
+F1 5F CF 98 AB 08 \par
+04 F1 5F CF 98 AB \par
+0C 04 27 F5 09 F4 \par
+06 07 00 00 F1 00 \par
+66 00 D4 01 3C F5 \par
+80 F4 04 05 20 21 \par
+F6 00 F1 00 32 11 \par
+C0 15 10 F1 E8 C0 \par
+01 CC 05 04 F1 E8 \par
+C0 01 CC 09 04 F1 \par
+E8 C0 01 CC 0D 80 \par
+F1 00 C0 FF CB 10 \par
+60 F6 00 F6 15 F6 \par
+2A F6 3F F6 54 F6 \par
+69 F5 80 F4 16 17 \par
+2D 53 F1 00 46 08 \par
+BB 01 50 F5 80 F4 \par
+04 05 20 21 F1 00 \par
+71 E8 DB 00 F1 00 \par
+33 F8 CB 04 50 F6 00 F6 15 F0\par
+\par
+Top yere inerek birden y\'fckselir da\'f0\'fdlarak ;\par
+\par
+F5 09 F4 04 05 00 00\par
+F1 48 71 7E 97 00 03\par
+F1 48 71 7E 97 04 03\par
+F1 48 71 7E 97 08 03\par
+F1 48 71 7E 97 0C 03\par
+F1 48 71 7E 97 10 03\par
+F1 48 71 7E 97 14 3B\par
+F1 00 00 00 00 00\par
+F1 00 00 00 00 04\par
+F1 00 00 00 00 08\par
+F1 00 00 00 00 0C\par
+F1 00 00 00 00 10\par
+F1 00 00 00 00 14 F0 \par
+\par
+Top \'e7aprazlamas\'fdna da\'f0\'fdlarak a\'fea\'f0\'fd iner ;\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 5F 72 9F BB 00 03 \par
+F1 5F 72 9F BB 04 03 \par
+F1 5F 72 9F BB 08 03 \par
+F1 5F 72 9F BB 0C 03 \par
+F1 5F 72 9F BB 10 03 \par
+F1 5F 72 9F BB 14 03 F0\par
+\par
+Top da\'f0\'fdlarak ekrana do\'f0ru gelir ( Slider Cannon 3. sahne gibi ama animasyon )\par
+\par
+F509F404050000F70373 \par
+F1CF7100C3010A \par
+F1E87100C3050A \par
+F1CF7100C309F0 \par
+\par
+Tek top yukar\'fd a\'fea\'f0\'fd kaybolmadan gider ;\par
+\par
+F583F418191A1B \par
+F1801590A40033 \par
+F18115B7F30031 \par
+F18015F9A50034 \par
+F1811524F3012E \par
+F1801560A10133F0 \par
+\par
+Fire Shot topun d\'fcm d\'fcz gitti\'f0i ilk sahne ;\par
+\par
+F5 09 F4 04 05 00 00 \par
+F7 23 5B F1 8D CF 98 \par
+C3 00 04 F1 8D CF 98 \par
+C3 04 04 F1 8D CF 98 \par
+C3 08 04 F1 8D CF 98 \par
+C3 0C 04 F1 8D CF 98 \par
+C3 10 04 F1 8D CF 98 C3 14 F0\par
+\par
+Top Y\'f6n \'dd\'feareti ;\par
+\par
+F580F428292A0B \par
+F1E01270C301 \par
+F1E01290C305 \par
+F1E012B0C309 \par
+F1E01285A30D \par
+F1E01285E311 \par
+F1E012D0C31520 \par
+F600F615F62A \par
+F63FF654F669F0 \par
+\par
+Top sa\'f0 sola giderek yak\'fdnla\'fe\'fdr ;\par
+\par
+F5 80 F4 00 05 00 00 \par
+F1 E0 88 A0 90 01 25 \par
+F4 00 2B 00 00 F1 E1 \par
+04 50 A0 00 25 F4 27 \par
+0B 00 00 F1 E0 C9 A0 \par
+B0 01 25 F1 E1 86 50 \par
+C0 00 25 F4 00 25 26 \par
+00 F1 E0 0A A0 D0 01 \par
+25 F1 E1 07 50 E0 00 \par
+25 F5 85 F4 06 07 00 \par
+00 F1 E0 64 A0 EC 01 F0\par
+\par
+Topa vuru\'fe an\'fd duraksama ;\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 30 D4 01 01 \par
+F1 00 65 10 CB 05 04 \par
+F1 72 67 00 D3 05 F1 \par
+72 66 00 D3 01 29 F6 \par
+15 F1 00 68 C0 C3 00 \par
+05 F6 00 F0 15 F6 3F F6 54 F0\par
+\par
+R\'f6va\'feata Animasyonu ;\par
+\par
+F5 80 F4 13 00 00 0B \par
+F7 03 74 F1 C8 29 80 \par
+F0 01 09 F1 3C 49 60 \par
+EE 06 15 F4 1C 1D 00 \par
+00 F1 C8 0E 3D C3 01 \par
+08 F1 C1 0C 11 AF 01 \par
+07 F4 27 1F 00 0B F1 \par
+5E 0B 09 AA 01 04 F1 \par
+E0 49 FB 9E 04 0C F4 \par
+1C 1D 00 00 F1 5E 0E \par
+DD C3 00 05 F1 5E 0C \par
+C9 D1 00 09 F4 13 00 \par
+00 0B F1 E9 29 AC CC 00 F0\par
+\par
+Schneider Fire Shot\par
+\par
+F6 F7 3C F9 02 06 19 63 54 00 \par
+F7 3C F9 02 07 1A 02 CB F0 \par
+F9 02 07 F7 3C 1B 63 CB F0 \par
+F7 3C F9 02 5E 1C 63 67 00 \par
+F9 02 00 F7 3C F6 FB\par
+\par
+\par
+Adam \'e7apraz olarak a\'fea\'f0\'fd gelir \'f6nce sola sonra sa\'f0a gider. \'c7al\'fdm animasyonu\par
+\par
+F5 80 F4 08 09 0A 0B \par
+F1 5F BE 70 A0 04 \par
+F1 5F BB 70 A0 00 \par
+F1 5F C1 70 A0 08 25 \par
+F1 CC 6D 54 CC 05 \par
+F1 CC 6C 54 CC 01 \par
+F1 CC 6F 54 CC 09 19 \par
+F1 E1 BE 70 CC 04 \par
+F1 E1 BB 70 CC 00 \par
+F1 E1 C1 70 CC 08 F0\par
+\par
+Adam sola kayar, sa\'f0a kayar, \'fcstten ortaya iner ve gertise dark illision gibi da\'f0\'fdl\'fdr. En sonunda topu aya\'f0\'fdna al\'fdr\par
+\par
+F5 81 F4 28 29 2A 0B F1 E0 10 FD BF 00 19 \par
+F1 CD 11 FF BF 00 18 \par
+F1 E9 10 00 5D 05 22 F6 15 \par
+F1 2E 10 02 BF 01 \par
+F1 2E 10 D9 BF 05 F0 \par
+F5 81 F4 28 29 2A 0B \par
+F1 CD 11 FF BD 05 \par
+F1 CC 12 FF CE 01 24 F6 15 \par
+F1 00 3C 06 BF 01 F0\par
+\par
+Adam ve top farkl\'fd y\'f6nden gelir, top d\'f6n\'fcyor. Titrer, geri giderler ve tekrar ortaya gelirler.\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 CC 55 15 B5 00 \par
+F1 CC 2E 12 BA 04 \par
+F1 CD 53 E0 E0 09 2A \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 08 \par
+F1 72 55 15 B5 01 \par
+F1 72 2E 12 BA 05 \par
+F1 72 53 E0 E0 08 10 \par
+F1 CD 55 15 B5 01 \par
+F1 CD 2E 12 BA 05 \par
+F1 CC 53 E0 E0 08 2A \par
+F1 CC 55 15 B5 00 \par
+F1 CC 2E 12 BA 04 \par
+F1 CD 53 E0 E0 09 F0 \par
+\par
+Levin topa vuru\'fe, topun d\'f6n\'fc\'fe\'fc k\'fdsa.\par
+\par
+F5 85 F4 04 07 00 00 \par
+F1 00 64 09 C6 05 \par
+F1 E9 65 21 95 01 0B F6 15 \par
+F1 00 EB 09 C3 01 05 \par
+F1 C4 65 C5 BF 05 25 \par
+F1 00 67 00 C3 01 \par
+F1 00 66 00 C3 05 28 F7 23 5B \par
+F1 3E 66 00 C3 05 \par
+F1 AD 65 00 BF 01 F0\par
+\par
+Ortaya top gelir, \'fcst\'fcne iki tane \'e7\'fdkar. 3 tane top ileri gider gider ve en sonunda patlar\par
+\par
+F5 09 F4 00 29 2A 00 \par
+F1 4E 12 97 C3 01 02 \par
+F1 4E 12 97 C3 05 02 \par
+F1 4E 12 97 C3 09 \par
+F1 4E 12 97 C3 0D \par
+F1 4E 12 97 C3 11 \par
+F1 4E 12 97 C3 15 70 \par
+F1 C2 12 F0 C2 04 \par
+F1 C3 12 F0 C6 08 12 \par
+F1 00 12 F0 AA 04 \par
+F1 00 12 F0 DC 08 20 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 \par
+F1 CD 12 F0 AA 0C \par
+F1 CD 12 F0 DC 10 \par
+F1 CD 12 F0 C3 14 15 F7 03 7B \par
+F1 4E 12 F0 B5 00 \par
+F1 4E 12 F0 D0 04 \par
+F1 21 12 F0 C3 08 \par
+F1 0C 12 F0 C3 0C \par
+F1 21 12 F0 DC 10 \par
+F1 0C 12 F0 AA 14 F0\par
+\par
+Ortaya top gelir, yan\'fdnda toplar \'e7\'fdkar. 2. top gelir \'e7arpar ve da\'f0\'fdl\'fdrlar\par
+\par
+F5 09 F4 00 29 2A 00 F7 00 74 1B \par
+F1 CC 12 70 C0 01 0B \par
+F1 00 12 07 C1 01 20 \par
+F1 00 12 EC B7 04 0A \par
+F1 00 12 ED CE 08 0A \par
+F1 00 12 D9 A8 0C 0A \par
+F1 00 12 D9 DB 10 0A \par
+F1 CC 12 FF C3 15 20 \par
+F1 CC 12 00 C0 01 \par
+F1 A8 12 EC B7 04 \par
+F1 48 12 ED CE 08 \par
+F1 93 12 D9 A8 0C \par
+F1 92 12 D9 DB 10 \par
+F1 0D 12 00 C1 15 01 F0\par
+\par
+Top ekrana d\'f6nerek gelir, geri gider 2 tane gelir, geri gider 3 tane gelir.\par
+\par
+F5 09 F4 04 07 00 00 \par
+F1 CC 64 B0 C8 01 15 \par
+F1 00 64 FD C8 00 25 \par
+F1 00 EB 00 C3 01 35 \par
+F1 E1 64 00 C8 01 30 \par
+F1 CC EB C0 E2 01 \par
+F1 CC EB C0 A4 05 19 \par
+F1 00 EB 00 E2 01 \par
+F1 00 EB 00 A4 05 30 \par
+F1 E1 EB 00 A4 01 \par
+F1 E1 EB 00 E2 05 35 F7 00 70 01 \par
+F1 CC EB C5 C8 01 \par
+F1 CC EB C8 9D 05 \par
+F1 CC EB C0 E9 09 15 \par
+F1 00 EB 00 C0 01 \par
+F1 00 EB 00 9D 05 \par
+F1 00 EB 00 E9 09 15 \par
+F1 2E EB 09 C0 01 \par
+F1 2E EB 29 E9 05 F8 E8 68 F0\par
+\par
+\par
+Adam yandan gelir ve topa vurur (Birle\'feik 4A + 41)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 CC 2E FF AB 05 \par
+F1 CD 2D FF AB 01 30 \par
+F1 B5 2E 00 BB 05 06 F6 15 17 \par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 D3 01 10 \par
+F1 00 65 30 CB 05 04 \par
+F1 00 67 00 D3 05 \par
+F1 00 66 00 D3 01 06 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 \par
+F1 2C 67 00 D3 05 \par
+F1 2C 66 00 D3 01 03 F6 15 \par
+F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Harika bir topa vuru\'fe an\'fd (normal)\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 CC 66 00 d3 01 06 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F1 CC 67 00 d3 05 \par
+F1 CC 66 00 d3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+6A'ya uygun topa vuru\'fe an\'fd\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 00 64 10 C3 01 10 \par
+F1 00 65 30 CB 05 04 \par
+F1 00 67 00 C3 05 \par
+F1 00 66 00 C3 01 06 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F1 2C 67 00 C3 05 \par
+F1 2C 66 00 C3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Harika bir topa vuru\'fe an\'fd (6A)\par
+\par
+F5 85 F4 06 07 00 00 \par
+F1 CC 66 00 c3 01 06 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 C3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F1 CC 67 00 c3 05 \par
+F1 CC 66 00 c3 01 03 \par
+F6 15 F1 00 68 C0 C3 00 02 F6 00 F0\par
+\par
+\par
+Jairo gibi yukar\'fddan iner TAM CYCLONE\par
+\par
+F5 80 F4 10 11 12 13 F7 03 7B \par
+F1 C2 53 02 70 05 6A \par
+F1 B2 53 02 D0 05 7A F7 03 9B \par
+F1 38 53 02 BB 05 6A F7 03 7B \par
+F1 C2 53 E3 7B 0C \par
+F1 00 00 80 83 00 01 \par
+F1 C2 55 15 54 01 \par
+F1 C2 2E 12 58 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Ekrandan top ge\'e7er, ortaya top gelir ve iki yandan top \'e7\'fdkar\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 C0 05 04 \par
+F1 2B 23 65 C0 09 04 \par
+F1 2B 23 65 C0 0D 04 \par
+F1 2B 23 65 C0 11 04 \par
+F1 2B 23 65 C0 15 2F \par
+F1 01 23 00 C0 05 30 \par
+F1 CC 23 00 C0 09 \par
+F1 CD 23 00 C0 0D F0\par
+\par
+Sola sa\'f0a sola ve birle\'fe\par
+\par
+F5 05 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 9B 05 2A \par
+F1 2B 23 65 C0 09 2A \par
+F1 2B 23 65 E3 0D 2A \par
+F1 2B 23 65 9B 05 \par
+F1 CD 23 00 C0 09 \par
+F1 2B 23 65 E3 0D F0\par
+\par
+\par
+Top ekranda zigzag \'e7izerken birden ekrana dalar\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 72 23 00 BB 05 F0\par
+\par
+Gabriel Neo Tigre Raiju'nun kale giderken topun d\'f6nmesi\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 3E 23 00 BB 05 F0\par
+\par
+Top ekrana yukar\'fdya kalkarak gelir ve a\'fea\'f0\'fdya d\'f6ner\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 3B 23 00 BB 05 03 \par
+F1 3B 23 00 BB 09 03 \par
+F1 3B 23 00 BB 0D 03 \par
+F1 3B 23 00 BB 11 03 F0\par
+\par
+3 top ekrandan ge\'e7er \par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 2B 23 65 9B 05 \par
+F1 2B 23 65 C0 09 \par
+F1 2B 23 65 E3 0D F0\par
+\par
+Wakashimazu'nun drive tiger animasyonunu \'e7\'fdkartt\'fdk panpa\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C1 16 00 B9 01 38 \par
+F1 00 51 0A AF 0D \par
+F1 CD 51 DE AF 11 07 F0\par
+\par
+4'l\'fc twin i\'e7in ilk ad\'fdm (adamlar\'fdn yar\'fds\'fd siyah b\'f6lgede, ters \'e7evrilecek)\par
+\par
+F5 80 F4 16 17 2D 00 F7 03 7B \par
+F1 00 69 00 E7 01 F0\par
+\par
+Top havaya gider, 4 ki\'fei topun yan\'fdnda birle\'feir\par
+\par
+F5 80 F4 06 05 21 26 \par
+F1 C1 16 00 B9 01 38 \par
+F1 CC 51 FA CA 0D \par
+F1 CD 51 DE CA 11 07 \par
+F1 B5 51 60 30 05 \par
+F1 AC 51 7F 33 08 F0\par
+\par
+Jairo animasyonu, aya\'f0\'fdn\'fd sonradan kald\'fdr\'fdp topa indirme \par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 C2 2D 18 50 01 \par
+F1 C2 2E 15 53 05 80 \par
+F1 15 2E 15 B3 05 25 \par
+F1 00 2E FC CD 04 F0\par
+\par
+Adam ekrana gelir, aya\'f0\'fdda hemen arkas\'fdndan adama gelir ;\par
+\par
+F5 87 F4 10 11 12 13 \par
+F1 C4 2E B9 BD 05 \par
+F1 CA 2D 50 BB 01 F0\par
+\par
+Adam sa\'f0dan sola do\'f0ru topla z\'fdplar\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 C8 2D 80 C0 01 \par
+F1 C8 2E 80 C0 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Adam soldan ters \'feekilde topa gelir (Top \'f6n\'fcndedir)\par
+\par
+F5 80 F4 10 11 12 13 \par
+F1 00 00 80 83 00 28 \par
+F1 33 2D C1 A4 01 \par
+F1 33 2E C1 A9 05 D0 \par
+F1 B5 2E 10 B7 05 06 F6 15 F0\par
+\par
+\par
+Ortaya top gelir ve \'fcstten alttan ters y\'f6nlere top ge\'e7er\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 EB 00 \par
+F1 E1 23 10 9B 05 \par
+F1 EB 23 01 BB 09 \par
+F1 E0 23 01 DB 0D F0\par
+\par
+3 Top ekrana kavisle gelir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 00 00 80 FB 00 \par
+F1 EA 23 40 9B 05 \par
+F1 EA 23 40 BB 09 \par
+F1 EA 23 70 DB 0D F0\par
+\par
+Zagalo Zigzag 3'l\'fc versiyon :) (Ba\'fear\'fdyorsun Jairo, aferin..)\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 93 C4 A0 93 00 \par
+F1 93 C4 A0 A3 04 \par
+F1 93 C4 A0 B3 08 F0\par
+\par
+3 Tane top ekrandan kavis al\'fdr\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 61 BA 01 F3 01 \par
+F1 61 BA 01 E3 05 \par
+F1 61 BA 01 D3 09 F0\par
+\par
+Bir s\'fcr\'fc top ekrana yukar\'fddan gelerek y\'fckselir\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 48 C4 98 90 00 \par
+F1 48 C4 A8 90 04 \par
+F1 48 C4 B8 90 08 \par
+F1 48 C4 C8 90 0C \par
+F1 48 C4 D8 90 10 \par
+F1 48 C4 E8 90 14 F0\par
+\par
+Yukar\'fddan bir s\'fcr\'fc top ekrana gelir\par
+\par
+F5 09 F4 04 05 00 00 F7 03 7B \par
+F1 3C CF 90 7B 04 \par
+F1 00 00 80 FB 00 \par
+F1 3C CF A0 7B 08 \par
+F1 3C CF B0 7B 0C \par
+F1 3C CF C0 7B 10 \par
+F1 3C CF D0 7B 14 F0\par
+\par
+F7 02 F9 02 25 20 21 3D 00 \par
+F7 42 F9 02 00 08 F0 F0 00 \par
+F7 42 F9 02 00 25 F0 F0 00 \par
+F7 10 F9 02 00 50 05 00 00 \par
+F7 02 F9 02 09 70 05 5E 00 FB\par
+\par
+\par
+\par
+\par
+\par
+\par
+F583F404051E1FF7037B\par
+F1D9BC3DA00115\par
+F1608DC8FD05F0 \par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 93 C4 A0 A3 00 04 \par
+F1 93 C4 A0 A3 04 04 \par
+F1 93 C4 A0 A3 08 04 \par
+F1 93 C4 A0 A3 0C 04 \par
+F1 93 C4 A0 A3 10 04 \par
+F1 93 C4 A0 A3 14 F0\par
+\par
+F7 10 F9 02 0B 40 05 01 00 FB\par
+\par
+Zagalo Zig Zag \'dcstteki .\par
+\par
+\par
+\par
+\par
+\par
+\par
+\par
+\par
+Balon \par
+\par
+F580F41009120B15F7037B \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE040D \par
+F1CC49F8CE0917 \par
+F19F4987600C10 \par
+F19449599F1119 \par
+F1DF49008A0109 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE15 \par
+F1514918CE04 \par
+F1CC49F8CE0907 \par
+F19F4987600C \par
+F19449599F1109 \par
+F1DF49008A0140 \par
+F600F615F62A \par
+F63FF654F669 \par
+F1004900CE1520 \par
+F600F615F62A \par
+F63FF654F669 \par
+F18A4900CE15F0 \par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F408090A0B \par
+F1DC4D60B305 \par
+F1DC4B60B301 \par
+F1DC5860B3091E \par
+F1DD4F20C309 \par
+F1DD4D20C305 \par
+F1DD4B20C301 \par
+F1D74908EB0D19 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41300000BF70374 \par
+F10049089701 \par
+F1002AD0B00404 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41C1D000B \par
+F10049089701 \par
+F1000FD0B00403 \par
+F600F615F62A \par
+F63FF654F66901 \par
+F41C1D000B \par
+F10049089701 \par
+F1000DE0B00405F0 \par
+\par
+\par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F41C1D000B \par
+F10049F89704 \par
+F1C10C15AA0107 \par
+F42711120B \par
+F1000B03B001F0 \par
+\par
+>> \par
+\par
+Jugador \par
+\par
+F580F410111213F7037B \par
+F12C2E70B315 \par
+F1430080E408 \par
+F12C2D70B311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62A \par
+F63FF12E2D70B311 \par
+F12E2E70B315F0 \par
+\par
+>> \par
+\par
+Balon \par
+\par
+F509F404050000F7037B \par
+F12CCF3CC301 \par
+F1430080E408 \par
+F12CCF3CC305C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF12EEC00C301F0 \par
+\par
+>> \par
+\par
+F580F410111213F7037B \par
+F1E0559FB30101 \par
+F1E02EA4A60525 \par
+F17B5588DA0801 \par
+F17B5355FF0C01 \par
+F17B2E86DD10A5 \par
+F1A12E1FB81101F0 \par
+\par
+>> \par
+\par
+Balon \par
+\par
+F583F418191A1B \par
+F1801590A40033 \par
+F18115B7F30031 \par
+F18015F9A50034 \par
+F1811524F3012E \par
+F1801560A10133F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F410111213F7037B \par
+F14F2D40A301 \par
+F14F2E40A305D0F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F40C0D0E0FF7037B \par
+F1CC1EF5B005 \par
+F1281CE8BB0840 \par
+F1151E00B0053FF600 \par
+F615F62AF63FF654F669 \par
+F1001CF8B608 \par
+F12947F0B60830 \par
+F12A20F0B608 \par
+F1000080FB00 \par
+F19F1EFCAB04F84E8E \par
+\par
+>> \par
+\par
+F509F404050000 \par
+F15F729FBB0003 \par
+F15F729FBB0403 \par
+F15F729FBB0803 \par
+F15F729FBB0C03 \par
+F15F729FBB1003 \par
+F15F729FBB1403F0 \par
+\par
+>> \par
+\par
+portero \par
+\par
+F583F404051E1FF7037B \par
+F1D9BC3DA00115 \par
+F1608DC8FD05F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F408090A0BF70274 \par
+F1CD6DF9C305 \par
+F1CC6CF9C301 \par
+F1C36F00FF0920 \par
+F1006F01C309F0 \par
+\par
+>> \par
+\par
+F583F418191A1BF7235B \par
+F1000080A300 \par
+F1000080DB04 \par
+F1CF7000BB09 \par
+F1E51B00BB0D \par
+F1E61F00BB1196F7037B \par
+F600F615F63FF654F0 \par
+\par
+>> \par
+\par
+F509F404050000F70373 \par
+F1CF7100C3010A \par
+F1E87100C3050A \par
+F1CF7100C309F0 \par
+\par
+>> \par
+\par
+F580F408090A0B \par
+F13A56B0BB08 \par
+F13A4CB0BB00 \par
+F13A4EB0BB0414 \par
+F13F49C0EB00 \par
+F13E5CC0C304 \par
+F13E5DC0C308 \par
+F13E5EC0C30C14 \par
+F63FF13D565BC308 \par
+F13D4C5BC300 \par
+F13D4E5BC304F0 \par
+\par
+>> \par
+\par
+F580F41300000BF70374 \par
+F1C82980F00109 \par
+F13C4960EE0615 \par
+F41C1D0000 \par
+F1C80E3DC30108 \par
+F1C10C11AF0107 \par
+F4271F000B \par
+F15E0B09AA0104 \par
+F1E049FB9E040C \par
+F41C1D0000 \par
+F15E0EDDC30005 \par
+F15E0CC9D10009 \par
+F41300000B \par
+F1E929ACCC00F0 \par
+\par
+>> \par
+\par
+F583F418191A2BF7037B \par
+F13000809B04 \par
+F1430080E408 \par
+F12C0570C311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF600 \par
+F615F62AF63FF654F669 \par
+F12E0522990103 \par
+F12E0544BB0503 \par
+F12E0577DC0903F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F40C0D0E0FF1511C00C00C \par
+F19E1E689D091EF62A \par
+F12947E0C00C02 \par
+F10020E8C00C \par
+F1001EFFB01030 \par
+F14122FCB01001FB01234501FB013245F86C9D \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F408090A0B \par
+F1984B90B301 \par
+F1984D90B305 \par
+F1984F90B30919 \par
+F600F615F62A \par
+F63FF654F669 \par
+F428292A2B \par
+F1511213CB00 \par
+F13F1070BB0550 \par
+F1E01216CB01 \par
+F1001008BB05F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F580F428292A0B \par
+F1E01270C301 \par
+F1E01290C305 \par
+F1E012B0C309 \par
+F1E01285A30D \par
+F1E01285E311 \par
+F1E012D0C31520 \par
+F600F615F62A \par
+F63FF654F669F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F160CF98E30004 \par
+F160CF98E30404 \par
+F160CF98E30804 \par
+F160CF98E30C04 \par
+F160CF98E31004 \par
+F160CF98E314F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F18ABA00EB0104 \par
+F18ABA00EB0504 \par
+F18ABA00EB0904 \par
+F18ABA00EB0D04 \par
+F18ABA00EB1104 \par
+F18ABA00EB15F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F15FCF98AB0004 \par
+F15FCF98AB0404 \par
+F15FCF98AB0804 \par
+F15FCF98AB0C04 \par
+F15FCF98AB1004 \par
+F15FCF98AB14F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F161C400EB0104 \par
+F161C400EB0504 \par
+F161C400EB0904 \par
+F161C400EB0D04 \par
+F161C400EB1104 \par
+F161C400EB15F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000 \par
+F193C4A0A30004 \par
+F193C4A0A30404 \par
+F193C4A0A30804 \par
+F193C4A0A30C04 \par
+F193C4A0A31004 \par
+F193C4A0A314F0 \par
+\par
+>> \par
+\par
+balon \par
+\par
+F509F404050000F7235B \par
+F18DCF98C30004 \par
+F18DCF98C30404 \par
+F18DCF98C30804 \par
+F18DCF98C30C04 \par
+F18DCF98C31004 \par
+F18DCF98C314F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F416172D53 \par
+F100462C9E01F0 \par
+\par
+>> \par
+\par
+jugador \par
+\par
+F580F416172D53F7037B \par
+F1004632F001F060\par
+\par
+\par
+\par
+F5 34 F4 04 05 00 00 \par
+F1 E1 BA 55 C1 00 05 \par
+F1 E1 BA 55 C1 04 05 \par
+F1 E1 BA 55 C1 08 05 \par
+F1 E1 BA 55 C1 0C 05 \par
+F1 E1 BA 55 C1 10 05 F0 \par
+F1 B1 C4 90 CD 14 F0 \par
+\par
+--------------------\par
+\par
+F5 34 F4 06 00 00 00 \par
+F1 9D B5 FC C4 00 \par
+F1 9E B5 03 C4 05 03 \par
+F1 9D B5 FC C4 08 03 \par
+F1 9E B5 03 C4 0D 03 \par
+F1 9D B5 FC C4 10 02 \par
+F1 9E B5 03 C4 15 F0 \par
+\par
+---------------------\par
+\par
+F5 09 F4 04 05 00 00 \par
+F1 89 23 C0 71 00 03 \par
+F1 89 23 C0 71 04 03 \par
+F1 89 23 C0 71 08 03 \par
+F1 89 23 C0 71 0C 03 \par
+F1 89 23 C0 71 10 03 \par
+F1 89 23 C0 71 14 F0 \par
+\par
+---------------------\par
+\par
+\par
+\par
+F583F418191A2BF7037B \par
+F13000809B04 \par
+F1430080E408 \par
+F12C0570C311C0F71C63 \par
+F1000080E30C10F7245B \par
+F1000080A400 \par
+F1000080DB0C10F72B53 \par
+F1000080AB00 \par
+F1000080D30C10F7334B \par
+F1000080B300 \par
+F1000080CB0C60F7037B \par
+F600F615F62AF63FF600 \par
+F615F62AF63FF654F669 \par
+F12E0522990103 \par
+F12E0544BB0503 \par
+F12E0577DC0903F0 \par
+\par
+\par
+\par
+F5 80 F4 00 05 00 00 \par
+F1 E0 88 A0 90 01 25 \par
+F4 00 2B 00 00 F1 E1 \par
+04 50 A0 00 25 F4 27 \par
+0B 00 00 F1 E0 C9 A0 \par
+B0 01 25 F1 E1 86 50 \par
+C0 00 25 F4 00 25 26 \par
+00 F1 E0 0A A0 D0 01 \par
+25 F1 E1 07 50 E0 00 \par
+25 F5 85 F4 06 07 00 \par
+00 F1 E0 64 A0 EC 01 F0\par
+\par
+\lang1033\f1\par
+}
+ 
