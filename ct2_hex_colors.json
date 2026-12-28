@@ -1,0 +1,52 @@
+[
+  {
+    "name": "Sıfır Bayt (0x00)",
+    "start": 0,
+    "end": 0,
+    "rgb": [
+      0.45,
+      0.48,
+      0.52
+    ]
+  },
+  {
+    "name": "Sonlandırıcı (0xFF)",
+    "start": 255,
+    "end": 255,
+    "rgb": [
+      0.95,
+      0.42,
+      0.45
+    ]
+  },
+  {
+    "name": "Kontrol / Komut (0xE0-0xFE)",
+    "start": 224,
+    "end": 254,
+    "rgb": [
+      0.98,
+      0.72,
+      0.25
+    ]
+  },
+  {
+    "name": "Yazdırılabilir ASCII (0x20-0x7E)",
+    "start": 32,
+    "end": 126,
+    "rgb": [
+      0.45,
+      0.82,
+      0.95
+    ]
+  },
+  {
+    "name": "Diğer / Varsayılan (0x00-0xFF)",
+    "start": 0,
+    "end": 255,
+    "rgb": [
+      0.85,
+      0.87,
+      0.9
+    ]
+  }
+]

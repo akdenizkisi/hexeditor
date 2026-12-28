@@ -1,0 +1,336 @@
+[
+  {
+    "name": "Sao Paolo",
+    "start": "0x03F33B",
+    "end": "0x03F34F",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - Sao Paolo",
+    "subs": [
+      { "name": "Tsubasa", "offset": "0x03F33B", "end": "0x03F33B", "note": "Kod: 09" },
+      { "name": "Renato", "offset": "0x03F33D", "end": "0x03F33D", "note": "Kod: 0D" },
+      { "name": "Lima", "offset": "0x03F33F", "end": "0x03F33F", "note": "Kod: 12" },
+      { "name": "Marini", "offset": "0x03F341", "end": "0x03F341", "note": "Kod: 15" },
+      { "name": "Amaral", "offset": "0x03F343", "end": "0x03F343", "note": "Kod: 1A" },
+      { "name": "Dottil", "offset": "0x03F345", "end": "0x03F345", "note": "Kod: 1F" },
+      { "name": "Battısta", "offset": "0x03F347", "end": "0x03F347", "note": "Kod: 24" },
+      { "name": "Tahamata", "offset": "0x03F349", "end": "0x03F349", "note": "Kod: 29" },
+      { "name": "Babington", "offset": "0x03F34B", "end": "0x03F34B", "note": "Kod: 2E" },
+      { "name": "Gil", "offset": "0x03F34D", "end": "0x03F34D", "note": "Kod: 34" },
+      { "name": "Platon", "offset": "0x03F34F", "end": "0x03F34F", "note": "Kod: 37" }
+    ]
+  },
+  {
+    "name": "Nankatsu",
+    "start": "0x03F351",
+    "end": "0x03F365",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - Nankatsu",
+    "subs": [
+      { "name": "Urabe", "offset": "0x03F351", "end": "0x03F351", "note": "Kod: 3C" },
+      { "name": "Kishida", "offset": "0x03F353", "end": "0x03F353", "note": "Kod: 40" },
+      { "name": "Nankayama", "offset": "0x03F355", "end": "0x03F355", "note": "Kod: 44" },
+      { "name": "Morisaki", "offset": "0x03F357", "end": "0x03F357", "note": "Kod: 49" },
+      { "name": "Takasugi", "offset": "0x03F359", "end": "0x03F359", "note": "Kod: 4E" },
+      { "name": "Misaki", "offset": "0x03F35B", "end": "0x03F35B", "note": "Kod: 53" },
+      { "name": "Izawa", "offset": "0x03F35D", "end": "0x03F35D", "note": "Kod: 57" },
+      { "name": "Taki", "offset": "0x03F35F", "end": "0x03F35F", "note": "Kod: 5B" },
+      { "name": "İshizaki", "offset": "0x03F361", "end": "0x03F361", "note": "Kod: 5E" },
+      { "name": "Nitta", "offset": "0x03F363", "end": "0x03F363", "note": "Kod: 63" },
+      { "name": "Kisugi", "offset": "0x03F365", "end": "0x03F365", "note": "Kod: 67" }
+    ]
+  },
+  {
+    "name": "Japonya",
+    "start": "0x03F367",
+    "end": "0x03F369",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - Japonya",
+    "subs": [
+      { "name": "Masao", "offset": "0x03F367", "end": "0x03F367", "note": "Kod: 6B" },
+      { "name": "Kazu", "offset": "0x03F369", "end": "0x03F369", "note": "Kod: 6F" }
+    ]
+  },
+  {
+    "name": "2.Corinthians",
+    "start": "0x03F37F",
+    "end": "0x03F381",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 2.Corinthians",
+    "subs": [
+      { "name": "Satrustegui", "offset": "0x03F37F", "end": "0x03F37F", "note": "Kod: A1" },
+      { "name": "Riberio", "offset": "0x03F381", "end": "0x03F381", "note": "Kod: A8" }
+    ]
+  },
+  {
+    "name": "3.Gremio",
+    "start": "0x03F383",
+    "end": "0x03F385",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 3.Gremio",
+    "subs": [
+      { "name": "Da Silva", "offset": "0x03F383", "end": "0x03F383", "note": "Kod: AD" },
+      { "name": "GK.Meao", "offset": "0x03F385", "end": "0x03F385", "note": "Kod: B3" }
+    ]
+  },
+  {
+    "name": "4.Palmeiras",
+    "start": "0x03F387",
+    "end": "0x03F389",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 4.Palmeiras",
+    "subs": [
+      { "name": "Toninho", "offset": "0x03F387", "end": "0x03F387", "note": "Kod: B7" },
+      { "name": "Nei", "offset": "0x03F389", "end": "0x03F389", "note": "Kod: BD" }
+    ]
+  },
+  {
+    "name": "5.Santos",
+    "start": "0x03F38B",
+    "end": "0x03F38D",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 5.Santos",
+    "subs": [
+      { "name": "Zagalo", "offset": "0x03F38B", "end": "0x03F38B", "note": "Kod: C0" },
+      { "name": "Dirceu", "offset": "0x03F38D", "end": "0x03F38D", "note": "Kod: C4" }
+    ]
+  },
+  {
+    "name": "6.Flamengo",
+    "start": "0x03F38F",
+    "end": "0x03F393",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 6.Flamengo",
+    "subs": [
+      { "name": "Carlos", "offset": "0x03F38F", "end": "0x03F38F", "note": "Kod: CA" },
+      { "name": "Santamaria", "offset": "0x03F391", "end": "0x03F391", "note": "Kod: CF" },
+      { "name": "Jetorio", "offset": "0x03F393", "end": "0x03F393", "note": "Kod: D6" }
+    ]
+  },
+  {
+    "name": "7.Kunimi",
+    "start": "0x03F395",
+    "end": "0x03F397",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 7.Kunimi",
+    "subs": [
+      { "name": "Jitou", "offset": "0x03F395", "end": "0x03F395", "note": "Kod: DD" },
+      { "name": "Sano", "offset": "0x03F397", "end": "0x03F397", "note": "Kod: E1" }
+    ]
+  },
+  {
+    "name": "8.Akita",
+    "start": "0x03F399",
+    "end": "0x03F39B",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 8.Akita",
+    "subs": [
+      { "name": "Masao", "offset": "0x03F399", "end": "0x03F399", "note": "Kod: E4" },
+      { "name": "Kazu", "offset": "0x03F39B", "end": "0x03F39B", "note": "Kod: E8" }
+    ]
+  },
+  {
+    "name": "9.Tatsunami",
+    "start": "0x03F39D",
+    "end": "0x03F39F",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 9.Tatsunami",
+    "subs": [
+      { "name": "Souda", "offset": "0x03F39D", "end": "0x03F39D", "note": "Kod: EC" },
+      { "name": "GK.Nakanishi", "offset": "0x03F39F", "end": "0x03F39F", "note": "Kod: F0" }
+    ]
+  },
+  {
+    "name": "10.Musashi",
+    "start": "0x03F3A1",
+    "end": "0x03F3A1",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 10.Musashi",
+    "subs": [
+      { "name": "Misugi", "offset": "0x03F3A1", "end": "0x03F3A1", "note": "Kod: F5" }
+    ]
+  },
+  {
+    "name": "11.Furano",
+    "start": "0x03F3A3",
+    "end": "0x03F3A3",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 11.Furano",
+    "subs": [
+      { "name": "Matsuyama", "offset": "0x03F3A3", "end": "0x03F3A3", "note": "Kod: F9" }
+    ]
+  },
+  {
+    "name": "12.Toho",
+    "start": "0x03F3A5",
+    "end": "0x03F3AB",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 12.Toho",
+    "subs": [
+      { "name": "Hyüga", "offset": "0x03F3A5", "end": "0x03F3A5", "note": "Kod: FE" },
+      { "name": "Sorimachi", "offset": "0x03F3A7", "end": "0x03F3A7", "note": "Kod: 03" },
+      { "name": "Sawada", "offset": "0x03F3A9", "end": "0x03F3A9", "note": "Kod: 08" },
+      { "name": "Wakashimazu", "offset": "0x03F3AB", "end": "0x03F3AB", "note": "Kod: 0C" }
+    ]
+  },
+  {
+    "name": "13.Roma",
+    "start": "0x03F3AD",
+    "end": "0x03F3AD",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 13.Roma",
+    "subs": [
+      { "name": "Rampion", "offset": "0x03F3AD", "end": "0x03F3AD", "note": "Kod: 12" }
+    ]
+  },
+  {
+    "name": "14.Uruguay",
+    "start": "0x03F3AF",
+    "end": "0x03F3B1",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 14.Uruguay",
+    "subs": [
+      { "name": "Victorino", "offset": "0x03F3AF", "end": "0x03F3AF", "note": "Kod: 18" },
+      { "name": "Da Silva", "offset": "0x03F3B1", "end": "0x03F3B1", "note": "Kod: 1F" }
+    ]
+  },
+  {
+    "name": "15.Hamburg",
+    "start": "0x03F3B3",
+    "end": "0x03F3B7",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 15.Hamburg",
+    "subs": [
+      { "name": "Capellman", "offset": "0x03F3B3", "end": "0x03F3B3", "note": "Kod: 25" },
+      { "name": "Kaltz", "offset": "0x03F3B5", "end": "0x03F3B5", "note": "Kod: 2B" },
+      { "name": "Mezza", "offset": "0x03F3B7", "end": "0x03F3B7", "note": "Kod: 2F" }
+    ]
+  },
+  {
+    "name": "18.Çin",
+    "start": "0x03F3D3",
+    "end": "0x03F3D5",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 18.Çin",
+    "subs": [
+      { "name": "Lee Hanne", "offset": "0x03F3D3", "end": "0x03F3D3", "note": "Kod: 6E" },
+      { "name": "Lee Bankun", "offset": "0x03F3D5", "end": "0x03F3D5", "note": "Kod: 74" }
+    ]
+  },
+  {
+    "name": "22.G.Kore",
+    "start": "0x03F3D7",
+    "end": "0x03F3D9",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 22.G.Kore",
+    "subs": [
+      { "name": "Sha", "offset": "0x03F3D7", "end": "0x03F3D7", "note": "Kod: 7B" },
+      { "name": "Kim", "offset": "0x03F3D9", "end": "0x03F3D9", "note": "Kod: 7E" }
+    ]
+  },
+  {
+    "name": "24.Polonya",
+    "start": "0x03F3DB",
+    "end": "0x03F3DD",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 24.Polonya",
+    "subs": [
+      { "name": "Maher", "offset": "0x03F3DB", "end": "0x03F3DB", "note": "Kod: 81" },
+      { "name": "GK. Yaisch", "offset": "0x03F3DD", "end": "0x03F3DD", "note": "Kod: 86" }
+    ]
+  },
+  {
+    "name": "25.İngiltere",
+    "start": "0x03F3DF",
+    "end": "0x03F3E1",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 25.İngiltere",
+    "subs": [
+      { "name": "Lorimar", "offset": "0x03F3DF", "end": "0x03F3DF", "note": "Kod: 8C" },
+      { "name": "S.Robson", "offset": "0x03F3E1", "end": "0x03F3E1", "note": "Kod: 91" }
+    ]
+  },
+  {
+    "name": "26.Rusya",
+    "start": "0x03F3E3",
+    "end": "0x03F3E5",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 26.Rusya",
+    "subs": [
+      { "name": "Beraev", "offset": "0x03F3E3", "end": "0x03F3E3", "note": "Kod: 96" },
+      { "name": "GK. Rashin", "offset": "0x03F3E5", "end": "0x03F3E5", "note": "Kod: 9B" }
+    ]
+  },
+  {
+    "name": "27.Fransa",
+    "start": "0x03F3E7",
+    "end": "0x03F3E9",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 27.Fransa",
+    "subs": [
+      { "name": "Napoleon", "offset": "0x03F3E7", "end": "0x03F3E7", "note": "Kod: 9F" },
+      { "name": "Pierre", "offset": "0x03F3E9", "end": "0x03F3E9", "note": "Kod: A5" }
+    ]
+  },
+  {
+    "name": "28.Meksika",
+    "start": "0x03F3EB",
+    "end": "0x03F3EB",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 28.Meksika",
+    "subs": [
+      { "name": "Espenas", "offset": "0x03F3EB", "end": "0x03F3EB", "note": "Kod: AA" }
+    ]
+  },
+  {
+    "name": "29.İtalya",
+    "start": "0x03F3ED",
+    "end": "0x03F3EF",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 29.İtalya",
+    "subs": [
+      { "name": "Rampion", "offset": "0x03F3ED", "end": "0x03F3ED", "note": "Kod: B1" },
+      { "name": "GK.Hernandez", "offset": "0x03F3EF", "end": "0x03F3EF", "note": "Kod: B7" }
+    ]
+  },
+  {
+    "name": "30.Hollanda",
+    "start": "0x03F3F1",
+    "end": "0x03F3F3",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 30.Hollanda",
+    "subs": [
+      { "name": "Isurasu", "offset": "0x03F3F1", "end": "0x03F3F1", "note": "Kod: BE" },
+      { "name": "Libuta", "offset": "0x03F3F3", "end": "0x03F3F3", "note": "Kod: C3" }
+    ]
+  },
+  {
+    "name": "31.Arjantin",
+    "start": "0x03F3F5",
+    "end": "0x03F3FD",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 31.Arjantin",
+    "subs": [
+      { "name": "Pascal", "offset": "0x03F3F5", "end": "0x03F3F5", "note": "Kod: C7" },
+      { "name": "Satrustegui", "offset": "0x03F3F7", "end": "0x03F3F7", "note": "Kod: CC" },
+      { "name": "Diaz", "offset": "0x03F3F9", "end": "0x03F3F9", "note": "Kod: D3" },
+      { "name": "Babington", "offset": "0x03F3FB", "end": "0x03F3FB", "note": "Kod: D8" },
+      { "name": "Galvan", "offset": "0x03F3FD", "end": "0x03F3FD", "note": "Kod: DE" }
+    ]
+  },
+  {
+    "name": "32.Almanya",
+    "start": "0x03F3FF",
+    "end": "0x03F40B",
+    "stride": 2,
+    "note": "Asıl İçeriği Gösteren Yer Gösterim Kodları - 32.Almanya",
+    "subs": [
+      { "name": "Schneider", "offset": "0x03F3FF", "end": "0x03F3FF", "note": "Kod: E3" },
+      { "name": "Margus", "offset": "0x03F401", "end": "0x03F401", "note": "Kod: EA" },
+      { "name": "Kaltz", "offset": "0x03F403", "end": "0x03F403", "note": "Kod: EF" },
+      { "name": "Mezza", "offset": "0x03F405", "end": "0x03F405", "note": "Kod: F3" },
+      { "name": "Schester", "offset": "0x03F407", "end": "0x03F407", "note": "Kod: F8" },
+      { "name": "Capellman", "offset": "0x03F409", "end": "0x03F409", "note": "Kod: FE" },
+      { "name": "GK. Müller", "offset": "0x03F40B", "end": "0x03F40B", "note": "Kaynak dosyada kesildiği için ofset 2 bayt artış kuralına göre 0x03F40B olarak tamamlandı, kod değeri belirsiz." }
+    ]
+  }
+]
